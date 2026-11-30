@@ -3,367 +3,544 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Raphael Afonso · Consultor imobiliário do comprador em Portugal</title>
-<meta name="description" content="Raphael Afonso, Chief Broker na Maven Investment Management. Representação exclusiva de quem compra casa em Portugal: Lisboa, Cascais, Sintra, Porto e Algarve.">
+<title>Raphael Afonso · Consultor do comprador em Portugal · Maven Investment Management</title>
+<meta name="description" content="Raphael Afonso, Chief Broker na Maven Investment Management, representa apenas quem compra casa em Portugal: pesquisa, análise, visitas, negociação e escritura, presencialmente ou à distância.">
+<!-- PRÉVIA: tirar o noindex só na publicação definitiva, no domínio do Raphael -->
 <meta name="robots" content="noindex,nofollow">
-<link rel="icon" href="data:,">
+<link rel="canonical" href="https://pablosmithh.github.io/raphael-afonso/">
+<link rel="alternate" hreflang="pt-PT" href="https://pablosmithh.github.io/raphael-afonso/">
+<link rel="alternate" hreflang="en" href="https://pablosmithh.github.io/raphael-afonso/en/">
+<link rel="alternate" hreflang="x-default" href="https://pablosmithh.github.io/raphael-afonso/en/">
+<meta name="theme-color" content="#0d1f22">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_PT"><meta property="og:locale:alternate" content="en_GB">
+<meta property="og:title" content="Raphael Afonso · Consultor do comprador em Portugal">
+<meta property="og:description" content="Represento apenas quem compra. Encontro, analiso e negoceio a casa certa para viver ou investir em Portugal.">
+<meta property="og:url" content="https://pablosmithh.github.io/raphael-afonso/">
+<meta property="og:image" content="https://pablosmithh.github.io/raphael-afonso/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="Marcellus-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="Manrope-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="video/abertura-poster.webp" as="image" fetchpriority="high">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"RealEstateAgent","@id":"https://pablosmithh.github.io/raphael-afonso/#agente","name":"Raphael Afonso","description":"Consultor imobiliário do comprador (buyer's broker) em Portugal. Representa exclusivamente quem compra.","url":"https://pablosmithh.github.io/raphael-afonso/","image":"https://pablosmithh.github.io/raphael-afonso/img/og.jpg","telephone":"+351934380628","areaServed":{"@type":"Country","name":"Portugal"},"parentOrganization":{"@id":"https://maveninvest.pt/#org"},"sameAs":["https://www.instagram.com/raphaelrealestateportugal/"]},
+{"@type":"Person","name":"Raphael Afonso","jobTitle":"Chief Broker","worksFor":{"@id":"https://maveninvest.pt/#org"},"url":"https://pablosmithh.github.io/raphael-afonso/","sameAs":["https://www.instagram.com/raphaelrealestateportugal/","https://maveninvest.pt/portugal-buyers-agent/"]},
+{"@type":"Organization","@id":"https://maveninvest.pt/#org","name":"Maven Investment Management","url":"https://maveninvest.pt","address":{"@type":"PostalAddress","streetAddress":"Rua Joaquim António de Aguiar, 35","postalCode":"1250-071","addressLocality":"Lisboa","addressCountry":"PT"},"sameAs":["https://www.instagram.com/maven_investments","https://www.linkedin.com/company/mavenmanagement"]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Um estrangeiro pode comprar casa em Portugal?","acceptedAnswer":{"@type":"Answer","text":"Sim. Não há restrições à compra de imóveis por estrangeiros. Vai precisar de um número de contribuinte português (NIF) e, normalmente, de uma conta bancária em Portugal."}},
+{"@type":"Question","name":"Que impostos e custos há na compra?","acceptedAnswer":{"@type":"Answer","text":"Em geral: IMT, Imposto do Selo, escritura e registo. Os valores dependem do preço, do tipo de imóvel e do uso que lhe vai dar."}},
+{"@type":"Question","name":"Posso comprar sem vir a Portugal?","acceptedAnswer":{"@type":"Answer","text":"Sim. Com uma procuração, todo o processo pode ser feito à distância."}},
+{"@type":"Question","name":"Qual é a diferença entre um consultor do comprador e um agente?","acceptedAnswer":{"@type":"Answer","text":"O agente que anuncia o imóvel é contratado pelo vendedor. O consultor do comprador representa apenas quem compra."}}]}
+]}
+</script>
 <link rel="stylesheet" href="kit/kit.css">
 <style>
-@font-face{font-family:"Fraunces";font-weight:300;src:url(Fraunces-300.woff2) format("woff2");font-display:swap}
-@font-face{font-family:"Fraunces";font-weight:600;src:url(Fraunces-600.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Marcellus";font-weight:400;src:url(Marcellus-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Manrope";font-weight:300;src:url(Manrope-300.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Manrope";font-weight:400;src:url(Manrope-400.woff2) format("woff2");font-display:swap}
-@font-face{font-family:"Assinatura";font-weight:400;src:url(MrsSaintDelafield-400.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Manrope";font-weight:600;src:url(Manrope-600.woff2) format("woff2");font-display:swap}
-:root{--noite:#0a1a1c;--noite2:#0f2629;--petroleo:#173c40;--creme:#efe6d6;--creme2:#cfc4b1;--latao:#c9a46a;--latao2:#e2c48f;--cinza:#93a29f;--linha:rgba(239,230,214,.14);--g:clamp(18px,5vw,84px);--ease:cubic-bezier(.23,1,.32,1)}
+@font-face{font-family:"Assinatura";font-weight:400;src:url(MrsSaintDelafield-400.woff2) format("woff2");font-display:swap}
+:root{--papel:#f4f1ea;--papel2:#ebe5d9;--nevoa:#eef2f1;--tinta:#1c1b18;--tinta2:#4b4840;--bronze:#9c7a4f;--bronze2:#c9a46a;--petroleo:#122f33;--noite:#0d1f22;--linha:rgba(28,27,24,.12);--bronze-t:#7a5c34;--g:clamp(18px,5vw,84px);--ease:cubic-bezier(.23,1,.32,1)}
 *{box-sizing:border-box}html,body{margin:0}
-body{background:var(--noite);color:var(--creme);font:400 17px/1.7 "Manrope",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-h1,h2,h3{font-family:"Fraunces",Georgia,serif;font-weight:300;letter-spacing:-.02em;line-height:1.05;margin:0}
+body{background:var(--papel);color:var(--tinta);font:400 17px/1.7 "Manrope",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,.disp{font-family:"Marcellus",Georgia,serif;font-weight:400;letter-spacing:.01em;line-height:1;margin:0}
 a{color:inherit}
-::selection{background:var(--latao);color:var(--noite)}
-.cap{font:600 14px/1.3 "Manrope";letter-spacing:.24em;text-transform:uppercase;color:var(--latao)}
-.cap.num{display:flex;align-items:center;gap:14px}.cap.num::after{content:"";width:56px;height:1px;background:var(--latao);opacity:.6}
-.bt{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:52px;padding:0 28px;border-radius:99px;background:var(--latao);color:var(--noite);font:600 15px "Manrope";letter-spacing:.02em;text-decoration:none;border:0;cursor:pointer;transition:transform .16s var(--ease),background .25s,color .25s}
-.bt:hover{background:var(--latao2)}.bt:active{transform:scale(.97)}
-.bt.linha{background:rgba(10,26,28,.25);color:var(--creme);box-shadow:inset 0 0 0 1px rgba(239,230,214,.5);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}.bt.linha:hover{box-shadow:inset 0 0 0 1px var(--latao);color:var(--latao2)}
-:focus-visible{outline:2px solid var(--latao);outline-offset:3px}
-.grao{position:fixed;inset:0;z-index:90;pointer-events:none;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-.sec{padding:clamp(100px,13vw,200px) var(--g);max-width:1560px;margin:0 auto}
-.sec h2{font-size:clamp(40px,5.2vw,90px)}
-.sec .lead{color:var(--creme2);max-width:46ch;margin:26px 0 0;font-size:clamp(17px,1.3vw,19px)}
+::selection{background:var(--bronze);color:#fff}
+.cap{display:inline-flex;align-items:center;gap:10px;font:600 14px/1.3 "Manrope";letter-spacing:.24em;text-transform:uppercase;color:var(--bronze-t)}
+.cap::before{content:"✳";font-size:14px;letter-spacing:0}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 30px;border-radius:99px;background:#fff;color:var(--tinta);font:600 15px "Manrope";letter-spacing:.02em;text-decoration:none;border:0;cursor:pointer;transition:transform .16s var(--ease),background .25s,color .25s,box-shadow .25s}
+.bt:hover{background:var(--bronze2)}.bt:active{transform:scale(.97)}
+.bt.contorno{background:rgba(255,255,255,.06);color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.6);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}.bt.contorno:hover{background:rgba(255,255,255,.18)}
+.bt.escuro{background:var(--tinta);color:var(--papel)}.bt.escuro:hover{background:var(--bronze)}
+:focus-visible{outline:2px solid var(--bronze);outline-offset:3px}
+.grao{position:fixed;inset:0;z-index:90;pointer-events:none;opacity:.045;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 
 /* abertura */
-.abre{position:fixed;inset:0;z-index:100;background:var(--noite);display:grid;place-items:center;pointer-events:none}
-.abre .mono{font:300 clamp(56px,9vw,120px)/1 "Fraunces";letter-spacing:.04em;color:var(--creme);display:flex;gap:.1em}
-.abre .mono b{font-weight:300;color:var(--latao)}
-.abre .fio{position:absolute;left:50%;top:calc(50% + 84px);width:160px;height:1px;margin-left:-80px;background:rgba(239,230,214,.15);overflow:hidden}
-.abre .fio i{display:block;height:100%;width:100%;background:var(--latao);transform:scaleX(0);transform-origin:left}
+.abre{position:fixed;inset:0;z-index:100;background:var(--papel);display:grid;place-items:center;pointer-events:none}
+.abre .mono{font:400 clamp(56px,9vw,120px)/1 "Marcellus";letter-spacing:.08em;color:var(--tinta);display:flex;gap:.12em}
+.abre .mono b{font-weight:400;color:var(--bronze)}
+.abre .fio{position:absolute;left:50%;top:calc(50% + 84px);width:160px;height:1px;margin-left:-80px;background:var(--linha);overflow:hidden}
+.abre .fio i{display:block;height:100%;width:100%;background:var(--bronze);transform:scaleX(0);transform-origin:left}
 html.sem-abre .abre{display:none}
 
-/* aviso + menu */
-.aviso{position:relative;z-index:30;background:#061214;color:#9fb0ab;text-align:center;font-size:14px;padding:8px var(--g)}
-.menu{position:fixed;z-index:40;top:52px;left:var(--g);right:var(--g);display:flex;align-items:center;justify-content:space-between;transition:top .5s var(--ease)}
-.menu.sobe{top:16px}
-.menu .marca{display:flex;align-items:center;gap:12px;text-decoration:none}
-.menu .ra{width:44px;height:44px;border-radius:50%;border:1px solid rgba(201,164,106,.7);display:grid;place-items:center;font:300 17px "Fraunces";letter-spacing:.04em;color:var(--latao2);background:rgba(10,26,28,.35);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-.menu .marca span{font:600 15px "Manrope";letter-spacing:.04em;text-shadow:0 2px 12px rgba(0,0,0,.5)}
-.menu .marca small{display:block;font:400 14px "Manrope";color:var(--creme2)}
-.menu nav{display:flex;align-items:center;gap:4px;padding:6px;border-radius:99px;background:rgba(10,26,28,.55);border:1px solid var(--linha);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
-.menu nav a{white-space:nowrap;min-height:40px;display:inline-flex;align-items:center;padding:0 16px;border-radius:99px;text-decoration:none;font:600 14px "Manrope";color:var(--creme2);transition:color .2s,background .2s}
-.menu nav a:hover{color:var(--creme);background:rgba(239,230,214,.07)}
-.menu nav a.fala{background:var(--latao);color:var(--noite)}.menu nav a.fala:hover{background:var(--latao2)}
+/* menu */
+.menu{position:fixed;z-index:40;top:24px;left:var(--g);right:var(--g);display:flex;align-items:center;justify-content:space-between;color:#fff;transition:color .4s,top .4s var(--ease)}
+.menu.claro{color:var(--tinta)}
+.menu .marca{font:400 22px "Marcellus";letter-spacing:.08em;text-decoration:none;display:flex;align-items:center;gap:12px}
+.menu .marca i{font-style:normal;width:40px;height:40px;border-radius:50%;border:1px solid currentColor;display:grid;place-items:center;font-size:15px;opacity:.85}
+.menu nav{display:flex;gap:6px;align-items:center}
+.menu nav a{white-space:nowrap;min-height:40px;display:inline-flex;align-items:center;padding:0 14px;text-decoration:none;font:400 15px "Manrope";opacity:.9}
+.menu nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
+.menu nav a.fala{border:1px solid currentColor;border-radius:99px;padding:0 20px;margin-left:8px}
+.menu.claro nav a.fala{background:var(--tinta);color:var(--papel);border-color:var(--tinta)}
+.menu nav a.lang{font-weight:600;letter-spacing:.12em;padding:0 10px}
+.mmenu{display:none;min-height:44px;min-width:44px;padding:0 18px;border-radius:99px;border:1px solid currentColor;background:transparent;color:inherit;font:600 14px "Manrope";letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
+.painel{position:fixed;inset:0;z-index:60;background:var(--noite);color:#fff;display:flex;flex-direction:column;justify-content:center;padding:90px var(--g) 40px;gap:6px}
+.painel[hidden]{display:none}
+.painel a{font:400 clamp(34px,9vw,54px)/1.15 "Marcellus";text-decoration:none;padding:6px 0;min-height:44px}
+.painel .pl{display:flex;gap:18px;margin-top:26px;font:600 15px "Manrope";letter-spacing:.14em}
+.painel .pl a{font:inherit;color:var(--bronze2)}
+.painel .fecha{position:absolute;top:24px;right:var(--g);min-height:44px;padding:0 18px;border-radius:99px;border:1px solid rgba(255,255,255,.5);background:none;color:#fff;font:600 14px "Manrope";letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
+.salta{position:fixed;left:16px;top:-60px;z-index:200;background:var(--tinta);color:#fff;padding:12px 18px;border-radius:6px;text-decoration:none;font:600 15px "Manrope"}.salta:focus{top:16px}
+@media (max-width:1180px){.menu nav a:not(.fala):not(.lang){display:none}.mmenu{display:inline-flex;align-items:center}}
 
-/* ===== TOPO: voo de câmera pela rolagem ===== */
-.voo-hero{background:#0a1a1c}
-.voo-hero .veu{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(6,18,20,.5),transparent 22%,transparent 60%,rgba(6,18,20,.85)),radial-gradient(ellipse 50% 60% at 0% 88%,rgba(6,18,20,.8),transparent 70%)}
-.voo-hero .c1,.voo-hero .c2,.voo-hero .c3{position:absolute;inset:0;z-index:3;pointer-events:none}
-.voo-hero a,.voo-hero .acoes{pointer-events:auto}
-.voo-hero .nomao{position:absolute;left:0;right:0;top:15svh;text-align:center;white-space:nowrap;font:300 min(23vw,40svh)/.8 "Fraunces";letter-spacing:-.04em;color:var(--creme);text-shadow:0 10px 60px rgba(0,0,0,.35)}
-.voo-hero .nomao span{display:inline-block}
-.voo-hero .ele{position:absolute;bottom:0;left:61%;transform:translateX(-50%);height:94svh}
-.voo-hero .ele img{height:100%;width:auto;max-width:none;display:block;filter:drop-shadow(-18px 24px 50px rgba(0,0,0,.55))}
-.voo-hero .ele::after{content:"";position:absolute;left:-20%;right:-20%;bottom:0;height:22%;background:linear-gradient(180deg,transparent,rgba(6,18,20,.92) 90%)}
-.voo-hero .texto{position:absolute;left:var(--g);bottom:max(56px,9svh);width:min(34vw,520px);text-shadow:0 2px 18px rgba(6,18,20,.85)}
-.voo-hero h1{font-size:clamp(32px,3.2vw,54px);line-height:1.08;margin:16px 0 14px}
-.voo-hero .sub{margin:0 0 26px;color:var(--creme);font-size:17px;max-width:36ch}
-.voo-hero .acoes{display:flex;gap:12px;flex-wrap:wrap}
-.voo-hero .lado{position:absolute;right:calc(var(--g) + 70px);bottom:max(56px,9svh);text-align:right;font-size:14px;color:var(--creme2);line-height:1.7;text-shadow:0 2px 14px rgba(6,18,20,.9)}
-.voo-hero .lado b{display:block;font:300 22px "Fraunces";color:var(--creme)}
-.voo-hero .c2{display:grid;place-content:center;text-align:center;padding:0 var(--g)}
-.voo-hero .c2 h2,.voo-hero .c3 h2{font-size:clamp(36px,4.6vw,80px);line-height:1.06;margin-top:22px;text-shadow:0 4px 40px rgba(6,18,20,.8)}
-.voo-hero .c2 h2{max-width:20ch;margin-left:auto;margin-right:auto}
-.voo-hero .c3{display:flex;flex-direction:column;justify-content:flex-end;padding:0 var(--g) max(70px,11svh)}
-.voo-hero .c3 h2{margin:18px 0 30px;max-width:15ch}
-.voo-hero .c3 h2 em{font-style:normal;color:var(--latao2)}
-.voo-hero .c3 .bt{align-self:flex-start}
-.rumo{display:none;opacity:0;transition:opacity .5s;position:absolute;z-index:4;right:var(--g);top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:22px;font:600 14px "Manrope";letter-spacing:.18em;text-transform:uppercase;color:rgba(239,230,214,.55);text-align:right;padding-right:22px}
-.rumo i{position:absolute;right:0;top:4px;bottom:4px;width:1px;background:rgba(239,230,214,.25)}
-.rumo i b{position:absolute;left:-1px;top:0;width:3px;height:calc(var(--p,0)*100%);background:var(--latao2);border-radius:2px}
-.rumo span.on{color:var(--latao2)}
-.voo-hero .role{position:absolute;z-index:4;left:50%;bottom:20px;transform:translateX(-50%);font:600 14px "Manrope";letter-spacing:.2em;text-transform:uppercase;color:rgba(239,230,214,.65)}
-
-
-/* topo com vídeo normal (Buzzy, H3 2K, loop sem emenda) */
-.voo-hero{position:relative;height:100svh;min-height:640px;overflow:hidden}
-.voo-hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;background:#0a1a1c}
-.voo-hero .som{position:absolute;z-index:5;right:var(--g);bottom:22px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(239,230,214,.45);background:rgba(10,26,28,.35);color:var(--creme);font:600 12px "Manrope";letter-spacing:-.1em;cursor:pointer;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
-.voo-hero .som:hover{border-color:var(--latao);color:var(--latao2)}
-
-/* ===== PORQUÊ: comparação ===== */
-.porque .cab{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,110px);align-items:end;margin-bottom:clamp(50px,7vw,100px)}
-.porque h2 em{font-style:normal;color:var(--latao2)}
-.versus{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--linha);border-radius:4px;overflow:hidden}
-.versus>div{padding:clamp(26px,3.6vw,56px)}
-.versus .eles{background:rgba(239,230,214,.02)}
-.versus .nos{background:linear-gradient(160deg,rgba(201,164,106,.16),rgba(23,60,64,.35));border-left:1px solid rgba(201,164,106,.35)}
-.versus h3{font-size:clamp(26px,2.4vw,38px);margin:14px 0 26px}
-.versus .eles h3{color:var(--creme2)}
-.versus ul{list-style:none;margin:0;padding:0}
-.versus li{display:flex;gap:16px;padding:16px 0;border-top:1px solid var(--linha);font-size:17px}
-.versus .eles li{color:var(--cinza)}
-.versus li::before{content:"";flex:none;width:8px;height:8px;margin-top:10px;border-radius:50%;background:var(--cinza)}
-.versus .nos li::before{background:var(--latao2)}
+/* ===== TOPO ===== */
+.topo{position:relative;height:100svh;min-height:680px;overflow:hidden;background:#0d1f22;color:#fff}
+.slides{position:absolute;inset:0}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity 1.4s var(--ease)}
+.slide.on{opacity:1}
+.slide video,.slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slide img{transform:scale(1.1);transition:transform 9s linear}
+.slide.on img{transform:scale(1)}
+.topo .veu{position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(8,18,20,.58),rgba(8,18,20,.22) 42%,rgba(8,18,20,0) 62%),linear-gradient(180deg,rgba(8,18,20,.6),rgba(8,18,20,.12) 30%,rgba(8,18,20,.18) 60%,rgba(8,18,20,.82));pointer-events:none}
+.topo .sol{position:absolute;inset:0;z-index:1;pointer-events:none;mix-blend-mode:screen;opacity:.9;background:radial-gradient(circle at var(--sx,6%) var(--sy,32%),rgba(255,178,110,.42),rgba(255,150,90,.13) 20%,transparent 46%);animation:respira 8s ease-in-out infinite alternate}
+.topo[data-luz=dir] .sol{--sx:88%;--sy:20%}.topo[data-luz=sintra] .sol{--sx:84%;--sy:6%}
+@keyframes respira{to{opacity:.6}}
+@media (min-width:901px){.slide video,.slide img{filter:blur(1.1px) saturate(1.03)}.slide video{transform:scale(1.02)}}
+.orbita{position:absolute;z-index:2;left:70%;top:46%;width:min(120vh,100vw);aspect-ratio:1;transform:translate(-50%,-50%);pointer-events:none}
+.orbita svg{width:100%;height:100%;overflow:visible}
+.orbita .a1{transform-origin:50% 50%;animation:gira 60s linear infinite}
+.orbita .a2{transform-origin:50% 50%;animation:gira 90s linear infinite reverse}
+.orbita .a3{transform-origin:50% 50%;animation:gira 120s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+.topo .nome{position:absolute;z-index:5;left:var(--g);top:22svh;text-align:left;pointer-events:none;max-width:60vw}
+.topo .nome .pre{display:block;font:600 14px "Manrope";letter-spacing:.3em;text-transform:uppercase;margin-bottom:18px;text-shadow:0 1px 12px rgba(0,0,0,.55)}
+.topo .nome b{display:block;font:400 min(10.5vw,19svh)/.9 "Marcellus";letter-spacing:.005em;text-shadow:0 2px 6px rgba(0,0,0,.18),0 10px 60px rgba(0,0,0,.45)}
+.topo .nome b span{display:inline-block}
+.topo .ele{position:absolute;z-index:4;bottom:0;left:70%;transform:translateX(-50%);height:90svh;pointer-events:none}
+.topo .ele .corpo{position:relative;height:100%;width:auto;max-width:none;display:block;filter:drop-shadow(0 0 1.2px rgba(255,214,170,.38)) drop-shadow(0 46px 70px rgba(4,12,14,.55));transition:filter 1.6s var(--ease)}
+.topo[data-luz=sintra] .ele .corpo{filter:drop-shadow(0 0 1.2px rgba(255,226,190,.3)) drop-shadow(0 46px 70px rgba(4,12,14,.5)) brightness(.97) saturate(.9) sepia(.06)}
+.topo .ele .rim{position:absolute;left:0;top:0;height:100%;width:auto;max-width:none;mix-blend-mode:screen;opacity:0;transition:opacity 1.6s var(--ease);pointer-events:none}
+.topo[data-luz=esq] .rim.e{opacity:.65}.topo[data-luz=esq] .rim.d{opacity:.4}.topo[data-luz=dir] .rim.d{opacity:.7}.topo[data-luz=sintra] .rim.d{opacity:.55}
+.topo .ele .sombra{position:absolute;left:-20%;right:-20%;bottom:-8%;height:55%;background:radial-gradient(ellipse 50% 60% at 50% 80%,rgba(4,12,14,.62),transparent 70%);pointer-events:none}
+.topo .ele::after{content:"";position:absolute;left:-30%;right:-30%;bottom:0;height:24%;background:linear-gradient(180deg,transparent,rgba(8,18,20,.85))}
+.topo .base{position:absolute;z-index:5;left:var(--g);right:var(--g);bottom:30px;display:grid;grid-template-columns:auto 1fr auto;align-items:end;gap:30px}
+.topo .nome .lema{display:block;margin-top:24px;font:400 clamp(18px,1.5vw,22px)/1.45 "Manrope";max-width:30ch;text-shadow:0 1px 14px rgba(0,0,0,.55)}
+.topo .base .txt b{display:block;font:400 26px/1.15 "Marcellus";margin-bottom:8px}
+.topo .acoes{display:flex;gap:12px;justify-content:flex-start;flex-wrap:wrap}
+.topo .conta{justify-self:end;font:400 15px "Manrope";letter-spacing:.2em;display:flex;align-items:center;gap:14px}
+.topo .conta i{width:46px;height:1px;background:rgba(255,255,255,.5)}
+.esfera{position:absolute;z-index:6;top:52%;width:66px;height:66px;margin-top:-33px;border-radius:50%;border:0;cursor:pointer;color:#fff;font-size:20px;background:radial-gradient(circle at 32% 28%,#7a7a7a,#1a1a1a 45%,#050505 75%);box-shadow:0 18px 40px rgba(0,0,0,.5),inset 0 -6px 14px rgba(0,0,0,.6);transition:transform .25s var(--ease)}
+.esfera:hover{transform:scale(1.08)}.esfera:active{transform:scale(.96)}
+.esfera{top:auto;bottom:86px;margin-top:0}.esfera.esq{right:calc(var(--g) + 80px)}.esfera.dir{right:var(--g)}
+.topo .lugar{position:absolute;z-index:5;left:var(--g);top:15svh;font:600 14px "Manrope";letter-spacing:.24em;text-transform:uppercase;opacity:.85;white-space:nowrap}
 
 
-/* ===== DOIS LADOS DA MESA ===== */
-.mesa{position:relative;aspect-ratio:16/9;border-radius:4px;overflow:hidden;margin-bottom:clamp(40px,5vw,70px);box-shadow:0 50px 120px rgba(0,0,0,.5),0 0 0 1px rgba(201,164,106,.25);user-select:none;-webkit-user-select:none;touch-action:pan-y}
-.mesa .lado{position:absolute;inset:0}
-.mesa .vendedor{z-index:1}.mesa .comprador{z-index:2}
-.mesa .lado img{width:100%;height:100%;object-fit:cover;display:block}
-.mesa .comprador{clip-path:inset(0 0 0 var(--corte))}
-.mesa .comprador img{filter:grayscale(1) contrast(1.3) brightness(1.12)}
-.mesa .comprador::before{content:"";position:absolute;inset:0;background:#2f7f84;mix-blend-mode:multiply;pointer-events:none}
-.mesa .comprador::after{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.08) 1px,transparent 1px);background-size:40px 40px}
-.mesa .vendedor img{filter:saturate(1.25) brightness(1.05)}
-.mesa .selo{position:absolute;z-index:2;transform:translate(-50%,-50%) rotate(-3deg);background:#ffd84d;color:#151515;font:600 clamp(14px,1.15vw,17px)/1.2 "Manrope";padding:9px 14px;border-radius:3px;box-shadow:0 8px 24px rgba(0,0,0,.35);white-space:nowrap}
-.mesa .selo:nth-of-type(2n){transform:translate(-50%,-50%) rotate(2deg);background:#fff}
-.mesa .nota{position:absolute;z-index:2;transform:translate(-50%,-50%);display:flex;align-items:center;gap:9px;white-space:nowrap;font:600 clamp(14px,1.05vw,16px) "Manrope";color:#fff;background:rgba(10,26,28,.82);border:1px solid rgba(226,196,143,.55);padding:8px 13px 8px 10px;border-radius:99px}
-.mesa .nota i{width:10px;height:10px;border-radius:50%;background:var(--latao2);box-shadow:0 0 0 5px rgba(226,196,143,.25);flex:none}
-.mesa .etq-lado{position:absolute;z-index:3;top:18px;font:600 14px "Manrope";letter-spacing:.16em;text-transform:uppercase;padding:9px 14px;border-radius:99px}
-.mesa .e1{left:18px;background:rgba(255,255,255,.92);color:#151515}
-.mesa .e2{right:18px;background:var(--latao);color:var(--noite)}
-.mesa[data-comparar]::after{width:2px;background:var(--latao2);box-shadow:0 0 24px rgba(226,196,143,.6);z-index:4}
-.mesa .puxador{position:absolute;z-index:5;top:50%;left:var(--corte);width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:var(--latao2);color:var(--noite);display:grid;place-items:center;font:600 18px "Manrope";letter-spacing:.1em;box-shadow:0 10px 30px rgba(0,0,0,.45);pointer-events:none}
-.mesa .k-alca{z-index:6}
-.mesa-dica{margin:-44px 0 clamp(40px,5vw,70px)}
-@media (max-width:900px){.mesa .comprador .nota:nth-of-type(n+5),.mesa .comprador .nota:nth-of-type(3),.mesa .vendedor .selo:nth-of-type(3){display:none}.mesa .selo:nth-of-type(1),.mesa .nota:nth-of-type(1){top:32%!important;left:30%!important}.mesa .selo:nth-of-type(2),.mesa .nota:nth-of-type(2){top:52%!important}.mesa .selo,.mesa .nota{font-size:14px}.mesa .etq-lado{font-size:14px;letter-spacing:.08em;max-width:44%;padding:7px 10px}.mesa{aspect-ratio:4/5}.mesa .selo,.mesa .nota{white-space:normal;max-width:44vw;text-align:center}.mesa .lado img{object-position:50% 50%}.mesa-dica{margin-top:-24px}}
-
-/* ===== A LENTE ===== */
-.lente-sec{background:var(--noite2);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
-.lente-in{padding:clamp(90px,10vw,150px) var(--g);max-width:1560px;margin:0 auto;display:grid;grid-template-columns:minmax(300px,.85fr) 1.35fr;gap:clamp(30px,5vw,90px);align-items:center}
-.lente-sec h2{font-size:clamp(40px,4.4vw,76px);margin:20px 0 20px}
-.lente-sec p.sub{color:var(--creme2);margin:0 0 28px;max-width:40ch}
-.checks{list-style:none;margin:0;padding:0;border-top:1px solid var(--linha)}
-.checks li{display:grid;grid-template-columns:48px 1fr;gap:4px 10px;padding:15px 0;border-bottom:1px solid var(--linha);opacity:.55;cursor:pointer;transition:opacity .35s var(--ease)}
-.checks li.on{opacity:1}
-.checks li span{font:600 14px "Manrope";color:var(--latao);padding-top:4px;letter-spacing:.08em}
-.checks li b{font:300 22px/1.3 "Fraunces";letter-spacing:-.01em}
-.checks li small{grid-column:2;color:var(--creme2);font-size:15px;line-height:1.5;max-height:0;overflow:hidden;transition:max-height .5s var(--ease)}
-.checks li.on small{max-height:90px}
-.anuncio{position:relative;border-radius:4px;overflow:hidden;background:#000;box-shadow:0 50px 120px rgba(0,0,0,.55),0 0 0 1px rgba(201,164,106,.25);touch-action:pan-y;cursor:none;user-select:none;-webkit-user-select:none}
-.anuncio .barra{position:absolute;z-index:5;left:16px;right:16px;top:16px;display:flex;justify-content:space-between;align-items:center;pointer-events:none}
-.anuncio .barra span{background:rgba(10,26,28,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:var(--creme);font:600 14px "Manrope";letter-spacing:.06em;padding:8px 14px;border-radius:99px;border:1px solid var(--linha)}
-.anuncio .barra span.na{background:var(--latao);color:var(--noite);border-color:transparent}
-.anuncio .quadro{position:relative;aspect-ratio:1.005}
-.anuncio .quadro>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.anuncio .raio{position:absolute;inset:0;-webkit-mask-image:radial-gradient(circle var(--r,150px) at var(--x,50%) var(--y,50%),#000 97%,transparent 100%);mask-image:radial-gradient(circle var(--r,150px) at var(--x,50%) var(--y,50%),#000 97%,transparent 100%)}
-.anuncio .raio img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.35) brightness(1.15)}
-.anuncio .raio::before{content:"";position:absolute;inset:0;z-index:1;background:#2f7f84;mix-blend-mode:multiply}
-.anuncio .raio::after{content:"";position:absolute;inset:0;z-index:1;background-image:linear-gradient(rgba(255,255,255,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.09) 1px,transparent 1px);background-size:36px 36px}
-.pino{position:absolute;z-index:2;transform:translate(-50%,-50%);display:flex;align-items:center;gap:8px;white-space:nowrap}
-.pino i{width:14px;height:14px;border-radius:50%;background:var(--latao2);box-shadow:0 0 0 6px rgba(226,196,143,.3)}
-.pino b{font:600 14px "Manrope";color:#fff;background:rgba(10,26,28,.8);padding:5px 9px;border-radius:4px}
-.anel{position:absolute;z-index:4;left:0;top:0;width:calc(var(--r,150px)*2);height:calc(var(--r,150px)*2);margin:calc(var(--r,150px)*-1) 0 0 calc(var(--r,150px)*-1);border-radius:50%;border:1px solid var(--latao2);box-shadow:0 0 0 1px rgba(0,0,0,.2),inset 0 0 40px rgba(0,0,0,.25);pointer-events:none;will-change:transform}
-.anel::after{content:attr(data-rot);position:absolute;left:50%;bottom:-34px;transform:translateX(-50%);font:600 14px "Manrope";letter-spacing:.16em;text-transform:uppercase;color:var(--latao2);white-space:nowrap;text-shadow:0 2px 10px rgba(0,0,0,.6)}
-.dica{margin-top:18px;font-size:14px;color:var(--cinza)}
-
-/* ===== PROCESSO: imagem presa que troca ===== */
-.processo .grade{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,110px);margin-top:clamp(50px,7vw,90px)}
-.processo .fotos{position:sticky;top:12svh;height:76svh;border-radius:4px;overflow:hidden;box-shadow:0 0 0 1px var(--linha)}
-.processo .fotos .f{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transform:scale(1.06);transition:opacity .9s var(--ease),transform 1.6s var(--ease)}
-.processo .fotos .f.on{opacity:1;transform:scale(1)}
-.processo .fotos .etq{position:absolute;left:20px;bottom:20px;z-index:2;font:600 14px "Manrope";letter-spacing:.18em;text-transform:uppercase;color:var(--creme);background:rgba(10,26,28,.6);padding:9px 14px;border-radius:99px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
-.passos{list-style:none;margin:0;padding:0}
-.passos li{min-height:62svh;display:flex;flex-direction:column;justify-content:center;border-top:1px solid var(--linha);opacity:.35;transition:opacity .5s var(--ease)}
-.passos li.on{opacity:1}
-.passos li span{font:300 clamp(48px,5vw,80px)/1 "Fraunces";color:var(--latao)}
-.passos li h3{font-size:clamp(30px,2.8vw,46px);margin:18px 0 14px}
-.passos li p{margin:0;color:var(--creme2);max-width:42ch}
-.passos li .mob{display:none}
-
-/* ===== ZONAS: painéis que abrem ===== */
-.zonas{padding:0 var(--g) clamp(100px,13vw,200px);max-width:1560px;margin:0 auto}
-.zonas .cab{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:clamp(40px,5vw,70px)}
-.zonas h2{font-size:clamp(40px,5.2vw,90px)}
-.paineis{display:flex;gap:12px;height:min(78svh,760px)}
-.painel{position:relative;flex:1;min-width:0;border-radius:4px;overflow:hidden;cursor:pointer;transition:flex 1s var(--ease);box-shadow:0 0 0 1px var(--linha)}
-.painel.on{flex:3.6}
-.painel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 1.4s var(--ease)}
-.painel.on img{transform:scale(1)}
-.painel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(6,18,20,.9))}
-.painel .t{position:absolute;z-index:2;left:22px;right:22px;bottom:22px}
-.painel .t b{display:block;font:300 clamp(26px,2.4vw,40px)/1 "Fraunces";white-space:nowrap}
-.painel .t small{display:block;margin-top:10px;color:var(--creme2);font-size:15px;max-width:34ch;opacity:0;transform:translateY(10px);transition:opacity .6s var(--ease) .2s,transform .6s var(--ease) .2s}
-.painel.on .t small{opacity:1;transform:none}
-@media (min-width:901px){.painel:not(.on) .t b{writing-mode:vertical-rl;transform:rotate(180deg);font-size:clamp(24px,2vw,34px)}}
-.painel .n{position:absolute;z-index:2;left:22px;top:20px;font:600 14px "Manrope";letter-spacing:.18em;color:var(--latao2)}
+/* ===== TOPO v11: filme fotorrealista de 15 s ===== */
+.topo.filme .tela{position:absolute;inset:-2%;z-index:0}
+.topo.filme video,.topo.filme .fim{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.topo.filme .fim{opacity:0;transition:opacity 1.2s var(--ease)}
+.topo.filme.acabou .fim{opacity:1}
+.topo.filme .veu{background:linear-gradient(90deg,rgba(8,18,20,.62),rgba(8,18,20,.28) 38%,rgba(8,18,20,0) 58%),linear-gradient(180deg,rgba(8,18,20,.55),rgba(8,18,20,0) 26%,rgba(8,18,20,0) 62%,rgba(8,18,20,.78))}
+.topo.filme .barras i{position:absolute;left:0;right:0;height:5.5svh;background:#05090a;z-index:3;transition:transform 1.6s var(--ease)}
+.topo.filme .barras i:first-child{top:0;transform:translateY(-100%)}.topo.filme .barras i:last-child{bottom:0;transform:translateY(100%)}
+.topo.filme.rodando .barras i{transform:none}
+.topo.filme .nome{top:24svh}
+.capitulos{justify-self:end;display:flex;align-items:flex-end;gap:6px}
+.cap-f{display:grid;gap:6px;min-width:110px;min-height:56px;padding:6px 10px;background:none;border:0;color:#fff;text-align:left;cursor:pointer;opacity:.6;transition:opacity .3s}
+.cap-f:hover,.cap-f.on{opacity:1}
+.cap-f span{font:400 15px "Manrope";letter-spacing:.2em}.cap-f small{font:600 14px "Manrope";letter-spacing:.14em;text-transform:uppercase}
+.cap-f i{display:block;height:2px;background:rgba(255,255,255,.28);overflow:hidden}.cap-f i b{display:block;height:100%;width:100%;background:var(--bronze2);transform:scaleX(0);transform-origin:left}
+.rever{flex:none;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:rgba(255,255,255,.06);color:#fff;font-size:20px;cursor:pointer;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);opacity:0;pointer-events:none;transition:opacity .4s,transform .16s var(--ease)}
+.topo.filme.acabou .rever{opacity:1;pointer-events:auto}.rever:active{transform:scale(.95)}
+@media (max-width:900px){.topo.filme .fim{object-position:77.5% 50%}.topo.filme .nome{top:auto;bottom:258px}.topo.filme .nome b{font-size:16vw}.topo.filme .nome .pre{margin-bottom:12px}.topo.filme .veu{background:linear-gradient(180deg,rgba(8,18,20,.55),rgba(8,18,20,0) 16%,rgba(8,18,20,0) 40%,rgba(8,18,20,.7) 62%,rgba(8,18,20,.9))}.capitulos{justify-self:stretch;justify-content:space-between}.cap-f{min-width:0;flex:1;padding:6px 4px}.cap-f small{white-space:nowrap;letter-spacing:.06em}.topo.filme .barras{display:none}}
+@media (prefers-reduced-motion:reduce){.topo.filme .fim{opacity:1;transition:none}}
 
 /* ===== SOBRE ===== */
-.sobre{display:grid;grid-template-columns:1fr 1.1fr;min-height:100svh;background:var(--noite2);border-top:1px solid var(--linha)}
-.sobre figure{margin:0;position:relative;overflow:hidden}
-.sobre figure img{position:absolute;inset:0;width:100%;height:115%;object-fit:cover;object-position:50% 25%}
-.sobre figure::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 60%,var(--noite2))}
-.sobre .q{padding:clamp(70px,8vw,130px) var(--g);display:flex;flex-direction:column;justify-content:center}
-.sobre h2{font-size:clamp(40px,4.6vw,76px);margin:20px 0 24px}
-.sobre p{color:var(--creme2);max-width:48ch;margin:0 0 16px}
-.sobre blockquote{margin:30px 0 0;padding-left:22px;border-left:2px solid var(--latao);font:300 clamp(22px,1.9vw,30px)/1.3 "Fraunces";color:var(--creme)}
-.sobre .fonte{margin-top:14px;color:var(--cinza);font-size:14px}
-.sobre .fonte a{color:var(--creme2);text-decoration-color:var(--latao)}
-.fatos{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px;border-top:1px solid var(--linha);padding-top:28px}
-.fatos b{display:block;font:300 clamp(34px,3.4vw,54px)/1 "Fraunces";color:var(--latao2);letter-spacing:-.03em}
-.fatos small{display:block;margin-top:10px;color:var(--creme2);font-size:14px;line-height:1.45}
-
-
-/* ===== SOBRE: capa de revista ===== */
-.sobre2{display:grid;grid-template-columns:1.05fr 1fr;min-height:100svh;background:radial-gradient(ellipse 70% 80% at 28% 55%,#17393d,#0f2629 60%,#0a1a1c);border-top:1px solid var(--linha);overflow:hidden}
-.sobre2 .palco{position:relative;min-height:100svh}
-.sobre2 .nome-fundo{position:absolute;left:-2%;right:-2%;top:16%;text-align:center;font:300 clamp(120px,15vw,280px)/.8 "Fraunces";letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.5px rgba(226,196,143,.55);white-space:nowrap;pointer-events:none}
-.sobre2 .brilho2{position:absolute;left:12%;top:20%;width:70%;aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,rgba(232,176,104,.38),rgba(232,176,104,.08) 60%,transparent);pointer-events:none}
-.sobre2 .foto{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:86%;width:auto;max-width:none;filter:drop-shadow(0 30px 60px rgba(0,0,0,.5))}
-.sobre2 .palco::after{content:"";position:absolute;left:0;right:0;bottom:0;height:18%;background:linear-gradient(180deg,transparent,#0f2629);pointer-events:none}
-.pol{position:absolute;z-index:3;margin:0;background:#f4efe6;padding:10px 10px 38px;box-shadow:0 24px 60px rgba(0,0,0,.5);transition:transform .7s var(--ease)}
+.sobre{position:relative;max-width:1560px;margin:0 auto;padding:clamp(110px,13vw,200px) var(--g)}
+.sobre .tit{font-size:clamp(70px,11vw,190px);line-height:.85;margin:24px 0 0}
+.sobre .tit .oval{display:inline-block;height:.78em;width:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 20%;border-radius:999px;vertical-align:-.06em;margin:0 -.06em;box-shadow:0 18px 40px rgba(28,27,24,.18);transform:rotate(-4deg)}
+.maven a,footer .linha a{display:inline-block;padding:11px 0;margin:-11px 0}
+.sobre .grade{display:grid;grid-template-columns:1fr 1.1fr .45fr;gap:clamp(30px,4vw,70px);margin-top:clamp(40px,5vw,80px);align-items:start}
+.sobre .frase{font:400 clamp(22px,2vw,32px)/1.3 "Marcellus";text-transform:uppercase;letter-spacing:.02em}
+.sobre .frase2{margin-top:26px;color:var(--tinta2);max-width:44ch}
+.sobre .capa{position:relative;aspect-ratio:4/5;background:radial-gradient(ellipse at 50% 40%,#fff,var(--papel2) 70%);overflow:hidden;border-radius:2px}
+.sobre .capa .nfundo{position:absolute;left:-4%;right:-4%;top:10%;text-align:center;font:400 clamp(90px,10vw,170px)/.8 "Marcellus";color:transparent;-webkit-text-stroke:1.2px rgba(156,122,79,.6);white-space:nowrap}
+.sobre .capa img.eu{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:88%;width:auto;max-width:none;filter:drop-shadow(0 24px 40px rgba(0,0,0,.25))}
+.sobre .capa .assina{position:absolute;right:6%;bottom:6%;font:400 clamp(44px,4vw,66px)/1 "Assinatura",cursive;color:var(--bronze);transform:rotate(-6deg)}
+.pol{position:absolute;z-index:3;margin:0;background:#fff;padding:9px 9px 34px;box-shadow:0 24px 50px rgba(0,0,0,.18);transition:transform .7s var(--ease)}
 .pol img{display:block;width:100%;height:100%;object-fit:cover}
-.pol figcaption{position:absolute;left:0;right:0;bottom:8px;text-align:center;font:400 26px/1 "Assinatura",cursive;color:#3a3a3a}
-.pol.p1{width:clamp(150px,13vw,220px);height:clamp(190px,17vw,290px);left:6%;top:12%;transform:rotate(-7deg)}
-.pol.p2{width:clamp(150px,13vw,220px);height:clamp(170px,15vw,250px);right:5%;bottom:14%;transform:rotate(6deg)}
-.pol:hover{transform:rotate(0) scale(1.06)}
-.sobre2 .q{position:relative;z-index:2;padding:clamp(70px,8vw,130px) var(--g) clamp(70px,8vw,130px) clamp(20px,3vw,40px);display:flex;flex-direction:column;justify-content:center}
-.sobre2 h2{font-size:clamp(44px,5vw,84px);margin:20px 0 24px}
-.sobre2 p{color:var(--creme2);max-width:48ch;margin:0 0 16px}
-.sobre2 blockquote{margin:26px 0 0;padding-left:22px;border-left:2px solid var(--latao);font:300 clamp(22px,1.9vw,30px)/1.3 "Fraunces";color:var(--creme)}
-.sobre2 .assina{font:400 clamp(54px,5vw,84px)/1 "Assinatura",cursive;color:var(--latao2);margin:22px 0 4px;transform:rotate(-4deg);transform-origin:left}
-.sobre2 .fonte{color:var(--cinza);font-size:14px}
-.sobre2 .fonte a{color:var(--creme2);text-decoration-color:var(--latao)}
-@media (max-width:900px){.sobre2{grid-template-columns:1fr}.sobre2 .palco{min-height:92svh}.sobre2 .nome-fundo{top:14%;font-size:30vw}.sobre2 .foto{height:74%}.pol.p1{left:4%;top:6%;width:30vw;height:40vw}.pol.p2{right:4%;bottom:10%;width:30vw;height:34vw}.sobre2 .q{padding:30px var(--g) 80px}}
+.pol figcaption{position:absolute;left:0;right:0;bottom:6px;text-align:center;font:400 24px/1 "Assinatura",cursive;color:#444}
+.pol:hover{transform:rotate(0) scale(1.05)!important}
+.sobre .p1{width:clamp(130px,11vw,190px);height:clamp(170px,14vw,245px);left:-6%;top:8%;transform:rotate(-8deg)}
+.sobre .p2{width:clamp(130px,11vw,190px);height:clamp(140px,12vw,205px);right:-5%;bottom:20%;transform:rotate(7deg)}
+.sobre .links{list-style:none;margin:0;padding:0;border-top:1px solid var(--linha)}
+.sobre .links a{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--linha);text-decoration:none;font-size:15px;min-height:44px}
+.sobre .links a:hover{color:var(--bronze)}
 
+/* ===== NÚMEROS ===== */
+.numeros{text-align:center;padding:clamp(60px,8vw,120px) var(--g) clamp(110px,13vw,190px);max-width:1400px;margin:0 auto}
+.numeros h2{font-size:clamp(46px,6vw,104px);margin:20px 0 clamp(50px,6vw,90px)}
+.fatos{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;border-top:1px solid var(--linha);padding-top:40px}
+.fatos small{display:block;font-size:14px;color:var(--tinta2);letter-spacing:.04em}
+.fatos b{display:flex;justify-content:center;align-items:flex-start;white-space:nowrap;font:400 clamp(48px,5vw,88px)/1 "Marcellus";margin-top:14px;letter-spacing:-.02em}
+.rola{display:inline-block;height:1em;overflow:hidden;line-height:1}
+.rola i{display:block;font-style:normal;transition:transform 1.8s var(--ease)}
+.rola i span{display:block;height:1em}
+.fatos .nota{display:block;margin-top:8px;font-size:14px;color:var(--tinta2)}
 
-/* ===== NA IMPRENSA: recorte de jornal ===== */
-.imprensa{background:var(--noite);border-top:1px solid var(--linha)}
-.imp-in{max-width:1560px;margin:0 auto;padding:clamp(100px,12vw,180px) var(--g);display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(40px,6vw,110px);align-items:center}
-.imprensa h2{font-size:clamp(40px,4.8vw,82px);margin:20px 0 22px}
-.imprensa p{color:var(--creme2);max-width:46ch;margin:0 0 30px}
-.recorte{position:relative;background:#f3eee4;color:#1b1b1b;padding:clamp(28px,3.4vw,54px);transform:rotate(-2deg);box-shadow:0 40px 100px rgba(0,0,0,.55);background-image:radial-gradient(rgba(0,0,0,.035) 1px,transparent 1px);background-size:4px 4px;clip-path:polygon(0 1.5%,4% 0,9% 1.2%,15% .2%,22% 1.4%,30% .3%,38% 1.1%,47% 0,55% 1.3%,63% .2%,72% 1.2%,80% .1%,88% 1.3%,95% .2%,100% 1%,100% 98.6%,95% 100%,88% 98.8%,80% 99.8%,72% 98.7%,63% 99.9%,55% 98.6%,47% 100%,38% 98.9%,30% 99.8%,22% 98.6%,15% 99.9%,9% 98.8%,4% 100%,0 98.7%)}
-.recorte .jornal{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;border-bottom:3px solid #b3261e;padding-bottom:12px;margin-bottom:22px}
-.recorte .jornal span{font:600 clamp(22px,2vw,30px) "Fraunces";letter-spacing:-.01em;color:#b3261e}
-.recorte .jornal small{font:600 14px "Manrope";letter-spacing:.12em;text-transform:uppercase;color:#6b6b6b}
-.recorte h3{font:600 clamp(28px,2.6vw,44px)/1.08 "Fraunces";letter-spacing:-.02em;color:#141414}
-.recorte .por{margin:16px 0 22px;font-size:16px;color:#444}
-.recorte .por b{color:#b3261e}
-.recorte .trecho{font:300 clamp(19px,1.5vw,23px)/1.4 "Fraunces";color:#222;margin:0 0 14px;max-width:none}
-.recorte .traduz{font-size:15px;color:#5a5a5a;margin:0;max-width:none;border-top:1px solid rgba(0,0,0,.12);padding-top:14px}
-@media (max-width:900px){.imp-in{grid-template-columns:1fr}.recorte{transform:rotate(-1deg)}}
+/* ===== FRASE QUE SE MONTA ===== */
+.manifesto{position:relative;height:320svh}
+.manifesto .fixo{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;place-items:center;text-align:center}
+.manifesto video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.9}
+.manifesto .fixo::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(244,241,234,.2),rgba(244,241,234,.75) 75%)}
+.manifesto .linhas{position:relative;z-index:2}
+.manifesto .l{display:block;font:400 clamp(48px,7vw,124px)/1.02 "Marcellus";color:var(--tinta);opacity:.08;transition:opacity .6s var(--ease),color .6s}
+.manifesto .l.on{opacity:1}
+.manifesto .l.ouro.on{color:var(--bronze)}
+.manifesto .final{display:block;margin-top:26px;font:400 clamp(26px,3vw,50px)/1.1 "Marcellus";letter-spacing:.04em;opacity:0;transform:translateY(20px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.manifesto .final.on{opacity:1;transform:none}
 
-/* ===== MAVEN ===== */
-.maven .cab{text-align:center;max-width:900px;margin:0 auto clamp(50px,7vw,90px)}
-.maven .cab .cap{justify-content:center}
-.maven h2{margin:20px 0 18px}
-.maven .cab p{color:var(--creme2);margin:0 auto;max-width:58ch}
-.dupla{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--linha);border-radius:4px;overflow:hidden}
-.dupla>div{padding:clamp(28px,4vw,56px)}
-.dupla>div+div{border-left:1px solid var(--linha);background:rgba(23,60,64,.35)}
-.dupla h3{font-size:clamp(28px,2.6vw,40px);margin:16px 0 20px}
-.dupla ul{list-style:none;margin:0;padding:0}
-.dupla li{padding:13px 0;border-top:1px solid var(--linha);display:flex;gap:14px;color:var(--creme2)}
-.dupla li::before{content:"";flex:none;width:6px;height:6px;margin-top:11px;border-radius:50%;background:var(--latao)}
-.dupla .lnk{display:inline-flex;align-items:center;margin-top:26px;color:var(--latao2);font-weight:600;text-decoration:none;min-height:44px}
-.dupla .lnk:hover{text-decoration:underline}
+/* ===== ZONAS: fotos que flutuam ===== */
+.zonas{position:relative;height:min(140svh,1300px);background:var(--noite);color:#fff;overflow:hidden;perspective:1200px}
+.zonas .centro{position:absolute;z-index:5;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;width:min(90vw,760px);pointer-events:none}
+.zonas h2{font-size:clamp(56px,8vw,140px)}
+.zonas .centro p{margin:18px auto 0;max-width:42ch;color:rgba(255,255,255,.75)}
+.zonas .centro .cap{color:var(--bronze2)}
+.flu{position:absolute;z-index:2;width:var(--w,200px);aspect-ratio:var(--ar,4/3);border-radius:2px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.45);transform:translate3d(0,0,var(--z,0));animation:boia var(--t,9s) ease-in-out infinite alternate;transition:width .6s var(--ease),z-index 0s}
+.flu img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s var(--ease)}
+.flu span{position:absolute;left:10px;bottom:8px;font:600 14px "Manrope";letter-spacing:.18em;text-transform:uppercase;text-shadow:0 2px 10px rgba(0,0,0,.7)}
+.flu:hover{z-index:8}.flu:hover img{transform:scale(1.08)}
+@keyframes boia{to{translate:var(--dx,10px) var(--dy,-18px)}}
 
-/* ===== CONTACTO ===== */
-.pedido{padding:clamp(100px,13vw,180px) var(--g);background:var(--creme);color:var(--noite);display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(30px,5vw,90px);align-items:start}
-.pedido .cap{color:#8a6a35}
-.pedido h2{font-size:clamp(44px,5.4vw,92px);margin:20px 0 22px}
-.pedido .lado p{color:#4f5d5a;max-width:40ch}
-.pedido .direto{margin-top:34px;padding-top:26px;border-top:1px solid rgba(10,26,28,.15);display:flex;flex-direction:column;gap:6px;font-size:15px;color:#4f5d5a}
-.pedido .direto a{color:var(--noite);font-weight:600;text-decoration:none;min-height:40px;display:inline-flex;align-items:center}
-.pedido .direto a:hover{color:#8a6a35}
-.perg{margin-bottom:28px}
-.perg legend{font:600 14px "Manrope";letter-spacing:.16em;text-transform:uppercase;color:#6b7774;margin-bottom:12px;padding:0}
+/* ===== DOIS LADOS DA MESA ===== */
+.porque{max-width:1560px;margin:0 auto;padding:clamp(110px,13vw,200px) var(--g)}
+.porque .cab{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,110px);align-items:end;margin-bottom:clamp(40px,5vw,70px)}
+.porque h2{font-size:clamp(42px,5vw,88px);margin-top:20px}
+.porque .cab p{color:var(--tinta2);max-width:44ch;margin:0}
+.mesa{position:relative;aspect-ratio:16/9;border-radius:2px;overflow:hidden;box-shadow:0 40px 100px rgba(0,0,0,.18);user-select:none;-webkit-user-select:none;touch-action:pan-y}
+.mesa .lado{position:absolute;inset:0}
+.mesa .vendedor{z-index:1}.mesa .comprador{z-index:2;clip-path:inset(0 0 0 var(--corte))}
+.mesa .lado img{width:100%;height:100%;object-fit:cover;display:block}
+.mesa .vendedor img{filter:saturate(1.25) brightness(1.05)}
+.mesa .comprador img{filter:grayscale(1) contrast(1.25) brightness(1.12)}
+.mesa .comprador::before{content:"";position:absolute;inset:0;background:#2f7f84;mix-blend-mode:multiply;pointer-events:none}
+.mesa .comprador::after{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.08) 1px,transparent 1px);background-size:40px 40px}
+.mesa .selo{position:absolute;z-index:2;transform:translate(-50%,-50%) rotate(-3deg);background:#ffd84d;color:#151515;font:600 clamp(14px,1.15vw,17px)/1.2 "Manrope";padding:9px 14px;border-radius:3px;box-shadow:0 8px 24px rgba(0,0,0,.35);white-space:nowrap}
+.mesa .selo:nth-of-type(2n){transform:translate(-50%,-50%) rotate(2deg);background:#fff}
+.mesa .nota{position:absolute;z-index:2;transform:translate(-50%,-50%);display:flex;align-items:center;gap:9px;white-space:nowrap;font:600 clamp(14px,1.05vw,16px) "Manrope";color:#fff;background:rgba(13,31,34,.85);border:1px solid rgba(201,164,106,.6);padding:8px 14px 8px 10px;border-radius:99px}
+.mesa .nota i{width:10px;height:10px;border-radius:50%;background:var(--bronze2);box-shadow:0 0 0 5px rgba(201,164,106,.25);flex:none}
+.mesa .etq-lado{position:absolute;z-index:3;top:18px;font:600 14px "Manrope";letter-spacing:.16em;text-transform:uppercase;padding:9px 14px;border-radius:99px}
+.mesa .e1{left:18px;background:rgba(255,255,255,.94);color:#151515}
+.mesa .e2{right:18px;background:var(--bronze2);color:var(--tinta)}
+.mesa[data-comparar]::after{width:2px;background:var(--bronze2);box-shadow:0 0 24px rgba(201,164,106,.6);z-index:4}
+.mesa .puxador{position:absolute;z-index:5;top:50%;left:var(--corte);width:62px;height:62px;margin:-31px 0 0 -31px;border-radius:50%;color:#fff;display:grid;place-items:center;font:600 18px "Manrope";background:radial-gradient(circle at 32% 28%,#7a7a7a,#1a1a1a 45%,#050505 75%);box-shadow:0 14px 30px rgba(0,0,0,.45);pointer-events:none}
+.mesa .k-alca{z-index:6}
+.dica{margin-top:16px;font-size:14px;color:var(--tinta2)}
+
+/* ===== SERVIÇOS: sanfona com foto ===== */
+.servicos{background:var(--nevoa)}
+.serv-in{max-width:1560px;margin:0 auto;padding:clamp(110px,13vw,200px) var(--g)}
+.servicos h2{font-size:clamp(46px,6vw,104px);margin:20px 0 clamp(40px,5vw,70px)}
+.serv{display:grid;grid-template-columns:.8fr 1.4fr;gap:clamp(24px,4vw,60px);align-items:start}
+.serv .fotob{position:sticky;top:14svh;aspect-ratio:3/4;overflow:hidden;border-radius:2px}
+.serv .fotob div{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transform:scale(1.06);transition:opacity .8s var(--ease),transform 1.4s var(--ease)}
+.serv .fotob div.on{opacity:1;transform:none}
+.acc{list-style:none;margin:0;padding:0;border-top:1px solid var(--linha)}
+.acc li{border-bottom:1px solid var(--linha)}
+.acc h3{margin:0;font-size:inherit}
+.acc button{width:100%;display:flex;align-items:baseline;gap:18px;background:none;border:0;padding:22px 0;cursor:pointer;color:var(--tinta);text-align:left;min-height:44px}
+.acc button sup{font:600 14px "Manrope";color:var(--bronze)}
+.acc button em{font:400 clamp(28px,2.8vw,46px)/1.1 "Marcellus";font-style:normal;transition:color .25s,transform .4s var(--ease)}
+.acc button:hover em{color:var(--bronze);transform:translateX(6px)}
+.acc .corpo{display:grid;grid-template-columns:200px 1fr;gap:26px;max-height:0;overflow:hidden;transition:max-height .7s var(--ease),padding .7s var(--ease)}
+.acc li.on .corpo{max-height:420px;padding-bottom:30px}
+.acc .corpo img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:2px}
+.acc .corpo p{margin:0 0 12px;color:var(--tinta2)}
+.acc .corpo ul{list-style:none;margin:0 0 18px;padding:0}
+.acc .corpo li{border:0;padding:4px 0 4px 18px;position:relative;font-size:15px;color:var(--tinta2)}
+.acc .corpo li::before{content:"";position:absolute;left:0;top:14px;width:6px;height:6px;border-radius:50%;background:var(--bronze)}
+
+/* ===== PROCESSO: cartões espalhados ===== */
+.processo{position:relative;max-width:1400px;margin:0 auto;padding:clamp(110px,13vw,190px) var(--g);min-height:110svh}
+.processo .centro{text-align:center;position:relative;z-index:2;max-width:640px;margin:0 auto}
+.processo h2{font-size:clamp(56px,8vw,140px);margin:20px 0 22px}
+.processo .centro p{color:var(--tinta2);margin:0 auto;max-width:44ch}
+.cartoes{position:relative;margin-top:40px;height:min(70svh,640px)}
+.cartao{position:absolute;width:min(300px,80vw);background:#fff;border-radius:4px;padding:22px 24px 24px;box-shadow:0 24px 60px rgba(28,27,24,.12);transform:rotate(var(--r,0deg))}
+.cartao .bar{height:3px;background:var(--papel2);border-radius:3px;overflow:hidden;margin-bottom:16px}
+.cartao .bar i{display:block;height:100%;width:0;background:var(--bronze);transition:width 1.6s var(--ease)}
+.cartao.on .bar i{width:var(--p,100%)}
+.cartao .topo2{display:flex;justify-content:space-between;font:600 14px "Manrope";color:var(--tinta2);letter-spacing:.1em}
+.cartao h3{font-size:24px;margin:14px 0 10px;text-transform:uppercase;letter-spacing:.03em}
+.cartao p{margin:0;font-size:15px;color:var(--tinta2);line-height:1.55}
+
+/* ===== IMPRENSA: arco ===== */
+.imprensa{max-width:1560px;margin:0 auto;padding:clamp(60px,8vw,120px) var(--g) clamp(110px,13vw,190px)}
+.arco{position:relative;width:min(100%,1200px);margin:0 auto;aspect-ratio:1.35;border-radius:50% 50% 0 0 / 60% 60% 0 0;overflow:hidden}
+.arco img{position:absolute;inset:0;width:100%;height:115%;object-fit:cover}
+.arco::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,31,34,0) 35%,rgba(13,31,34,.8))}
+.arco .q{position:absolute;z-index:2;left:8%;right:8%;bottom:9%;color:#fff;text-align:center}
+.arco .q .cap{color:var(--bronze2)}
+.arco blockquote{margin:18px auto 22px;max-width:30ch;font:400 clamp(26px,2.8vw,46px)/1.18 "Marcellus"}
+.arco .quem{display:inline-flex;align-items:center;gap:14px;text-align:left;background:rgba(255,255,255,.12);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:10px 20px 10px 10px;border-radius:99px;margin-bottom:22px}
+.arco .quem img{width:46px;height:46px;border-radius:50%;object-fit:cover;object-position:50% 20%;position:static}
+.arco .quem b{display:block;font:600 15px "Manrope"}
+.arco .quem small{font-size:14px;opacity:.8}
+
+/* ===== PERGUNTAS ===== */
+.faq{max-width:1400px;margin:0 auto;padding:0 var(--g) clamp(110px,13vw,190px);display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,6vw,100px)}
+.faq h2{font-size:clamp(40px,4.6vw,78px);margin-top:20px;text-transform:uppercase}
+.faq .lista{display:flex;flex-direction:column;gap:10px}
+.faq details{background:#fff;border-radius:4px;box-shadow:0 10px 30px rgba(28,27,24,.06)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:20px 24px;font:400 21px/1.3 "Marcellus";min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:300 26px/1 "Manrope";color:var(--bronze);transition:transform .3s var(--ease)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin:0;padding:0 24px 22px;color:var(--tinta2);font-size:16px}
+
+/* ===== CONTACTO (escuro) ===== */
+.contacto{background:var(--noite);color:#fff}
+.cont-in{max-width:1560px;margin:0 auto;padding:clamp(110px,13vw,190px) var(--g);display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(30px,5vw,90px)}
+.contacto .cap{color:var(--bronze2)}
+.contacto h2{font-size:clamp(48px,6vw,104px);margin:20px 0 22px}
+.contacto .lado p{color:rgba(255,255,255,.72);max-width:40ch}
+.contacto .maven{margin-top:40px;padding-top:26px;border-top:1px solid rgba(255,255,255,.14);color:rgba(255,255,255,.72);font-size:15px;max-width:46ch}
+.contacto .maven b{display:block;color:#fff;font:400 22px "Marcellus";margin-bottom:8px}
+.contacto .maven a{color:var(--bronze2)}
+.perg{margin-bottom:26px}
+.perg legend{font:600 14px "Manrope";letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:12px;padding:0}
 fieldset{border:0;margin:0;padding:0}
 .opc{display:flex;flex-wrap:wrap;gap:8px}
-.opc button{min-height:46px;padding:0 20px;border-radius:99px;border:1px solid rgba(10,26,28,.25);background:transparent;color:var(--noite);font:600 15px "Manrope";cursor:pointer;transition:transform .16s var(--ease),background .2s,border-color .2s,color .2s}
-.opc button:hover{border-color:var(--noite)}
-.opc button:active{transform:scale(.97)}
-.opc button[aria-pressed=true]{background:var(--noite);border-color:var(--noite);color:var(--creme)}
-.resumo{margin-top:12px;background:var(--noite);color:var(--creme);border-radius:4px;padding:30px}
-.resumo p{font:300 clamp(22px,2vw,30px)/1.3 "Fraunces";margin:14px 0 24px}
-.resumo p b{font-weight:600;color:var(--latao2)}
+.opc button{min-height:46px;padding:0 20px;border-radius:99px;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;font:600 15px "Manrope";cursor:pointer;transition:transform .16s var(--ease),background .2s,border-color .2s,color .2s}
+.opc button:hover{border-color:#fff}.opc button:active{transform:scale(.97)}
+.opc button[aria-pressed=true]{background:#fff;border-color:#fff;color:var(--tinta)}
+.resumo{margin-top:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:4px;padding:28px}
+.resumo .cap{color:var(--bronze2)}
+.resumo p{font:400 clamp(22px,2vw,30px)/1.3 "Marcellus";margin:14px 0 22px}
+.resumo p b{font-weight:400;color:var(--bronze2)}
+footer{background:var(--noite);color:rgba(255,255,255,.6);padding:0 var(--g) 26px;overflow:hidden}
+footer .gig{font:400 clamp(80px,20vw,400px)/.8 "Marcellus";text-align:center;white-space:nowrap;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.2);margin:0 0 30px}
+footer .linha{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:14px;border-top:1px solid rgba(255,255,255,.12);padding-top:22px}
+footer a{color:#fff}
 
-/* ===== RODAPÉ ===== */
-footer{position:relative;overflow:hidden;padding:60px var(--g) 26px;background:var(--noite)}
-footer .gig{font:300 clamp(80px,21vw,420px)/.8 "Fraunces";letter-spacing:-.05em;white-space:nowrap;color:transparent;-webkit-text-stroke:1px rgba(239,230,214,.25);background:radial-gradient(circle 240px at var(--fx,-50%) var(--fy,50%),var(--latao2),transparent 70%) text;-webkit-background-clip:text;background-clip:text;margin:10px 0 30px;text-align:center}
-footer .linha{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:14px;color:var(--cinza);border-top:1px solid var(--linha);padding-top:22px}
-footer a{color:var(--creme)}
 
-/* cursor próprio */
-.cur{position:fixed;z-index:95;left:0;top:0;width:36px;height:36px;margin:-18px 0 0 -18px;border-radius:50%;border:1px solid rgba(226,196,143,.7);pointer-events:none;transition:width .3s var(--ease),height .3s var(--ease),margin .3s var(--ease),background .3s,opacity .3s;display:grid;place-items:center;font:600 14px "Manrope";letter-spacing:.12em;color:var(--noite)}
-.cur.grande{width:84px;height:84px;margin:-42px 0 0 -42px;background:var(--latao2);border-color:transparent}
-.cur.some{opacity:0}
-.ponto{position:fixed;z-index:96;left:0;top:0;width:5px;height:5px;margin:-2.5px 0 0 -2.5px;border-radius:50%;background:var(--latao2);pointer-events:none}
-@media (hover:none){.cur,.ponto{display:none}}
+/* ===== OPORTUNIDADES ===== */
+.opor{padding:clamp(110px,13vw,190px) 0 clamp(80px,9vw,140px);overflow:hidden}
+.opor-cab{max-width:1560px;margin:0 auto clamp(40px,5vw,70px);padding:0 var(--g);display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,110px);align-items:end}
+.opor h2{font-size:clamp(46px,6vw,104px);margin-top:20px}
+.opor-cab p{color:var(--tinta2);max-width:44ch;margin:0 0 26px}
+.setas{display:flex;gap:10px}
+.seta{width:56px;height:56px;border-radius:50%;border:1px solid var(--linha);background:#fff;color:var(--tinta);font-size:20px;cursor:pointer;transition:transform .16s var(--ease),background .25s,color .25s}
+.seta:hover{background:var(--tinta);color:var(--papel)}.seta:active{transform:scale(.96)}
+.trilho-op{display:flex;gap:clamp(16px,2vw,28px);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:var(--g);padding:0 var(--g) 16px;scrollbar-width:none;outline-offset:-3px}
+.trilho-op::-webkit-scrollbar{display:none}
+.op{flex:0 0 min(420px,82vw);scroll-snap-align:start;background:#fff;border-radius:3px;overflow:hidden;box-shadow:0 24px 60px rgba(28,27,24,.08);display:flex;flex-direction:column}
+.op .foto{position:relative;aspect-ratio:4/5;overflow:hidden}
+.op .foto img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.2s var(--ease)}
+.op:hover .foto img{transform:scale(1.05)}
+.op .tag{position:absolute;left:16px;bottom:16px;background:rgba(13,31,34,.82);color:#fff;font:600 14px "Manrope";letter-spacing:.14em;text-transform:uppercase;padding:8px 14px;border-radius:99px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.demo{position:absolute;right:14px;top:14px;background:rgba(255,255,255,.92);color:var(--tinta);font:600 14px "Manrope";letter-spacing:.12em;text-transform:uppercase;padding:7px 12px;border-radius:99px;border:1px dashed rgba(28,27,24,.35)}
+.op .info{padding:24px 26px 28px;display:flex;flex-direction:column;gap:10px;flex:1}
+.op .info small{font:600 14px "Manrope";letter-spacing:.16em;text-transform:uppercase;color:var(--bronze-t)}
+.op h3{font-size:clamp(26px,2.2vw,34px);line-height:1.1}
+.op .info p{margin:0;color:var(--tinta2);font-size:15px;line-height:1.6;flex:1}
+.bt.linha{background:transparent;color:var(--tinta);box-shadow:inset 0 0 0 1px var(--tinta);min-height:48px;padding:0 24px;align-self:flex-start;margin-top:8px}.bt.linha:hover{background:var(--tinta);color:var(--papel)}
+.aviso-demo{max-width:1560px;margin:18px auto 0;padding:0 var(--g);font-size:14px;color:var(--tinta2)}
+
+/* ===== TESTEMUNHOS ===== */
+.test{background:var(--papel2)}
+.test-in{max-width:1400px;margin:0 auto;padding:clamp(110px,13vw,190px) var(--g);text-align:center}
+.test h2{font-size:clamp(46px,6vw,104px);margin:20px 0 18px}
+.test .sub{color:var(--tinta2);max-width:48ch;margin:0 auto clamp(40px,5vw,70px)}
+.t-grade{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,28px);text-align:left}
+.t{position:relative;margin:0;background:var(--papel);border-radius:3px;padding:44px 30px 30px;min-height:320px;display:flex;flex-direction:column;box-shadow:0 20px 50px rgba(28,27,24,.06)}
+.t .aspas{font:400 96px/.6 "Marcellus";color:var(--bronze2);height:40px}
+.t blockquote{margin:18px 0 26px;font:400 clamp(20px,1.6vw,24px)/1.4 "Marcellus";flex:1}
+.t figcaption b{display:block;font:600 15px "Manrope"}.t figcaption small{font-size:14px;color:var(--tinta2)}
+.t.vazio blockquote{display:flex;flex-direction:column;gap:14px}
+.t.vazio .lv{display:block;height:12px;border-radius:6px;background:linear-gradient(90deg,rgba(156,122,79,.16),rgba(156,122,79,.06))}
+.t.vazio .lv.c{width:62%}
+
+/* ===== RAPHAEL × MAVEN ===== */
+.mvsec{background:var(--petroleo);color:#fff}
+.mvsec-in{max-width:1560px;margin:0 auto;padding:clamp(110px,13vw,190px) var(--g)}
+.mvsec .cap{color:var(--bronze2)}
+.mvsec h2{font-size:clamp(44px,5.6vw,96px);margin:20px 0 clamp(50px,6vw,90px);max-width:16ch}
+.duas{display:grid;grid-template-columns:1fr auto 1fr;gap:clamp(24px,4vw,70px);align-items:stretch}
+.duas .col{border-top:1px solid rgba(255,255,255,.2);padding-top:34px}
+.duas .x{font:300 clamp(40px,4vw,64px)/1 "Marcellus";color:var(--bronze2);align-self:center}
+.duas .ret{width:96px;height:96px;border-radius:50%;object-fit:cover;object-position:50% 20%;margin-bottom:22px;box-shadow:0 0 0 1px rgba(201,164,106,.6),0 0 0 7px rgba(201,164,106,.12)}
+.duas h3{font-size:clamp(30px,2.6vw,42px)}
+.duas .cargo{display:block;margin-top:8px;font:600 14px "Manrope";letter-spacing:.16em;text-transform:uppercase;color:var(--bronze2)}
+.duas ul{list-style:none;margin:26px 0 0;padding:0}
+.duas li{padding:12px 0 12px 26px;border-bottom:1px solid rgba(255,255,255,.1);position:relative;color:rgba(255,255,255,.84)}
+.duas li::before{content:"";position:absolute;left:0;top:23px;width:12px;height:1px;background:var(--bronze2)}
+.mvn{font:400 clamp(40px,4vw,64px)/1 "Marcellus";letter-spacing:.32em}
+.mvn small{display:block;margin-top:12px;font:600 14px "Manrope";letter-spacing:.3em;text-transform:uppercase;color:var(--bronze2)}
+.duas .esc{margin:24px 0 0;color:rgba(255,255,255,.7);font-size:15px}
+.lks{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.lks a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:99px;border:1px solid rgba(255,255,255,.3);text-decoration:none;font:600 14px "Manrope";transition:background .25s,color .25s}
+.lks a:hover{background:#fff;color:var(--tinta)}
+
+/* ===== AGENDAR ===== */
+.agendar{max-width:1560px;margin:0 auto;padding:clamp(110px,13vw,190px) var(--g);display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,90px);align-items:start}
+.agendar h2{font-size:clamp(46px,6vw,104px);margin:20px 0 22px}
+.agendar .txt p{color:var(--tinta2);max-width:42ch}
+.agendar .passos-a{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:12px}
+.agendar .passos-a li{display:flex;gap:14px;align-items:baseline;color:var(--tinta2)}
+.agendar .passos-a b{font:400 22px "Marcellus";color:var(--bronze-t)}
+.cartao-ag{background:#fff;border-radius:4px;padding:clamp(24px,3vw,40px);box-shadow:0 30px 80px rgba(28,27,24,.1)}
+.cartao-ag .perg legend{color:var(--tinta2)}
+.cartao-ag .opc button{border-color:var(--linha);color:var(--tinta)}
+.cartao-ag .opc button:hover{border-color:var(--tinta)}
+.cartao-ag .opc button[aria-pressed=true]{background:var(--tinta);border-color:var(--tinta);color:#fff}
+.campo{display:grid;gap:8px;margin-bottom:22px}
+.campo label{font:600 14px "Manrope";letter-spacing:.18em;text-transform:uppercase;color:var(--tinta2)}
+.campo input{min-height:52px;border:1px solid var(--linha);border-radius:6px;padding:0 16px;font:400 17px "Manrope";color:var(--tinta);background:var(--papel)}
+.campo input:focus{border-color:var(--bronze);outline:none;box-shadow:0 0 0 3px rgba(156,122,79,.25)}
+.campo .erro{color:#9b2c1f;font-size:14px;min-height:20px}
+.fuso{font-size:14px;color:var(--tinta2);margin:-6px 0 22px}
+.dias{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}
+.dias button{flex:none;text-transform:capitalize}
+
+/* ===== WHATSAPP FLUTUANTE ===== */
+.wa{position:fixed;z-index:45;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));display:inline-flex;align-items:center;gap:0;height:54px;padding:0 15px;border-radius:99px;background:rgba(13,31,34,.86);color:#fff;text-decoration:none;box-shadow:0 14px 34px rgba(0,0,0,.28),inset 0 0 0 1px rgba(201,164,106,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);opacity:0;transform:translateY(16px) scale(.96);pointer-events:none;transition:opacity .4s var(--ease),transform .4s var(--ease),gap .3s var(--ease)}
+.wa.on{opacity:1;transform:none;pointer-events:auto}
+.wa svg{width:24px;height:24px;flex:none}
+.wa span{max-width:0;overflow:hidden;white-space:nowrap;font:600 14px "Manrope";letter-spacing:.06em;transition:max-width .4s var(--ease)}
+.wa:hover,.wa:focus-visible{gap:10px}.wa:hover span,.wa:focus-visible span{max-width:140px}
+.wa:active{transform:scale(.97)}
+footer .priv{display:block;margin-top:12px;font-size:14px;color:rgba(255,255,255,.5)}
+
+/* cursor */
+.cur{position:fixed;z-index:95;left:0;top:0;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;border:1px solid rgba(156,122,79,.8);pointer-events:none;mix-blend-mode:difference;opacity:0;transition:opacity .3s,width .3s var(--ease),height .3s var(--ease),margin .3s var(--ease),background .3s}
+.cur.grande{width:80px;height:80px;margin:-40px 0 0 -40px;background:rgba(201,164,106,.9);mix-blend-mode:normal}
+@media (hover:none){.cur{display:none}}
 
 /* ===== CELULAR ===== */
 @media (max-width:900px){
-  .menu{top:46px}.menu nav a:not(.fala){display:none}.menu .marca small{display:none}
-  .voo-hero .nomao{top:19svh;font-size:21.5vw}
-  .voo-hero .ele{left:54%;height:60svh;bottom:28svh}
-  .voo-hero .ele::after{height:30%}
-  .voo-hero .texto{left:var(--g);right:var(--g);width:auto;bottom:5svh}
-  .voo-hero h1{font-size:clamp(26px,7.4vw,34px);margin:12px 0 10px}
-  .voo-hero .sub{font-size:15px;margin-bottom:16px}
-  .voo-hero .lado,.rumo,.voo-hero .role{display:none}
-  .voo-hero .veu{background:linear-gradient(180deg,rgba(6,18,20,.7),rgba(6,18,20,.35) 32%,transparent 48%,rgba(6,18,20,.94) 78%)}
-  .porque .cab,.versus,.lente-in,.processo .grade,.sobre,.dupla,.pedido{grid-template-columns:1fr}
-  .versus .nos{border-left:0;border-top:1px solid rgba(201,164,106,.35)}
-  .processo .fotos{display:none}
-  .passos li{min-height:0;padding:34px 0;opacity:1}
-  .passos li .mob{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;margin-bottom:22px}
-  .paineis{height:auto;flex-direction:column}
-  .painel,.painel.on{flex:none;height:56svh}
-  .painel .t small{opacity:1;transform:none}
-  .sobre figure{min-height:80svh}.sobre figure::after{background:linear-gradient(180deg,transparent 60%,var(--noite2))}
-  .dupla>div+div{border-left:0;border-top:1px solid var(--linha)}
-  .fatos{grid-template-columns:1fr;gap:20px}
-  .anuncio{cursor:auto}
+  .menu nav a:not(.fala){display:none}
+  .topo .nome{top:14svh;left:0;right:0;max-width:none;text-align:center}.topo .nome b{font-size:18vw}.topo .lugar{left:50%;transform:translateX(-50%);top:9svh}.orbita{left:50%;top:52%}.topo .ele{left:50%}.topo .acoes{justify-content:center}
+  .topo .ele{height:55svh;bottom:20svh}
+  .topo .base{grid-template-columns:1fr;bottom:22px;gap:14px}.topo .nome .lema{display:none}.topo .conta{justify-self:center}
+  .esfera{width:48px;height:48px;bottom:auto;top:46%}.esfera.esq{right:auto;left:10px}.esfera.dir{right:10px}.menu .marca{font-size:0;gap:0}.menu .marca i{font-size:15px}.topo .lugar{display:none}.topo .nome{z-index:3;top:11svh}.topo .ele{height:50svh;bottom:15svh}
+  .orbita{width:150vw}
+  .sobre .grade{grid-template-columns:1fr}.sobre .p1{left:2%}.sobre .p2{right:2%}
+  .fatos{grid-template-columns:1fr 1fr;row-gap:40px}
+  .flu{--w:130px!important}
+  .porque .cab,.serv,.faq,.cont-in,.opor-cab,.agendar,.duas{grid-template-columns:1fr}.duas .x{justify-self:start}.t-grade{grid-template-columns:1fr}.t{min-height:0}
+  .topo .veu{background:linear-gradient(180deg,rgba(8,18,20,.72),rgba(8,18,20,.2) 36%,rgba(8,18,20,.22) 60%,rgba(8,18,20,.86))}.topo .sol{--sx:20%;--sy:20%}
+  .wa{height:50px;padding:0 13px}
+  .serv .fotob{display:none}
+  .acc .corpo{grid-template-columns:1fr}
+  .mesa{aspect-ratio:4/5}.mesa .selo,.mesa .nota{white-space:normal;max-width:44vw;text-align:center;font-size:14px}
+  .mesa .comprador .nota:nth-of-type(n+5),.mesa .comprador .nota:nth-of-type(3),.mesa .vendedor .selo:nth-of-type(3){display:none}
+  .mesa .selo:nth-of-type(1),.mesa .nota:nth-of-type(1){top:32%!important;left:30%!important}.mesa .selo:nth-of-type(2),.mesa .nota:nth-of-type(2){top:52%!important}
+  .mesa .etq-lado{max-width:44%;padding:7px 10px;letter-spacing:.06em}
+  .cartoes{height:auto;display:flex;flex-direction:column;gap:16px;align-items:center}.cartao{position:relative;left:auto!important;top:auto!important;transform:none}
+  .arco{aspect-ratio:3/4;border-radius:50% 50% 0 0 / 30% 30% 0 0}
 }
-@media (prefers-reduced-motion:reduce){.checks li{opacity:1}.checks li small{max-height:none}.passos li{opacity:1}}
+@media (prefers-reduced-motion:reduce){.orbita .a1,.orbita .a2,.orbita .a3,.flu,.topo .sol{animation:none}.wa{transition:none}.manifesto .l{opacity:1}.manifesto .final{opacity:1;transform:none}}
 </style>
 </head>
 <body>
+<a class="salta" href="#conteudo">Saltar para o conteúdo</a>
 <div class="abre" aria-hidden="true"><div class="mono"><span>R</span><b>A</b></div><div class="fio"><i></i></div></div>
 <div class="grao" aria-hidden="true"></div>
-<div class="cur" aria-hidden="true"></div><div class="ponto" aria-hidden="true"></div>
-<div class="aviso">Pré-visualização Kinora para Raphael Afonso</div>
+<div class="cur" aria-hidden="true"></div>
 
-<div class="menu">
-  <a class="marca" href="#topo"><span class="ra">RA</span><span>Raphael Afonso<small>Consultor do comprador · Maven</small></span></a>
-  <nav aria-label="Principal">
-    <a href="#porque">Porquê</a><a href="#processo">Como trabalho</a><a href="#zonas">Zonas</a><a href="#sobre">Sobre</a>
-    <a class="fala" href="#contacto" data-ima=".2">Falar comigo</a>
-  </nav>
+<div class="menu" id="menu">
+  <a class="marca" href="#topo"><i>RA</i>Raphael Afonso</a>
+  <nav aria-label="Principal"><a href="#sobre">Sobre</a><a href="#oportunidades">Oportunidades</a><a href="#servicos">Serviços</a><a href="#maven">Maven</a><a href="#perguntas">Perguntas</a><a class="lang" href="en/" hreflang="en" lang="en" aria-label="English version">EN</a><a class="fala" href="#agendar">Agendar consultoria</a><button class="mmenu" id="mmenu" aria-expanded="false" aria-controls="painel">Menu</button></nav>
+</div>
+<div class="painel" id="painel" hidden><button class="fecha" id="fecha">Fechar</button><nav aria-label="Menu"><a href="#sobre">Sobre</a><a href="#oportunidades">Oportunidades</a><a href="#servicos">Serviços</a><a href="#testemunhos">Testemunhos</a><a href="#maven">Maven</a><a href="#perguntas">Perguntas</a><a href="#agendar">Agendar consultoria</a></nav><div class="pl"><a href="en/" hreflang="en" lang="en">English</a><a href="#contacto">Contacto</a></div>
 </div>
 
-<section class="voo-hero" id="topo" data-camadas data-forca="26">
-  <video id="topo-video" autoplay muted loop playsinline preload="auto" poster="video/topo-poster.webp" aria-label="Voo de câmara sobre Lisboa ao fim da tarde, dos telhados de Alfama até ao terraço de uma moradia com piscina e para dentro da sala"></video>
+<main id="conteudo">
+<section class="topo filme" id="topo" data-camadas data-forca="14">
+  <div class="tela" data-prof="-.15"><video id="filme" muted playsinline preload="metadata" poster="video/abertura-poster.webp" aria-label="Voo de câmara sobre Lisboa ao fim da tarde que desce até uma casa de luxo e revela Raphael Afonso no terraço"></video>
+    <img class="fim" id="filme-fim" src="video/abertura-fim.webp" alt="" aria-hidden="true" width="1920" height="1080"></div>
   <div class="veu" aria-hidden="true"></div>
-  <div class="c1">
-    <div class="nomao" data-prof=".35" aria-hidden="true">AFONSO</div>
-    <div class="ele" data-prof=".8"><img src="img/raph-tratado.webp" alt="Raphael Afonso, de fato escuro e camisa branca" width="1300" height="1810"></div>
-    <div class="texto">
-      <div class="cap num">Consultor imobiliário do comprador</div>
-      <h1>Compre casa em Portugal com alguém do seu lado.</h1>
-      <p class="sub">Represento apenas quem compra. Nunca o vendedor.</p>
-      <div class="acoes"><a class="bt" href="#contacto" data-ima=".2">Marcar uma conversa</a><a class="bt linha" href="#processo">Como trabalho</a></div>
+  <div class="barras" aria-hidden="true"><i></i><i></i></div>
+  <div class="lugar" id="lugar" aria-live="polite">Lisboa · Vista do alto</div>
+  <h1 class="nome" data-prof=".35"><span class="pre">O seu consultor na compra de casa em Portugal</span><b id="nm1">Raphael</b><b id="nm2">Afonso</b><span class="lema">Represento apenas quem compra. Nunca o vendedor.</span></h1>
+  <div class="base">
+    <div class="acoes"><a class="bt" href="#agendar" data-ima=".2">Agendar consultoria</a><a class="bt contorno" href="#oportunidades">Ver oportunidades</a></div>
+    <div class="capitulos" role="group" aria-label="Capítulos do filme">
+      <button class="cap-f" data-t="0" aria-label="Capítulo 1: Lisboa"><span>01</span><small>Lisboa</small><i><b></b></i></button>
+      <button class="cap-f" data-t="5.2" aria-label="Capítulo 2: O imóvel"><span>02</span><small>O imóvel</small><i><b></b></i></button>
+      <button class="cap-f" data-t="9" aria-label="Capítulo 3: O terraço"><span>03</span><small>O terraço</small><i><b></b></i></button>
+      <button class="rever" id="rever" aria-label="Ver o filme de novo">↻</button>
     </div>
-    <div class="lado"><b>Raphael Afonso</b>Chief Broker<br>Maven Investment Management</div>
   </div>
-  <button class="som" id="pausa" aria-label="Pausar o vídeo">❚❚</button>
-  <div class="role" aria-hidden="true">Deslize</div>
 </section>
 
-<section class="sec porque" id="porque" aria-label="Porquê um consultor do comprador">
-  <div class="cab">
+<section class="sobre" id="sobre" aria-label="Sobre mim">
+  <div class="cap" data-entra>Raphael Afonso · Chief Broker na Maven</div>
+  <h2 class="tit" data-entra>Sobre <img class="oval" src="img/raph-retrato.webp" alt="Raphael Afonso" width="1080" height="1440"> mim</h2>
+  <div class="grade">
     <div>
-      <div class="cap num" data-entra>Porquê um consultor do comprador</div>
-      <h2 data-texto style="margin-top:22px">Em Portugal, quem lhe mostra a casa costuma trabalhar <em>para quem a vende.</em></h2>
+      <p class="frase" data-texto>Represento apenas quem compra. Encontro, analiso e negoceio a casa certa para viver ou investir em Portugal.</p>
+      <p class="frase2" data-entra>Há mais de quatro anos acompanho compradores internacionais. Uns querem estar em todas as visitas; outros preferem delegar tudo. Avalio cada imóvel como se fosse eu a comprar e digo-lhe a verdade, mesmo quando não é o que quer ouvir.</p>
     </div>
-    <p class="lead" data-entra>Não é uma crítica: é assim que o mercado funciona. Mas quem compra, sobretudo a partir do estrangeiro, precisa de alguém que defenda os seus interesses: no preço, nos riscos e nas decisões.</p>
+    <div class="capa" data-entra>
+      <div class="nfundo" aria-hidden="true">Raphael</div>
+      <img class="eu" src="img/sobre-sorriso.webp" alt="Raphael Afonso a sorrir, de camisola de gola alta" width="1080" height="1080" loading="lazy">
+      <figure class="pol p1"><img src="img/polaroid-cascais.webp" alt="Raphael Afonso de fato junto ao mar em Cascais" width="700" height="934" loading="lazy"><figcaption>Cascais</figcaption></figure>
+      <figure class="pol p2"><img src="img/polaroid-porto.webp" alt="Vista sobre o rio Douro, no Porto" width="700" height="700" loading="lazy"><figcaption>Porto</figcaption></figure>
+      <div class="assina" aria-hidden="true">Raphael Afonso</div>
+    </div>
+    <ul class="links" data-entra><li><a href="#servicos">Serviços <span>↘</span></a></li><li><a href="#zonas">Zonas <span>↘</span></a></li><li><a href="#perguntas">Perguntas <span>↘</span></a></li><li><a href="#contacto">Contacto <span>↘</span></a></li></ul>
+  </div>
+</section>
+
+<section class="numeros" aria-label="Em números">
+  <div class="cap" data-entra>Porquê comigo</div>
+  <h2 data-texto>Mais do que um agente.</h2>
+  <div class="fatos">
+    <div><small>Com compradores internacionais</small><b><span class="rola" data-rola="4"></span>+</b><span class="nota">anos</span></div>
+    <div><small>Da Maven Investment Management em Portugal</small><b><span class="rola" data-rola="12"></span>+</b><span class="nota">anos</span></div>
+    <div><small>Ocupação dos imóveis adquiridos</small><b>≈<span class="rola" data-rola="100"></span>%</b><span class="nota">próxima de 100%, segundo o artigo</span></div>
+    <div><small>Clientes satisfeitos</small><b>Centenas</b><span class="nota">com os imóveis que comprámos juntos</span></div>
+  </div>
+</section>
+
+<section class="manifesto" id="manifesto" aria-label="O meu trabalho">
+  <div class="fixo">
+    <video id="cortina" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+    <div class="linhas">
+      <span class="l">Analiso</span><span class="l">Negoceio</span><span class="l ouro">Protejo</span>
+      <span class="final">O seu investimento em Portugal</span>
+    </div>
+  </div>
+</section>
+
+<section class="zonas" id="zonas" aria-label="Zonas onde trabalho">
+  <div class="centro"><div class="cap">Onde trabalho</div><h2 style="margin-top:18px">Zonas</h2><p>De um T1 para arrendar em Alfama a uma quinta em Sintra. Passe o rato pelas fotografias.</p></div>
+  <div id="flutua"></div>
+</section>
+
+
+<section class="opor" id="oportunidades" aria-label="Oportunidades selecionadas">
+  <div class="opor-cab">
+    <div><div class="cap" data-entra>Oportunidades selecionadas</div><h2 data-texto>Oportunidades com critério.</h2></div>
+    <div><p data-entra>Nem todas as boas oportunidades chegam aos portais. Peça a lista atual: envio-lhe apenas o que já passou pela minha análise.</p>
+      <div class="setas"><button class="seta" id="op-ant" aria-label="Oportunidade anterior">←</button><button class="seta" id="op-seg" aria-label="Oportunidade seguinte">→</button></div></div>
+  </div>
+  <div class="trilho-op" id="trilho-op" tabindex="0" role="region" aria-label="Oportunidades (exemplos de demonstração)">
+    <article class="op"><div class="foto"><img src="img/villa.webp" alt="Imagem ilustrativa: moradia com piscina vista de cima" width="1131" height="1125" loading="lazy"><span class="demo">Demonstração</span><span class="tag">Para investir</span></div><div class="info"><small>Algarve · exemplo</small><h3>Moradia com piscina</h3><p>Tipologia, área e preço enviados a pedido, com a minha análise de rendimento e de revenda.</p><a class="bt linha" href="#" data-op="Moradia com piscina, Algarve">Pedir dossier →</a></div></article>
+    <article class="op"><div class="foto"><img src="img/k3.webp" alt="Imagem ilustrativa: terraço com piscina e oliveiras em Lisboa" width="1600" height="893" loading="lazy"><span class="demo">Demonstração</span><span class="tag">Para viver</span></div><div class="info"><small>Lisboa · exemplo</small><h3>Penthouse com terraço</h3><p>Antes da visita, verifico licenças, obras, condomínio e o que pode ser construído à frente da vista.</p><a class="bt linha" href="#" data-op="Penthouse com terraço, Lisboa">Pedir dossier →</a></div></article>
+    <article class="op"><div class="foto"><img src="img/z-cascais.webp" alt="Imagem ilustrativa: casas junto ao mar em Cascais" width="1200" height="1600" loading="lazy"><span class="demo">Demonstração</span><span class="tag">Para viver</span></div><div class="info"><small>Linha de Cascais · exemplo</small><h3>Casa junto ao mar</h3><p>Comparo o preço com vendas reais da zona e digo-lhe com franqueza se vale a pena.</p><a class="bt linha" href="#" data-op="Casa junto ao mar, Linha de Cascais">Pedir dossier →</a></div></article>
+    <article class="op"><div class="foto"><img src="img/k4.webp" alt="Imagem ilustrativa: sala luminosa com vista sobre Lisboa" width="1600" height="893" loading="lazy"><span class="demo">Demonstração</span><span class="tag">Para arrendar</span></div><div class="info"><small>Lisboa · exemplo</small><h3>Apartamento para arrendamento</h3><p>Analiso a procura de arrendamento, os custos e a liquidez antes de lhe recomendar a compra.</p><a class="bt linha" href="#" data-op="Apartamento para arrendamento, Lisboa">Pedir dossier →</a></div></article>
+  </div>
+  <p class="aviso-demo">Exemplos de demonstração com imagens ilustrativas. Os imóveis reais são publicados apenas com autorização dos proprietários.</p>
+</section>
+
+<section class="porque" id="porque" aria-label="Porquê um consultor do comprador">
+  <div class="cab">
+    <div><div class="cap" data-entra>Porquê um consultor do comprador</div><h2 data-texto>Dois lados da mesa.</h2></div>
+    <p data-entra>Em Portugal, quem lhe mostra a casa costuma trabalhar para quem a vende. Arraste a linha: de um lado, o que o anúncio diz; do outro, o que eu verifico antes de lhe recomendar uma compra.</p>
   </div>
   <div class="mesa" id="mesa" data-comparar="Arraste para ver o anúncio e a análise" style="--corte:50%">
-    <div class="lado vendedor"><img src="img/mesa.webp" alt="Terraço de uma casa em Lisboa com piscina, oliveiras e sala aberta, como aparece num anúncio" width="1920" height="1072" loading="lazy">
+    <div class="lado vendedor"><img src="img/mesa.webp" alt="Terraço de uma casa em Lisboa com piscina e oliveiras, como aparece num anúncio" width="1920" height="1072" loading="lazy">
       <span class="selo" style="left:13%;top:18%">Oportunidade única!</span>
       <span class="selo" style="left:50%;top:40%">Pronto a habitar!</span>
       <span class="selo" style="left:84%;top:26%">Vista deslumbrante sobre o Tejo!</span>
       <span class="selo" style="left:45%;top:80%">Piscina privativa!</span>
-      <span class="etq-lado e1">O anúncio · do lado do vendedor</span></div>
+      <span class="etq-lado e1">O anúncio · lado do vendedor</span></div>
     <div class="lado comprador" aria-hidden="true"><img src="img/mesa.webp" alt="" width="1920" height="1072" loading="lazy">
       <span class="nota" style="left:13%;top:18%"><i></i>Preço: comparar com vendas reais da zona</span>
       <span class="nota" style="left:50%;top:40%"><i></i>Obras feitas: há licença?</span>
@@ -374,267 +551,278 @@ footer a{color:var(--creme)}
       <span class="etq-lado e2">O meu olhar · do seu lado</span></div>
     <span class="puxador" aria-hidden="true">‹ ›</span>
   </div>
-  <p class="dica mesa-dica">Arraste a linha: de um lado, o que o anúncio diz; do outro, o que eu verifico.</p>
-  <div class="versus" data-entra="filhos">
-    <div class="eles"><div class="cap" style="color:var(--cinza)">Agente do vendedor</div><h3>Defende quem vende.</h3>
-      <ul><li>É contratado pelo vendedor</li><li>O objetivo é vender ao melhor preço para o vendedor</li><li>Mostra sobretudo os imóveis da própria carteira</li><li>Destaca o que o imóvel tem de bom</li></ul></div>
-    <div class="nos"><div class="cap">Raphael, consultor do comprador</div><h3>Defende quem compra.</h3>
-      <ul><li>Trabalha só para si</li><li>Negoceia o melhor preço e as melhores condições para si</li><li>Procura no mercado o que encaixa no seu objetivo</li><li>Analisa também os riscos, antes de se apaixonar pelo anúncio</li></ul></div>
-  </div>
+  <p class="dica">Arraste a linha sobre a fotografia. No telemóvel, com o dedo.</p>
 </section>
 
-<section class="lente-sec" id="lente" aria-label="O que o anúncio não lhe diz">
-  <div class="lente-in">
-    <div>
-      <div class="cap num">A análise</div>
-      <h2 data-texto>O que o anúncio não lhe diz.</h2>
-      <p class="sub" data-entra>Um anúncio mostra a luz, a piscina e o jardim. Passe a lente sobre a moradia e veja o que eu verifico antes de qualquer visita.</p>
-      <ol class="checks" id="checks">
-        <li><span>01</span><b>Estrutura e licenças</b><small>Telhado, paredes, licença de utilização. Problemas estruturais são o que mais escapa a quem compra sozinho.</small></li>
-        <li><span>02</span><b>O bairro</b><small>Parece ótimo nas fotografias. Mas como se vive lá todos os dias, e para onde está a evoluir?</small></li>
-        <li><span>03</span><b>Preço face ao mercado</b><small>Está a pagar o valor de mercado ou o valor do anúncio? Pagar a mais é o erro mais comum.</small></li>
-        <li><span>04</span><b>Procura de arrendamento</b><small>Vai arrendar bem, e durante quanto tempo do ano? A renda cobre a prestação?</small></li>
-        <li><span>05</span><b>Liquidez</b><small>Se vender daqui a dez anos, quem é que compra?</small></li>
-        <li><span>06</span><b>Custos de manutenção</b><small>Piscina, jardim, condomínio. Quanto custa manter tudo isto?</small></li>
+<section class="servicos" id="servicos" aria-label="Serviços">
+  <div class="serv-in">
+    <div class="cap" data-entra>O que faço por si</div>
+    <h2 data-texto>Do início às chaves.</h2>
+    <div class="serv">
+      <div class="fotob" aria-hidden="true"><div class="on" style="background-image:url(img/p-pesquisa.webp)"></div><div style="background-image:url(img/villa.webp)"></div><div style="background-image:url(img/p-visita.webp)"></div><div style="background-image:url(img/p-negociacao.webp)"></div><div style="background-image:url(img/p-chaves.webp)"></div></div>
+      <ol class="acc" id="acc">
+        <li class="on"><h3><button aria-expanded="true"><sup>01.</sup><em>Pesquisa e seleção</em></button></h3><div class="corpo"><img src="img/p-pesquisa.webp" alt="Mapa de Lisboa com zonas assinaladas e uma lupa" width="1200" height="1500" loading="lazy"><div><p>Procuro no mercado o que encaixa no seu objetivo, e não só na carteira de uma agência.</p><ul><li>Para viver, para investir ou as duas coisas</li><li>Zona, tipologia, orçamento e prazos</li><li>Só lhe apresento o que passa na minha análise</li></ul><a class="bt escuro" href="#contacto">Marcar uma conversa</a></div></div></li>
+        <li><h3><button aria-expanded="false"><sup>02.</sup><em>Análise do imóvel</em></button></h3><div class="corpo"><img src="img/villa.webp" alt="Moradia com piscina vista de cima" width="1131" height="1125" loading="lazy"><div><p>Antes de qualquer visita, olho para o que o anúncio não mostra.</p><ul><li>Estrutura, obras e licenças</li><li>Preço face às vendas reais da zona</li><li>Procura de arrendamento e facilidade de revenda</li><li>Custos de manutenção e condomínio</li></ul><a class="bt escuro" href="#contacto">Marcar uma conversa</a></div></div></li>
+        <li><h3><button aria-expanded="false"><sup>03.</sup><em>Visitas</em></button></h3><div class="corpo"><img src="img/p-visita.webp" alt="Apartamento renovado com janelas altas" width="1200" height="1500" loading="lazy"><div><p>Consigo presente ou à distância: vou eu por si e mostro-lhe tudo.</p><ul><li>Visitas acompanhadas</li><li>Visitas em seu nome, com fotografias e vídeo</li><li>Uma opinião honesta sobre cada imóvel</li></ul><a class="bt escuro" href="#contacto">Marcar uma conversa</a></div></div></li>
+        <li><h3><button aria-expanded="false"><sup>04.</sup><em>Negociação</em></button></h3><div class="corpo"><img src="img/p-negociacao.webp" alt="Mãos a rever documentos de um imóvel" width="1200" height="1500" loading="lazy"><div><p>Negoceio o preço e as condições do seu lado da mesa.</p><ul><li>Proposta e contraproposta</li><li>Condições do contrato-promessa</li><li>Prazos e sinal</li></ul><a class="bt escuro" href="#contacto">Marcar uma conversa</a></div></div></li>
+        <li><h3><button aria-expanded="false"><sup>05.</sup><em>Escritura e depois</em></button></h3><div class="corpo"><img src="img/p-chaves.webp" alt="Entrega de chaves à porta de uma casa com azulejos" width="1200" height="1500" loading="lazy"><div><p>Acompanho até ao fim, com o apoio da Maven Investment Management.</p><ul><li>Verificação documental com o apoio jurídico da Maven</li><li>Escritura e entrega das chaves</li><li>Gestão do imóvel pela Maven, se quiser</li></ul><a class="bt escuro" href="#contacto">Marcar uma conversa</a></div></div></li>
       </ol>
     </div>
-    <div>
-      <div class="anuncio" id="anuncio">
-        <div class="barra"><span>Fotografia do anúncio</span><span class="na">Olhar do comprador</span></div>
-        <div class="quadro">
-          <img src="img/villa.webp" alt="Fotografia aérea de uma moradia térrea com piscina, relvados e acesso ladeado por sebes, rodeada de árvores" width="1131" height="1125" loading="lazy">
-          <div class="raio" id="raio">
-            <img src="img/villa.webp" alt="" width="1131" height="1125" loading="lazy">
-            <div class="pino" style="left:53%;top:51%"><i></i><b>Estrutura</b></div>
-            <div class="pino" style="left:86%;top:24%"><i></i><b>Bairro</b></div>
-            <div class="pino" style="left:66%;top:61%"><i></i><b>Preço</b></div>
-            <div class="pino" style="left:18%;top:33%"><i></i><b>Arrendamento</b></div>
-            <div class="pino" style="left:47%;top:93%"><i></i><b>Revenda</b></div>
-            <div class="pino" style="left:40%;top:68%"><i></i><b>Manutenção</b></div>
-          </div>
-          <div class="anel" id="anel" data-rot="Olhar do comprador"></div>
-        </div>
-      </div>
-      <div class="dica">Mova o rato sobre a fotografia. No telemóvel, arraste o dedo.</div>
-    </div>
   </div>
 </section>
 
-<section class="sec processo" id="processo" aria-label="Como trabalho">
-  <div class="cap num" data-entra>Como trabalho</div>
-  <h2 data-texto style="margin-top:22px;max-width:16ch">Cinco passos. Um só interlocutor.</h2>
-  <div class="grade">
-    <div class="fotos" aria-hidden="true">
-      <div class="f on" style="background-image:url(img/p-conversa.webp)"></div>
-      <div class="f" style="background-image:url(img/p-pesquisa.webp)"></div>
-      <div class="f" style="background-image:url(img/p-visita.webp)"></div>
-      <div class="f" style="background-image:url(img/p-negociacao.webp)"></div>
-      <div class="f" style="background-image:url(img/p-chaves.webp)"></div>
-      <span class="etq" id="etq">01 · Conversa</span>
-    </div>
-    <ol class="passos" id="passos">
-      <li data-etq="01 · Conversa"><img class="mob" src="img/p-conversa.webp" alt="Secretária junto à janela com caderno, planta e mapa de Lisboa" width="1200" height="1500" loading="lazy"><span>01</span><h3>Conversa inicial</h3><p>Percebemos o que procura: para viver ou para investir, zona, tipologia, orçamento e prazos. Sem compromisso.</p></li>
-      <li data-etq="02 · Pesquisa"><img class="mob" src="img/p-pesquisa.webp" alt="Mapa de Lisboa com zonas assinaladas" width="1200" height="1500" loading="lazy"><span>02</span><h3>Pesquisa e análise</h3><p>Procuro no mercado e filtro. Só lhe apresento os imóveis que passam na minha análise: bairro, preço, estado e potencial.</p></li>
-      <li data-etq="03 · Visitas"><img class="mob" src="img/p-visita.webp" alt="Apartamento renovado e vazio com janelas altas ao fim da tarde" width="1200" height="1500" loading="lazy"><span>03</span><h3>Visitas</h3><p>Consigo presente, ou à distância: vou eu por si e mostro-lhe tudo, incluindo o que não aparece no anúncio.</p></li>
-      <li data-etq="04 · Negociação"><img class="mob" src="img/p-negociacao.webp" alt="Mãos a rever documentos de um imóvel com uma caneta" width="1200" height="1500" loading="lazy"><span>04</span><h3>Negociação e verificação</h3><p>Negoceio o preço e as condições, e confirmo a documentação com o apoio jurídico da Maven.</p></li>
-      <li data-etq="05 · Chaves"><img class="mob" src="img/p-chaves.webp" alt="Entrega de chaves à porta de uma casa com azulejos" width="1200" height="1500" loading="lazy"><span>05</span><h3>Escritura e chaves</h3><p>Acompanho até ao fim: contrato-promessa, escritura e entrega das chaves. E, se quiser, a Maven trata da gestão depois.</p></li>
-    </ol>
+<section class="processo" aria-label="Como funciona">
+  <div class="centro"><div class="cap" data-entra>Como funciona</div><h2 data-texto>Processo</h2><p data-entra>Quatro etapas, um só interlocutor, do primeiro contacto à entrega das chaves.</p></div>
+  <div class="cartoes" id="cartoes">
+    <div class="cartao" style="left:2%;top:4%;--r:-2deg;--p:25%"><div class="bar"><i></i></div><div class="topo2"><span>◎</span><span>/01</span></div><h3>Perceber o que procura</h3><p>Uma conversa sem compromisso sobre o seu objetivo, orçamento e prazos.</p></div>
+    <div class="cartao" style="right:2%;top:0;--r:2deg;--p:50%"><div class="bar"><i></i></div><div class="topo2"><span>⌖</span><span>/02</span></div><h3>Selecionar opções</h3><p>Uma lista curta de imóveis que fazem sentido, já analisados.</p></div>
+    <div class="cartao" style="left:12%;top:56%;--r:1.5deg;--p:75%"><div class="bar"><i></i></div><div class="topo2"><span>◫</span><span>/03</span></div><h3>Visitar e comparar</h3><p>Visitas consigo ou à distância, e uma comparação honesta entre as opções.</p></div>
+    <div class="cartao" style="right:10%;top:52%;--r:-1.5deg;--p:100%"><div class="bar"><i></i></div><div class="topo2"><span>⌂</span><span>/04</span></div><h3>Comprar e mudar-se</h3><p>Negociação, contrato-promessa, escritura e as chaves na sua mão.</p></div>
   </div>
 </section>
 
-<section class="zonas" id="zonas" aria-label="Zonas">
-  <div class="cab">
-    <div><div class="cap num" data-entra>Onde trabalho</div><h2 data-texto style="margin-top:22px">Do Tejo ao Douro.</h2></div>
-    <p class="lead" data-entra style="margin:0">De um T1 para arrendar em Alfama a uma quinta em Sintra. Passe por cada zona.</p>
-  </div>
-  <div class="paineis" id="paineis">
-    <div class="painel on" data-cur="VER"><img src="img/z-lisboa.webp" alt="Lisboa ao fim da tarde, telhados de Alfama e o Tejo" width="1200" height="1600" loading="lazy"><span class="n">01</span><div class="t"><b>Lisboa</b><small>Alfama, Graça, Lapa, Avenidas Novas. Para viver ou arrendar.</small></div></div>
-    <div class="painel" data-cur="VER"><img src="img/z-cascais.webp" alt="Cascais, moradias e marina junto ao mar" width="1200" height="1600" loading="lazy"><span class="n">02</span><div class="t"><b>Cascais</b><small>A linha de Cascais e Carcavelos, entre o mar e a cidade.</small></div></div>
-    <div class="painel" data-cur="VER"><img src="img/z-sintra.webp" alt="Sintra, quinta entre a serra e o Palácio da Pena" width="1200" height="1600" loading="lazy"><span class="n">03</span><div class="t"><b>Sintra</b><small>Quintas e moradias com terreno, na serra.</small></div></div>
-    <div class="painel" data-cur="VER"><img src="img/z-porto.webp" alt="Porto, Ribeira e ponte Luís I sobre o Douro" width="1200" height="1600" loading="lazy"><span class="n">04</span><div class="t"><b>Porto e Gaia</b><small>Frente de rio e centro histórico, dos dois lados do Douro.</small></div></div>
-    <div class="painel" data-cur="VER"><img src="img/z-algarve.webp" alt="Algarve, moradia com piscina sobre as falésias" width="1200" height="1600" loading="lazy"><span class="n">05</span><div class="t"><b>Algarve</b><small>Com o apoio do escritório da Maven no Algarve.</small></div></div>
-  </div>
-</section>
 
-<section class="sobre2" id="sobre" aria-label="Sobre Raphael Afonso">
-  <div class="palco">
-    <div class="nome-fundo" aria-hidden="true">Raphael</div>
-    <div class="brilho2" aria-hidden="true"></div>
-    <img class="foto" src="img/sobre-sorriso.webp" alt="Raphael Afonso a sorrir, de camisola de gola alta" width="1080" height="1080" loading="lazy">
-    <figure class="pol p1" data-cur="VER"><img src="img/polaroid-cascais.webp" alt="Raphael Afonso de fato junto ao mar em Cascais" width="700" height="933" loading="lazy"><figcaption>Cascais</figcaption></figure>
-    <figure class="pol p2" data-cur="VER"><img src="img/polaroid-porto.webp" alt="Vista sobre o rio Douro, no Porto" width="700" height="700" loading="lazy"><figcaption>Porto</figcaption></figure>
-  </div>
-  <div class="q">
-    <div class="cap num" data-entra>Sobre mim</div>
-    <h2 data-texto>Olá, sou o Raphael.</h2>
-    <p data-entra>Sou Chief Broker na Maven Investment Management e, há mais de quatro anos, acompanho compradores internacionais em Portugal. Uns querem estar em todas as visitas; outros preferem delegar tudo. Trabalho bem das duas formas.</p>
-    <p data-entra>Cada imóvel que analiso é avaliado como se fosse eu a comprar: o bairro, o preço, a procura de arrendamento, a valorização e o risco.</p>
-    <blockquote data-entra>“Se a resposta não me convencer, digo-lho antes de se apaixonar pelo anúncio.”</blockquote>
-    <div class="assina" data-entra aria-hidden="true">Raphael Afonso</div>
-    <div class="fonte" data-entra>Do artigo <a href="https://maveninvest.pt/portugal-buyers-agent/" target="_blank" rel="noopener">“In Portugal's Property Market, Who Is Looking Out for You?”</a>, The Portugal News</div>
-    <div class="fatos" data-entra="filhos">
-      <div><b><span data-conta="4">4</span>+ anos</b><small>com compradores internacionais</small></div>
-      <div><b>≈ <span data-conta="100">100</span>%</b><small>de ocupação nos imóveis comprados com os seus clientes, segundo o Raphael</small></div>
-      <div><b><span data-conta="12">12</span>+ anos</b><small>da Maven a gerir projetos imobiliários em Portugal</small></div>
+<section class="test" id="testemunhos" aria-label="Testemunhos de clientes">
+  <div class="test-in">
+    <div class="cap" data-entra>Testemunhos</div>
+    <h2 data-texto>A palavra de quem comprou.</h2>
+    <p class="sub" data-entra>Aqui só entram testemunhos reais, publicados com o nome e a autorização de cada cliente.</p>
+    <div class="t-grade" id="t-grade">
+      <figure class="t vazio"><span class="aspas" aria-hidden="true">“</span><blockquote aria-hidden="true"><span class="lv"></span><span class="lv"></span><span class="lv c"></span></blockquote><figcaption><b>Testemunho por publicar</b><small>Cliente real, com autorização</small></figcaption><span class="demo">Demonstração</span></figure>
+      <figure class="t vazio"><span class="aspas" aria-hidden="true">“</span><blockquote aria-hidden="true"><span class="lv"></span><span class="lv"></span><span class="lv c"></span></blockquote><figcaption><b>Testemunho por publicar</b><small>Cliente real, com autorização</small></figcaption><span class="demo">Demonstração</span></figure>
+      <figure class="t vazio"><span class="aspas" aria-hidden="true">“</span><blockquote aria-hidden="true"><span class="lv"></span><span class="lv"></span><span class="lv c"></span></blockquote><figcaption><b>Testemunho por publicar</b><small>Cliente real, com autorização</small></figcaption><span class="demo">Demonstração</span></figure>
     </div>
   </div>
 </section>
 
 <section class="imprensa" id="imprensa" aria-label="Na imprensa">
-  <div class="imp-in">
-    <div class="imp-txt">
-      <div class="cap num" data-entra>Na imprensa</div>
-      <h2 data-texto>Quem está do lado do comprador?</h2>
-      <p data-entra>Em abril, o Raphael assinou um artigo no The Portugal News, um jornal português em língua inglesa, lido por quem vive e investe em Portugal. O tema é o que ele defende todos os dias: quem compra precisa de alguém que trabalhe só para si.</p>
-      <a class="bt linha" href="https://maveninvest.pt/portugal-buyers-agent/" target="_blank" rel="noopener" data-ima=".2">Ler o artigo completo ↗</a>
-    </div>
-    <article class="recorte" data-inclina>
-      <div class="jornal"><span>The Portugal News</span><small>Invest · abril de 2026</small></div>
-      <h3>In Portugal's Property Market, Who Is Looking Out for You?</h3>
-      <div class="por">Por <b>Raphael Afonso</b>, Chief Broker na Maven Investment Management</div>
-      <p class="trecho">“The first thing most buyers do not realise is that the agent showing them properties is not working for them. They are working for the seller.”</p>
-      <p class="traduz">“O que a maioria dos compradores não sabe é que o agente que lhes mostra os imóveis não trabalha para eles. Trabalha para o vendedor.”</p>
-    </article>
-  </div>
-</section>
-<section class="sec maven" id="maven" aria-label="Com a Maven">
-  <div class="cab">
-    <div class="cap num" data-entra>Atendimento pessoal, estrutura de empresa</div>
-    <h2 data-texto>Um consultor do seu lado. Uma empresa inteira por trás.</h2>
-    <p data-entra>Fala sempre comigo, que represento apenas os seus interesses. E conta com as equipas da Maven para tudo o que vem depois da compra.</p>
-  </div>
-  <div class="dupla" data-entra="filhos">
-    <div><div class="cap">Raphael</div><h3>Representação do comprador</h3>
-      <ul><li>Pesquisa e seleção, só no seu interesse</li><li>Análise do bairro, do preço e do arrendamento antes de cada visita</li><li>Visitas consigo ou em seu nome</li><li>Negociação e proposta</li><li>Acompanhamento até à entrega das chaves</li></ul></div>
-    <div><div class="cap">Maven Investment Management</div><h3>Da compra à rentabilidade</h3>
-      <ul><li>Aquisições e mediação</li><li>Promoção e gestão de obra</li><li>Gestão de imóveis e de ativos</li><li>Apoio jurídico em aquisições e contratos</li><li>Escritórios em Lisboa e no Algarve</li></ul>
-      <a class="lnk" href="https://maveninvest.pt" target="_blank" rel="noopener">maveninvest.pt ↗</a></div>
-  </div>
-</section>
-
-<section class="pedido" id="contacto" aria-label="Contacto">
-  <div class="lado">
-    <div class="cap num" data-entra>Contacto</div>
-    <h2 data-texto>Diga-me o que procura.</h2>
-    <p data-entra>Quatro respostas e a sua mensagem fica pronta. Chega diretamente ao meu WhatsApp e respondo pessoalmente.</p>
-    <div class="direto" data-entra><span>Prefere escrever primeiro?</span><a href="https://www.instagram.com/raphaelrealestateportugal/" target="_blank" rel="noopener">Instagram · @raphaelrealestateportugal</a><a href="https://maveninvest.pt" target="_blank" rel="noopener">Maven Investment Management</a></div>
-  </div>
-  <div>
-    <fieldset class="perg"><legend>1 · Para quê?</legend><div class="opc" data-q="para"><button aria-pressed="true">Para viver</button><button aria-pressed="false">Para investir</button><button aria-pressed="false">As duas coisas</button></div></fieldset>
-    <fieldset class="perg"><legend>2 · Onde?</legend><div class="opc" data-q="onde"><button aria-pressed="true">Lisboa</button><button aria-pressed="false">Linha de Cascais</button><button aria-pressed="false">Sintra</button><button aria-pressed="false">Margem Sul</button><button aria-pressed="false">Porto e Gaia</button><button aria-pressed="false">Algarve</button><button aria-pressed="false">Ainda não sei</button></div></fieldset>
-    <fieldset class="perg"><legend>3 · Tipologia?</legend><div class="opc" data-q="tipo"><button aria-pressed="false">T0 ou T1</button><button aria-pressed="true">T2</button><button aria-pressed="false">T3</button><button aria-pressed="false">T4+ ou moradia</button></div></fieldset>
-    <fieldset class="perg"><legend>4 · Como prefere comprar?</legend><div class="opc" data-q="como"><button aria-pressed="true">Venho às visitas</button><button aria-pressed="false">Tudo à distância</button></div></fieldset>
-    <div class="resumo" aria-live="polite">
-      <div class="cap">A sua mensagem</div>
-      <p id="frase"></p>
-      <a class="bt" id="enviar" href="#" target="_blank" rel="noopener" data-ima=".15">Enviar ao Raphael pelo WhatsApp →</a>
+  <div class="arco" data-entra>
+    <img src="img/k1.webp" alt="Lisboa vista do alto ao fim da tarde, com o Tejo" width="1600" height="893" loading="lazy" data-paralaxe>
+    <div class="q">
+      <div class="cap">Na imprensa · The Portugal News</div>
+      <blockquote>“O agente que mostra os imóveis não trabalha para o comprador. Trabalha para o vendedor.”</blockquote>
+      <div class="quem"><img src="img/raph-sorriso.webp" alt="" width="1080" height="1080" loading="lazy"><span><b>Raphael Afonso</b><small>Artigo assinado no The Portugal News, abril de 2026</small></span></div><br>
+      <a class="bt" href="https://maveninvest.pt/portugal-buyers-agent/" target="_blank" rel="noopener">Ler o artigo ↗</a>
     </div>
   </div>
 </section>
 
-<footer id="rodape">
-  <div class="gig" aria-hidden="true">Afonso</div>
-  <div class="linha"><span>Raphael Afonso · Consultor imobiliário do comprador · Chief Broker na Maven Investment Management</span><span>Site por <a href="https://pablosmithh.github.io/kinora/" target="_blank" rel="noopener">Kinora</a></span></div>
+
+<section class="mvsec" id="maven" aria-label="Raphael Afonso e a Maven Investment Management">
+  <div class="mvsec-in">
+    <div class="cap" data-entra>Raphael Afonso × Maven</div>
+    <h2 data-texto>Uma marca pessoal. Uma empresa inteira por trás.</h2>
+    <div class="duas">
+      <div class="col" data-entra>
+        <img class="ret" src="img/raph-retrato.webp" alt="Raphael Afonso" width="1080" height="1440" loading="lazy">
+        <h3>Raphael Afonso</h3><span class="cargo">Chief Broker · Consultor do comprador</span>
+        <ul><li>Representa exclusivamente quem compra</li><li>Mais de quatro anos com clientes internacionais</li><li>Acompanha presencialmente ou à distância</li><li>Avalia cada imóvel como se fosse comprá-lo para si</li></ul>
+      </div>
+      <div class="x" aria-hidden="true">×</div>
+      <div class="col" data-entra>
+        <div class="mvn">MAVEN<small>Investment Management</small></div>
+        <ul><li>Mais de 12 anos em Portugal</li><li>Aquisições e corretagem, com análise de mercado e due diligence</li><li>Desenvolvimento e gestão de obra</li><li>Gestão de imóveis e de arrendamento</li><li>Apoio jurídico em aquisições e contratos</li></ul>
+        <p class="esc">Escritórios em Lisboa (Rua Joaquim António de Aguiar, 35) e no Algarve.</p>
+        <div class="lks"><a href="https://maveninvest.pt" target="_blank" rel="noopener">maveninvest.pt ↗</a><a href="https://www.instagram.com/maven_investments" target="_blank" rel="noopener">@maven_investments ↗</a><a href="https://www.linkedin.com/company/mavenmanagement" target="_blank" rel="noopener">LinkedIn ↗</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="perguntas" aria-label="Perguntas frequentes">
+  <div><div class="cap" data-entra>Perguntas frequentes</div><h2 data-texto>Dúvidas? Estou aqui para ajudar.</h2></div>
+  <div class="lista">
+    <details open><summary>Um estrangeiro pode comprar casa em Portugal?</summary><p>Sim. Não há restrições à compra de imóveis por estrangeiros. Vai precisar de um número de contribuinte português (NIF) e, normalmente, de uma conta bancária em Portugal. Eu ajudo-o a tratar de tudo.</p></details>
+    <details><summary>Que impostos e custos há na compra?</summary><p>Em geral: IMT, Imposto do Selo, escritura e registo. Os valores dependem do preço, do tipo de imóvel e do uso que lhe vai dar. Faço-lhe as contas antes de avançar.</p></details>
+    <details><summary>Posso comprar sem vir a Portugal?</summary><p>Sim. Com uma procuração, todo o processo pode ser feito à distância. Eu faço as visitas por si e mostro-lhe tudo, incluindo o que não aparece no anúncio.</p></details>
+    <details><summary>Qual é a diferença entre um consultor do comprador e um agente?</summary><p>O agente que anuncia o imóvel é contratado pelo vendedor. Eu represento apenas quem compra: procuro, analiso e negoceio no seu interesse.</p></details>
+    <details><summary>E depois da compra?</summary><p>Se quiser, a Maven Investment Management trata da gestão do imóvel, do arrendamento e da manutenção.</p></details>
+    <details><summary>Como começamos?</summary><p>Com uma conversa sem compromisso. Responda às quatro perguntas abaixo e a mensagem chega diretamente ao meu WhatsApp.</p></details>
+  </div>
+</section>
+
+
+<section class="agendar" id="agendar" aria-label="Agendar consultoria">
+  <div class="txt">
+    <div class="cap" data-entra>Consultoria</div>
+    <h2 data-texto>Agende uma conversa.</h2>
+    <p data-entra>Uma primeira conversa, sem compromisso, para perceber o que procura e como o posso ajudar. Escolha o formato, o dia e o período; confirmo a hora exata pelo WhatsApp.</p>
+    <ol class="passos-a" data-entra><li><b>01</b>Escolha o formato e o dia</li><li><b>02</b>A mensagem segue para o meu WhatsApp</li><li><b>03</b>Confirmo a hora consigo</li></ol>
+  </div>
+  <form class="cartao-ag" id="form-ag" novalidate>
+    <fieldset class="perg"><legend>1 · Formato</legend><div class="opc" data-a="formato"><button type="button" aria-pressed="true" data-v="video">Videochamada</button><button type="button" aria-pressed="false" data-v="tel">Telefone</button><button type="button" aria-pressed="false" data-v="presencial">Presencial em Lisboa</button></div></fieldset>
+    <fieldset class="perg"><legend>2 · Dia</legend><div class="opc dias" data-a="dia" id="dias"></div></fieldset>
+    <fieldset class="perg"><legend>3 · Período preferido</legend><div class="opc" data-a="periodo"><button type="button" aria-pressed="true" data-v="manha">Manhã</button><button type="button" aria-pressed="false" data-v="tarde">Tarde</button><button type="button" aria-pressed="false" data-v="fim">Fim do dia</button></div></fieldset>
+    <p class="fuso" id="fuso"></p>
+    <div class="campo"><label for="ag-nome">4 · O seu nome</label><input id="ag-nome" name="nome" autocomplete="name" required><span class="erro" id="ag-erro" aria-live="polite"></span></div>
+    <button class="bt escuro" type="submit">Pedir agendamento pelo WhatsApp →</button>
+  </form>
+</section>
+
+<section class="contacto" id="contacto" aria-label="Contacto">
+  <div class="cont-in">
+    <div class="lado">
+      <div class="cap" data-entra>Contacto</div>
+      <h2 data-texto>Diga-me o que procura.</h2>
+      <p data-entra>Quatro respostas e a sua mensagem fica pronta. Chega diretamente ao meu WhatsApp e respondo pessoalmente.</p>
+      <div class="maven" data-entra><b>Com a Maven Investment Management</b>Mais de 12 anos em Portugal: aquisições, desenvolvimento e gestão de obra, gestão de imóveis e apoio jurídico. Escritórios em Lisboa e no Algarve. <a href="https://maveninvest.pt" target="_blank" rel="noopener">maveninvest.pt ↗</a></div>
+    </div>
+    <div>
+      <fieldset class="perg"><legend>1 · Para quê?</legend><div class="opc" data-q="para"><button aria-pressed="true" data-v="viver">Para viver</button><button aria-pressed="false" data-v="investir">Para investir</button><button aria-pressed="false" data-v="ambos">As duas coisas</button></div></fieldset>
+      <fieldset class="perg"><legend>2 · Onde?</legend><div class="opc" data-q="onde"><button aria-pressed="true" data-v="lisboa">Lisboa</button><button aria-pressed="false" data-v="cascais">Linha de Cascais</button><button aria-pressed="false" data-v="sintra">Sintra</button><button aria-pressed="false" data-v="margem">Margem Sul</button><button aria-pressed="false" data-v="porto">Porto e Gaia</button><button aria-pressed="false" data-v="algarve">Algarve</button><button aria-pressed="false" data-v="indef">Ainda não sei</button></div></fieldset>
+      <fieldset class="perg"><legend>3 · Tipologia?</legend><div class="opc" data-q="tipo"><button aria-pressed="false" data-v="t1">T0 ou T1</button><button aria-pressed="true" data-v="t2">T2</button><button aria-pressed="false" data-v="t3">T3</button><button aria-pressed="false" data-v="t4">T4+ ou moradia</button></div></fieldset>
+      <fieldset class="perg"><legend>4 · Como prefere comprar?</legend><div class="opc" data-q="como"><button aria-pressed="true" data-v="visitas">Venho às visitas</button><button aria-pressed="false" data-v="distancia">Tudo à distância</button></div></fieldset>
+      <div class="resumo" aria-live="polite"><div class="cap">A sua mensagem</div><p id="frase"></p><a class="bt" id="enviar" href="#" target="_blank" rel="noopener" data-ima=".15">Enviar ao Raphael pelo WhatsApp →</a></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="gig k-gigante" data-ajusta=".94" aria-hidden="true">Raphael Afonso</div>
+  <div class="linha"><span>Raphael Afonso · Consultor imobiliário do comprador · Chief Broker na Maven Investment Management</span><span>Instagram <a href="https://www.instagram.com/raphaelrealestateportugal/" target="_blank" rel="noopener">@raphaelrealestateportugal</a> · <a href="https://maveninvest.pt" target="_blank" rel="noopener">maveninvest.pt</a> · Site por <a href="https://pablosmithh.github.io/kinora/" target="_blank" rel="noopener">Kinora</a></span></div>
+  <small class="priv">Privacidade: este site não usa cookies nem guarda dados. As mensagens seguem diretamente para o WhatsApp do Raphael.</small>
 </footer>
+<a class="wa" id="wa" href="https://wa.me/351934380628" target="_blank" rel="noopener" aria-label="Falar com o Raphael no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.2 8.2 0 0 1 8.23 8.24c0 4.54-3.7 8.23-8.22 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.7-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42h-.48a.92.92 0 0 0-.66.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.29Z"/></svg><span>WhatsApp</span></a>
 
 <script src="kit/gsap-3.14.2.min.js"></script><script src="kit/ScrollTrigger-3.14.2.min.js"></script><script src="kit/lenis-1.3.15.min.js"></script><script src="kit/kit.js"></script>
 <script>
-const R = matchMedia("(prefers-reduced-motion: reduce)").matches, TOQ = matchMedia("(hover: none)").matches;
+const R = matchMedia("(prefers-reduced-motion: reduce)").matches, TOQ = matchMedia("(hover: none)").matches, CEL = innerWidth < 700;
 const $ = (s) => document.querySelector(s), $$ = (s) => [...document.querySelectorAll(s)];
+const EN = document.documentElement.lang.startsWith("en"), NUM = "351934380628", wa = (t) => "https://wa.me/" + NUM + "?text=" + encodeURIComponent(t);
+const TX = EN ? {
+  ola: "Hello Raphael! ", fala: " Can we talk?", site: "Hello Raphael! I found you through your website.",
+  para: { viver: "to live in", investir: "as an investment", ambos: "to live in and invest" },
+  tipo: { t1: "studio or 1-bedroom home", t2: "2-bedroom home", t3: "3-bedroom home", t4: "4+ bedroom home or villa" },
+  onde: { lisboa: "in Lisbon", cascais: "on the Cascais coast", sintra: "in Sintra", margem: "south of the Tagus (Margem Sul)", porto: "in Porto or Gaia", algarve: "in the Algarve", indef: "in Portugal (I would value your view on the area)" },
+  como: { visitas: "I can <b>come to the viewings</b>.", distancia: "I would like to <b>buy entirely remotely</b>." },
+  frase: (t, l, p, c) => `I am looking for a <b>${t}</b> ${l}, <b>${p}</b>. ${c}`,
+  op: (x) => `Hello Raphael! I saw the example "${x}" on your website and would like to receive similar opportunities.`,
+  formato: { video: "by video call", tel: "by phone", presencial: "in person in Lisbon" },
+  periodo: { manha: "in the morning", tarde: "in the afternoon", fim: "in the early evening" },
+  ag: (n, f, d, p, z) => `Hello Raphael! My name is ${n}. I would like to book a consultation ${f}, on ${d}, ${p} (Lisbon time). My time zone is ${z}.`,
+  fuso: (z) => `Your time zone: ${z}. Times are agreed in Lisbon time.`, nome: "Please write your name.", loc: "en-GB", foto: "Lisbon in the late afternoon", lis: "Lisbon"
+} : {
+  ola: "Olá Raphael! ", fala: " Podemos falar?", site: "Olá Raphael! Vim pelo seu site.",
+  para: { viver: "para viver", investir: "para investir", ambos: "para viver e investir" },
+  tipo: null,
+  onde: { lisboa: "em Lisboa", cascais: "na Linha de Cascais", sintra: "em Sintra", margem: "na Margem Sul", porto: "no Porto ou em Gaia", algarve: "no Algarve", indef: "em Portugal (gostava da sua opinião sobre a zona)" },
+  como: { visitas: "Posso <b>vir às visitas</b>.", distancia: "Gostava de <b>comprar tudo à distância</b>." },
+  frase: (t, l, p, c) => `Procuro um <b>${t}</b> ${l}, <b>${p}</b>. ${c}`,
+  op: (x) => `Olá Raphael! Vi no seu site o exemplo «${x}» e gostava de receber oportunidades semelhantes.`,
+  formato: { video: "por videochamada", tel: "por telefone", presencial: "presencialmente em Lisboa" },
+  periodo: { manha: "de manhã", tarde: "à tarde", fim: "ao fim do dia" },
+  ag: (n, f, d, p, z) => `Olá Raphael! Chamo-me ${n}. Gostava de agendar uma consultoria ${f}, ${d}, ${p} (hora de Lisboa). Estou no fuso horário ${z}.`,
+  fuso: (z) => `O seu fuso horário: ${z}. A hora é combinada em hora de Lisboa.`, nome: "Escreva o seu nome, por favor.", loc: "pt-PT", foto: "Lisboa ao fim da tarde", lis: "Lisboa"
+};
 if (R || sessionStorage.getItem("ra-abriu")) document.documentElement.classList.add("sem-abre");
 KIT.iniciar();
 
-/* abertura */
-(() => {
-  const ab = $(".abre"), nome = $(".voo-hero .nomao"), ele = $(".voo-hero .ele img");
-  nome.innerHTML = ["AF", "ON", "SO"].map((l) => `<span>${l}</span>`).join("");
-  if (R) return;
-  const tl = gsap.timeline({ delay: .1 });
-  if (!document.documentElement.classList.contains("sem-abre")) {
-    try { sessionStorage.setItem("ra-abriu", "1"); } catch (e) {}
-    tl.from(".abre .mono span, .abre .mono b", { yPercent: 110, opacity: 0, duration: .9, ease: "power4.out", stagger: .08 })
-      .to(".abre .fio i", { scaleX: 1, duration: .9, ease: "power2.inOut" }, "-=.4")
-      .to(ab, { yPercent: -100, duration: 1.1, ease: "expo.inOut" }, "+=.15")
-      .set(ab, { display: "none" });
-    setTimeout(() => { if (getComputedStyle(ab).display !== "none") { tl.progress(1); ab.style.display = "none"; } }, 4500);
-  }
-  tl.from(nome.children, { yPercent: 100, opacity: 0, duration: 1.4, ease: "expo.out", stagger: .06 }, "-=.6")
-    .from(ele, { y: 80, opacity: 0, scale: 1.04, duration: 1.6, ease: "expo.out" }, "-=1.2");
-})();
-/* vídeo do topo: vertical no celular, 1920 px no computador; pausa se o senhor pedir menos movimento */
-(() => { const v = $("#topo-video"), b = $("#pausa"), cel = innerWidth < 700;
-  v.poster = cel ? "video/topo-poster-cel.webp" : "video/topo-poster.webp";
-  v.src = cel ? "video/topo-cel.mp4" : "video/topo-1920.mp4";
-  if (R) { v.removeAttribute("autoplay"); v.pause(); b.textContent = "▶"; b.setAttribute("aria-label", "Reproduzir o vídeo"); } else { v.play().catch(() => {}); }
-  b.addEventListener("click", () => { if (v.paused) { v.play(); b.textContent = "❚❚"; b.setAttribute("aria-label", "Pausar o vídeo"); } else { v.pause(); b.textContent = "▶"; b.setAttribute("aria-label", "Reproduzir o vídeo"); } });
-  new IntersectionObserver((e) => { if (!R && !v.dataset.parado) { e[0].isIntersecting ? v.play().catch(() => {}) : v.pause(); } }).observe(v);
-  b.addEventListener("click", () => { v.dataset.parado = v.paused ? "1" : ""; });
+/* abertura e entrada do nome */
+(() => { const ab = $(".abre"); [$("#nm1"), $("#nm2")].forEach((b) => { b.innerHTML = b.textContent.split("").map((c) => `<span>${c}</span>`).join(""); });
+  if (R) return; const tl = gsap.timeline({ delay: .1 });
+  if (!document.documentElement.classList.contains("sem-abre")) { try { sessionStorage.setItem("ra-abriu", "1"); } catch (e) {}
+    tl.from(".abre .mono span, .abre .mono b", { yPercent: 110, opacity: 0, duration: .9, ease: "power4.out", stagger: .08 }).to(".abre .fio i", { scaleX: 1, duration: .9, ease: "power2.inOut" }, "-=.4").to(ab, { yPercent: -100, duration: 1.1, ease: "expo.inOut" }, "+=.15").set(ab, { display: "none" });
+    setTimeout(() => { if (getComputedStyle(ab).display !== "none") { tl.progress(1); ab.style.display = "none"; } }, 4500); }
+  tl.from(".topo .nome b span", { yPercent: 70, opacity: 0, duration: 1.2, ease: "expo.out", stagger: .035 }, "-=.6").from(".topo .lema", { y: 20, opacity: 0, duration: 1.2, ease: "expo.out" }, "-=.9").from(".topo .base", { y: 24, opacity: 0, duration: 1.2, ease: "expo.out" }, "-=1");
 })();
 
-const menu = $(".menu"); addEventListener("scroll", () => menu.classList.toggle("sobe", scrollY > 40), { passive: true });
+/* topo: filme de 15 s com capítulos (Lisboa → imóvel → terraço) que acaba parado no Raphael */
+(() => { const v = $("#filme"), topo = $("#topo"), lugar = $("#lugar"), caps = $$(".cap-f"), T = caps.map((c) => +c.dataset.t);
+  const LUG = EN ? ["Lisbon · From above", "Lisbon · The property", "Lisbon · The terrace"] : ["Lisboa · Vista do alto", "Lisboa · O imóvel", "Lisboa · O terraço panorâmico"];
+  if (R) { topo.classList.add("acabou"); lugar.textContent = LUG[2]; caps[2].classList.add("on"); return; }
+  v.poster = CEL ? "video/abertura-poster-cel.webp" : "video/abertura-poster.webp"; v.src = CEL ? "video/abertura-cel.mp4" : "video/abertura-1080.mp4";
+  const comeca = () => { topo.classList.remove("acabou"); topo.classList.add("rodando"); v.play().catch(() => {}); };
+  v.addEventListener("timeupdate", () => { const t = v.currentTime, d = v.duration || 15; let k = 0; T.forEach((x, i) => { if (t >= x) k = i; });
+    caps.forEach((c, i) => { c.classList.toggle("on", i === k); const fim = T[i + 1] ?? d; c.querySelector("b").style.transform = `scaleX(${Math.max(0, Math.min(1, (t - T[i]) / (fim - T[i])))})`; });
+    if (lugar.textContent !== LUG[k]) lugar.textContent = LUG[k]; });
+  v.addEventListener("ended", () => { topo.classList.add("acabou"); topo.classList.remove("rodando"); });
+  caps.forEach((c) => c.addEventListener("click", () => { v.currentTime = +c.dataset.t; comeca(); }));
+  $("#rever").addEventListener("click", () => { v.currentTime = 0; comeca(); });
+  document.addEventListener("visibilitychange", () => { if (document.hidden) v.pause(); else if (!topo.classList.contains("acabou")) v.play().catch(() => {}); });
+  comeca(); })();
 
-/* cursor próprio */
-(() => { if (TOQ || R) return; const c = $(".cur"), p = $(".ponto"); const cx = gsap.quickTo(c, "x", { duration: .45, ease: "power3" }), cy = gsap.quickTo(c, "y", { duration: .45, ease: "power3" });
-  addEventListener("scroll", () => { c.classList.remove("grande"); c.textContent = ""; }, { passive: true });
-  addEventListener("pointermove", (e) => { cx(e.clientX); cy(e.clientY); p.style.transform = `translate(${e.clientX}px,${e.clientY}px)`; const t = e.target.closest?.("[data-cur]"), an = e.target.closest?.("#anuncio"); c.classList.toggle("grande", !!t); c.textContent = t ? t.dataset.cur : ""; c.classList.toggle("some", !!an); p.style.opacity = an ? 0 : 1; }); })();
+/* menu muda de cor fora do topo */
+(() => { const m = $("#menu"); const esc = [...document.querySelectorAll(".zonas,.contacto,footer,.mvsec")], f = () => m.classList.toggle("claro", scrollY > innerHeight * .85 && !esc.some((e) => { const r = e.getBoundingClientRect(); return r.top <= 44 && r.bottom >= 44; })); addEventListener("scroll", f, { passive: true }); f(); })();
 
-/* a lente */
-(() => {
-  const an = $("#anuncio"), q = an.querySelector(".quadro"), raio = $("#raio"), anel = $("#anel"), lis = $$("#checks li"), pins = $$("#raio .pino");
-  const pos = pins.map((p) => [parseFloat(p.style.left) / 100, parseFloat(p.style.top) / 100]);
-  let w = 1, h = 1, r = 150; const med = () => { const b = q.getBoundingClientRect(); w = b.width; h = b.height; r = Math.round(Math.max(96, Math.min(170, w * .2))); an.style.setProperty("--r", r + "px"); }; med(); addEventListener("resize", med);
-  const alvo = { x: .5, y: .5 }, cur = { x: .5, y: .5 }; let ultimo = -9e9, ativo = -1, tour = 0, tp = 0;
-  const mover = (cx, cy) => { const b = q.getBoundingClientRect(); alvo.x = (cx - b.left) / b.width; alvo.y = (cy - b.top) / b.height; ultimo = performance.now(); };
-  an.addEventListener("pointermove", (e) => mover(e.clientX, e.clientY)); an.addEventListener("pointerdown", (e) => mover(e.clientX, e.clientY));
-  lis.forEach((li, i) => li.addEventListener("click", () => { alvo.x = pos[i][0]; alvo.y = pos[i][1]; ultimo = performance.now(); }));
-  let visivel = false; new IntersectionObserver((e) => { visivel = e[0].isIntersecting; }, { rootMargin: "100px" }).observe(an);
-  const marcar = (i) => { if (i === ativo) return; ativo = i; lis.forEach((li, k) => li.classList.toggle("on", k === i)); };
-  const passo = (now) => {
-    if (visivel) {
-      if (now - ultimo > 2600) { if (now - tp > 2300) { tp = now; tour = (tour + 1) % pos.length; } alvo.x = pos[tour][0] + Math.sin(now / 900) * .03; alvo.y = pos[tour][1] + Math.cos(now / 1100) * .03; }
-      const k = R ? 1 : .14; cur.x += (alvo.x - cur.x) * k; cur.y += (alvo.y - cur.y) * k;
-      const X = cur.x * w, Y = cur.y * h; raio.style.setProperty("--x", X + "px"); raio.style.setProperty("--y", Y + "px"); anel.style.transform = `translate(${X}px,${Y}px)`;
-      let best = -1, bd = 1e9; pos.forEach(([px, py], i) => { const d = Math.hypot((px - cur.x) * w, (py - cur.y) * h); if (d < bd) { bd = d; best = i; } });
-      marcar(bd < r * 1.05 ? best : ativo);
-    }
-    requestAnimationFrame(passo);
-  };
-  marcar(0); requestAnimationFrame(passo);
-})();
+/* números que rolam */
+$$("[data-rola]").forEach((el) => { const n = el.dataset.rola; el.innerHTML = n.split("").map((d) => `<span class="rola" style="display:inline-block"><i data-d="${d}">${[..."0123456789"].map((x) => `<span>${x}</span>`).join("")}</i></span>`).join(""); el.classList.remove("rola"); });
+ScrollTrigger.create({ trigger: ".fatos", start: "top 85%", once: true, onEnter: () => $$(".fatos i[data-d]").forEach((i, k) => { i.style.transitionDelay = (k * .08) + "s"; i.style.transform = `translateY(-${i.dataset.d}em)`; }) });
+if (R) $$(".fatos i[data-d]").forEach((i) => { i.style.transition = "none"; i.style.transform = `translateY(-${i.dataset.d}em)`; });
 
-/* processo: a imagem presa troca com o passo */
-(() => { const lis = $$("#passos li"), imgs = $$(".processo .fotos .f"), etq = $("#etq"); const liga = (i) => { lis.forEach((l, k) => l.classList.toggle("on", k === i)); imgs.forEach((m, k) => m.classList.toggle("on", k === i)); etq.textContent = lis[i].dataset.etq; };
-  lis.forEach((li, i) => ScrollTrigger.create({ trigger: li, start: "top 60%", end: "bottom 60%", onToggle: (s) => s.isActive && liga(i) })); liga(0); })();
+/* frase que se monta sobre as cortinas */
+(() => { const v = $("#cortina"); new IntersectionObserver((e) => { if (e[0].isIntersecting) { if (!v.src) v.src = CEL ? "video/cortina-cel.mp4" : "video/cortina.mp4"; if (!R) v.play().catch(() => {}); } else v.pause(); }, { rootMargin: "200px" }).observe(v);
+  const ls = $$(".manifesto .l"), fin = $(".manifesto .final");
+  ScrollTrigger.create({ trigger: ".manifesto", start: "top top", end: "bottom bottom", onUpdate: (s) => { const p = s.progress; ls.forEach((l, k) => l.classList.toggle("on", p > .12 + k * .2)); fin.classList.toggle("on", p > .72); } }); })();
 
-/* zonas: o painel abre ao passar ou tocar */
-(() => { const ps = $$("#paineis .painel"); const abre = (p) => ps.forEach((x) => x.classList.toggle("on", x === p)); ps.forEach((p) => { p.addEventListener("pointerenter", () => { if (!TOQ) abre(p); }); p.addEventListener("click", () => abre(p)); }); })();
+/* zonas: fotos que flutuam com profundidade */
+(() => { const box = $("#flutua"), sec = $(".zonas");
+  const fotos = [["z-lisboa",TX.lis,3/4],["k1","",16/9],["z-cascais","Cascais",3/4],["k2","",16/9],["z-sintra","Sintra",3/4],["p-visita","",4/5],["z-porto","Porto",3/4],["k3","",16/9],["z-algarve","Algarve",3/4],["k4","",16/9],["p-chaves","",4/5],["villa","",1]];
+  const pos = CEL ? [[4,4],[60,2],[2,26],[64,24],[8,70],[66,72],[30,84],[38,10]] : [[6,6],[30,3],[74,6],[88,30],[4,34],[16,64],[80,62],[62,84],[36,82],[2,82],[90,86],[52,2]];
+  pos.forEach(([x, y], k) => { const [src, nome, ar] = fotos[k]; const z = [0, -200, 80, -120, 40, -260, 100, -80, 60, -180, 20, -140][k]; const w = CEL ? 120 : Math.round(170 + (z + 260) / 360 * 120);
+    const d = document.createElement("div"); d.className = "flu"; d.dataset.cur = nome ? "VER" : ""; d.style.cssText = `left:${x}%;top:${y}%;--w:${w}px;--ar:${ar};--z:${z}px;--t:${7 + k % 5}s;--dx:${(k % 2 ? 1 : -1) * (8 + k % 4 * 4)}px;--dy:${(k % 3 ? -1 : 1) * (12 + k % 5 * 3)}px`;
+    d.innerHTML = `<img src="img/${src}.webp" alt="${nome ? nome : TX.foto}" loading="lazy">${nome ? `<span>${nome}</span>` : ""}`; d.dataset.z = z; box.append(d); });
+  if (!TOQ && !R) { const els = $$(".flu"); let mx = 0, my = 0; sec.addEventListener("pointermove", (e) => { const r = sec.getBoundingClientRect(); mx = (e.clientX - r.left) / r.width - .5; my = (e.clientY - r.top) / r.height - .5; els.forEach((el) => { const f = (+el.dataset.z + 300) / 400; el.style.transform = `translate3d(${-mx * 60 * f}px,${-my * 40 * f}px,${el.dataset.z}px)`; }); }); }
+  if (!R) gsap.fromTo(".flu", { yPercent: 30 }, { yPercent: -30, ease: "none", stagger: .02, scrollTrigger: { trigger: sec, start: "top bottom", end: "bottom top", scrub: true } }); })();
 
-
-/* mesa: a linha varre uma vez quando aparece, para convidar a arrastar */
-(() => { const m = $("#mesa"); if (!m) return; const alca = () => m.querySelector(".k-alca"); const poe = (v) => { m.style.setProperty("--corte", v + "%"); const a = alca(); if (a) a.value = v; };
+/* mesa: a linha varre uma vez */
+(() => { const m = $("#mesa"); const poe = (v) => { m.style.setProperty("--corte", v + "%"); const a = m.querySelector(".k-alca"); if (a) a.value = v; };
   if (!R) ScrollTrigger.create({ trigger: m, start: "top 70%", once: true, onEnter: () => { const o = { v: 50 }; gsap.timeline().to(o, { v: 78, duration: 1.2, ease: "power2.inOut", onUpdate: () => poe(o.v) }).to(o, { v: 24, duration: 1.6, ease: "power2.inOut", onUpdate: () => poe(o.v) }).to(o, { v: 50, duration: 1.1, ease: "power2.inOut", onUpdate: () => poe(o.v) }); } }); })();
-/* sobre: polaroides e nome com paralaxe */
-if (!R) { gsap.to(".pol.p1", { yPercent: -30, ease: "none", scrollTrigger: { trigger: ".sobre2", start: "top bottom", end: "bottom top", scrub: true } }); gsap.to(".pol.p2", { yPercent: 25, ease: "none", scrollTrigger: { trigger: ".sobre2", start: "top bottom", end: "bottom top", scrub: true } }); gsap.fromTo(".sobre2 .nome-fundo", { xPercent: 6 }, { xPercent: -6, ease: "none", scrollTrigger: { trigger: ".sobre2", start: "top bottom", end: "bottom top", scrub: true } }); }
-/* retrato com paralaxe */
-if (!R) $$("[data-paralaxe]").forEach((im) => gsap.fromTo(im, { yPercent: -8 }, { yPercent: 0, ease: "none", scrollTrigger: { trigger: im.parentElement, start: "top bottom", end: "bottom top", scrub: true } }));
+
+/* serviços: sanfona com a foto ao lado */
+(() => { const lis = $$("#acc > li"), fs = $$(".serv .fotob div"); lis.forEach((li, i) => li.querySelector("button").addEventListener("click", () => { lis.forEach((o, k) => { o.classList.toggle("on", k === i); o.querySelector("button").setAttribute("aria-expanded", k === i); }); fs.forEach((f, k) => f.classList.toggle("on", k === i)); setTimeout(() => ScrollTrigger.refresh(), 750); })); })();
+
+/* processo: barras enchem ao aparecer */
+$$(".cartao").forEach((c, k) => ScrollTrigger.create({ trigger: c, start: "top 85%", once: true, onEnter: () => setTimeout(() => c.classList.add("on"), k * 180) }));
+if (!R && !CEL) $$(".cartao").forEach((c, k) => gsap.fromTo(c, { y: 60 + k * 20 }, { y: -40 - k * 10, ease: "none", scrollTrigger: { trigger: ".processo", start: "top bottom", end: "bottom top", scrub: true } }));
+
+/* paralaxe */
+if (!R) $$("[data-paralaxe]").forEach((im) => gsap.fromTo(im, { yPercent: -10 }, { yPercent: 0, ease: "none", scrollTrigger: { trigger: im.parentElement, start: "top bottom", end: "bottom top", scrub: true } }));
+if (!R) { gsap.to(".sobre .p1", { yPercent: -30, ease: "none", scrollTrigger: { trigger: ".sobre", start: "top bottom", end: "bottom top", scrub: true } }); gsap.to(".sobre .p2", { yPercent: 25, ease: "none", scrollTrigger: { trigger: ".sobre", start: "top bottom", end: "bottom top", scrub: true } }); }
+
+/* cursor */
+(() => { if (TOQ || R) return; const c = $(".cur"); const cx = gsap.quickTo(c, "x", { duration: .4, ease: "power3" }), cy = gsap.quickTo(c, "y", { duration: .4, ease: "power3" });
+  addEventListener("scroll", () => c.classList.remove("grande"), { passive: true });
+  addEventListener("pointermove", (e) => { c.style.opacity = 1; cx(e.clientX); cy(e.clientY); const t = e.target.closest?.("[data-cur]"); c.classList.toggle("grande", !!(t && t.dataset.cur)); }); })();
 
 /* contacto → WhatsApp */
-(() => {
-  const NUM = "351934380628", frase = $("#frase"), env = $("#enviar");
-  const val = (k) => $(`[data-q="${k}"] [aria-pressed=true]`)?.textContent || "";
-  const monta = () => {
-    const para = { "Para viver": "para viver", "Para investir": "para investir", "As duas coisas": "para viver e investir" }[val("para")];
-    const onde = val("onde"), lugar = onde === "Ainda não sei" ? "em Portugal (gostava da sua opinião sobre a zona)" : onde === "Linha de Cascais" ? "na Linha de Cascais" : onde === "Margem Sul" ? "na Margem Sul" : onde === "Porto e Gaia" ? "no Porto ou em Gaia" : onde === "Algarve" ? "no Algarve" : "em " + onde;
-    const tipo = val("tipo"), dist = val("como") === "Tudo à distância";
-    const t = `Procuro um <b>${tipo}</b> ${lugar}, <b>${para}</b>. ${dist ? "Gostava de <b>comprar tudo à distância</b>." : "Posso <b>vir às visitas</b>."}`;
-    frase.innerHTML = t; env.href = "https://wa.me/" + NUM + "?text=" + encodeURIComponent("Olá Raphael! " + t.replace(/<\/?b>/g, "") + " Podemos falar?");
-  };
-  $$(".opc").forEach((g) => g.addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; g.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x === b)); monta(); }));
-  monta();
-})();
+(() => { const frase = $("#frase"), env = $("#enviar"); const bt = (k) => $(`[data-q="${k}"] [aria-pressed=true]`), v = (k) => bt(k)?.dataset.v || "";
+  const monta = () => { const tipo = TX.tipo ? TX.tipo[v("tipo")] : bt("tipo").textContent;
+    const t = TX.frase(tipo, TX.onde[v("onde")], TX.para[v("para")], TX.como[v("como")]);
+    frase.innerHTML = t; env.href = wa(TX.ola + t.replace(/<\/?b>/g, "") + TX.fala); };
+  $$(".opc").forEach((g) => g.addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; g.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x === b)); monta(); })); monta(); })();
 
-/* rodapé */
-(() => { const f = $("#rodape"), g = f.querySelector(".gig"); if (TOQ || R) return; f.addEventListener("pointermove", (e) => { const b = g.getBoundingClientRect(); g.style.setProperty("--fx", e.clientX - b.left + "px"); g.style.setProperty("--fy", e.clientY - b.top + "px"); }); })();
+/* oportunidades: trilho com setas e pedido de dossier */
+(() => { const tr = $("#trilho-op"), passo = () => (tr.querySelector(".op")?.offsetWidth || 400) + 24;
+  $("#op-ant").addEventListener("click", () => tr.scrollBy({ left: -passo(), behavior: R ? "auto" : "smooth" }));
+  $("#op-seg").addEventListener("click", () => tr.scrollBy({ left: passo(), behavior: R ? "auto" : "smooth" }));
+  $$("[data-op]").forEach((a) => { a.href = wa(TX.op(a.dataset.op)); a.target = "_blank"; a.rel = "noopener"; }); })();
+
+/* testemunhos: só entram depoimentos reais, com autorização (lista vazia = espaços de demonstração) */
+const DEPOIMENTOS = [];
+(() => { if (!DEPOIMENTOS.length) return; const g = $("#t-grade"); g.innerHTML = DEPOIMENTOS.map((d) => `<figure class="t"><span class="aspas" aria-hidden="true">“</span><blockquote>${d.texto}</blockquote><figcaption><b>${d.nome}</b><small>${d.detalhe}</small></figcaption></figure>`).join(""); })();
+
+/* agendar consultoria: dias úteis, fuso do visitante e mensagem pronta */
+(() => { const dias = $("#dias"), f = $("#form-ag"), nome = $("#ag-nome"), erro = $("#ag-erro"), z = Intl.DateTimeFormat().resolvedOptions().timeZone || "Europe/Lisbon";
+  const curto = new Intl.DateTimeFormat(TX.loc, { weekday: "short", day: "numeric", month: "short" }), longo = new Intl.DateTimeFormat(TX.loc, { weekday: "long", day: "numeric", month: "long" });
+  const pascoa = (y) => { const a = y % 19, b = Math.floor(y / 100), c = y % 100, d = Math.floor(b / 4), e = b % 4, f = Math.floor((b + 8) / 25), g = Math.floor((b - f + 1) / 3), h = (19 * a + b - d - g + 15) % 30, i = Math.floor(c / 4), k = c % 4, l = (32 + 2 * e + 2 * i - h - k) % 7, m = Math.floor((a + 11 * h + 22 * l) / 451), mes = Math.floor((h + l - 7 * m + 114) / 31); return new Date(y, mes - 1, ((h + l - 7 * m + 114) % 31) + 1); };
+  const feriado = (x) => { const md = (x.getMonth() + 1) + "-" + x.getDate(); if (["1-1","4-25","5-1","6-10","8-15","10-5","11-1","12-1","12-8","12-25"].includes(md)) return true; const p = pascoa(x.getFullYear()), dif = Math.round((new Date(x.getFullYear(), x.getMonth(), x.getDate()) - p) / 864e5); return dif === -2 || dif === 60; }; /* feriados nacionais de Portugal (Sexta-feira Santa e Corpo de Deus incluídos) */
+  const d = new Date(); let n = 0; while (n < 8) { d.setDate(d.getDate() + 1); if (d.getDay() === 0 || d.getDay() === 6 || feriado(d)) continue; const b = document.createElement("button"); b.type = "button"; b.setAttribute("aria-pressed", n === 0); b.dataset.v = longo.format(d); b.textContent = curto.format(d).replace(/\./g, ""); dias.append(b); n++; }
+  $("#fuso").textContent = TX.fuso(z);
+  f.querySelectorAll(".opc").forEach((g) => g.addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; g.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x === b)); }));
+  const v = (k) => f.querySelector(`[data-a="${k}"] [aria-pressed=true]`)?.dataset.v || "";
+  f.addEventListener("submit", (e) => { e.preventDefault(); const nm = nome.value.trim(); if (!nm) { erro.textContent = TX.nome; nome.setAttribute("aria-invalid", "true"); nome.focus(); return; }
+    erro.textContent = ""; nome.removeAttribute("aria-invalid"); const url = wa(TX.ag(nm, TX.formato[v("formato")], v("dia"), TX.periodo[v("periodo")], z)); f.dataset.url = url; window.open(url, "_blank", "noopener"); }); })();
+
+/* WhatsApp flutuante: aparece depois do topo e sai de cena no contacto */
+(() => { const w = $("#wa"); w.href = wa(TX.site); const fim = [$("#contacto"), $("#agendar")];
+  const f = () => { const dentro = fim.some((s) => { const r = s.getBoundingClientRect(); return r.top < innerHeight * .7 && r.bottom > innerHeight * .3; }); w.classList.toggle("on", scrollY > innerHeight * .7 && !dentro); };
+  addEventListener("scroll", f, { passive: true }); f(); })();
+
+/* menu do telemóvel */
+(() => { const b = $("#mmenu"), p = $("#painel"), fecha = () => { p.hidden = true; b.setAttribute("aria-expanded", "false"); document.documentElement.style.overflow = ""; b.focus(); };
+  b.addEventListener("click", () => { p.hidden = false; b.setAttribute("aria-expanded", "true"); document.documentElement.style.overflow = "hidden"; p.querySelector("a").focus(); });
+  $("#fecha").addEventListener("click", fecha); p.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => { p.hidden = true; b.setAttribute("aria-expanded", "false"); document.documentElement.style.overflow = ""; }));
+  addEventListener("keydown", (e) => { if (e.key === "Escape" && !p.hidden) fecha(); }); })();
 </script>
 </body>
 </html>
