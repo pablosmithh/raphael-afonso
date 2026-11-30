@@ -12,6 +12,7 @@
 @font-face{font-family:"Fraunces";font-weight:300;src:url(Fraunces-300.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Fraunces";font-weight:600;src:url(Fraunces-600.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Manrope";font-weight:400;src:url(Manrope-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Assinatura";font-weight:400;src:url(MrsSaintDelafield-400.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Manrope";font-weight:600;src:url(Manrope-600.woff2) format("woff2");font-display:swap}
 :root{--noite:#0a1a1c;--noite2:#0f2629;--petroleo:#173c40;--creme:#efe6d6;--creme2:#cfc4b1;--latao:#c9a46a;--latao2:#e2c48f;--cinza:#93a29f;--linha:rgba(239,230,214,.14);--g:clamp(18px,5vw,84px);--ease:cubic-bezier(.23,1,.32,1)}
 *{box-sizing:border-box}html,body{margin:0}
@@ -102,6 +103,30 @@ html.sem-abre .abre{display:none}
 .versus li::before{content:"";flex:none;width:8px;height:8px;margin-top:10px;border-radius:50%;background:var(--cinza)}
 .versus .nos li::before{background:var(--latao2)}
 
+
+/* ===== DOIS LADOS DA MESA ===== */
+.mesa{position:relative;aspect-ratio:16/9;border-radius:4px;overflow:hidden;margin-bottom:clamp(40px,5vw,70px);box-shadow:0 50px 120px rgba(0,0,0,.5),0 0 0 1px rgba(201,164,106,.25);user-select:none;-webkit-user-select:none;touch-action:pan-y}
+.mesa .lado{position:absolute;inset:0}
+.mesa .vendedor{z-index:1}.mesa .comprador{z-index:2}
+.mesa .lado img{width:100%;height:100%;object-fit:cover;display:block}
+.mesa .comprador{clip-path:inset(0 0 0 var(--corte))}
+.mesa .comprador img{filter:grayscale(1) contrast(1.3) brightness(1.12)}
+.mesa .comprador::before{content:"";position:absolute;inset:0;background:#2f7f84;mix-blend-mode:multiply;pointer-events:none}
+.mesa .comprador::after{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.08) 1px,transparent 1px);background-size:40px 40px}
+.mesa .vendedor img{filter:saturate(1.25) brightness(1.05)}
+.mesa .selo{position:absolute;z-index:2;transform:translate(-50%,-50%) rotate(-3deg);background:#ffd84d;color:#151515;font:600 clamp(14px,1.15vw,17px)/1.2 "Manrope";padding:9px 14px;border-radius:3px;box-shadow:0 8px 24px rgba(0,0,0,.35);white-space:nowrap}
+.mesa .selo:nth-of-type(2n){transform:translate(-50%,-50%) rotate(2deg);background:#fff}
+.mesa .nota{position:absolute;z-index:2;transform:translate(-50%,-50%);display:flex;align-items:center;gap:9px;white-space:nowrap;font:600 clamp(14px,1.05vw,16px) "Manrope";color:#fff;background:rgba(10,26,28,.82);border:1px solid rgba(226,196,143,.55);padding:8px 13px 8px 10px;border-radius:99px}
+.mesa .nota i{width:10px;height:10px;border-radius:50%;background:var(--latao2);box-shadow:0 0 0 5px rgba(226,196,143,.25);flex:none}
+.mesa .etq-lado{position:absolute;z-index:3;top:18px;font:600 14px "Manrope";letter-spacing:.16em;text-transform:uppercase;padding:9px 14px;border-radius:99px}
+.mesa .e1{left:18px;background:rgba(255,255,255,.92);color:#151515}
+.mesa .e2{right:18px;background:var(--latao);color:var(--noite)}
+.mesa[data-comparar]::after{width:2px;background:var(--latao2);box-shadow:0 0 24px rgba(226,196,143,.6);z-index:4}
+.mesa .puxador{position:absolute;z-index:5;top:50%;left:var(--corte);width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:var(--latao2);color:var(--noite);display:grid;place-items:center;font:600 18px "Manrope";letter-spacing:.1em;box-shadow:0 10px 30px rgba(0,0,0,.45);pointer-events:none}
+.mesa .k-alca{z-index:6}
+.mesa-dica{margin:-44px 0 clamp(40px,5vw,70px)}
+@media (max-width:900px){.mesa .comprador .nota:nth-of-type(n+5),.mesa .comprador .nota:nth-of-type(3),.mesa .vendedor .selo:nth-of-type(3){display:none}.mesa .selo:nth-of-type(1),.mesa .nota:nth-of-type(1){top:32%!important;left:30%!important}.mesa .selo:nth-of-type(2),.mesa .nota:nth-of-type(2){top:52%!important}.mesa .selo,.mesa .nota{font-size:14px}.mesa .etq-lado{font-size:14px;letter-spacing:.08em;max-width:44%;padding:7px 10px}.mesa{aspect-ratio:4/5}.mesa .selo,.mesa .nota{white-space:normal;max-width:44vw;text-align:center}.mesa .lado img{object-position:50% 50%}.mesa-dica{margin-top:-24px}}
+
 /* ===== A LENTE ===== */
 .lente-sec{background:var(--noite2);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
 .lente-in{padding:clamp(90px,10vw,150px) var(--g);max-width:1560px;margin:0 auto;display:grid;grid-template-columns:minmax(300px,.85fr) 1.35fr;gap:clamp(30px,5vw,90px);align-items:center}
@@ -176,6 +201,46 @@ html.sem-abre .abre{display:none}
 .fatos{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px;border-top:1px solid var(--linha);padding-top:28px}
 .fatos b{display:block;font:300 clamp(34px,3.4vw,54px)/1 "Fraunces";color:var(--latao2);letter-spacing:-.03em}
 .fatos small{display:block;margin-top:10px;color:var(--creme2);font-size:14px;line-height:1.45}
+
+
+/* ===== SOBRE: capa de revista ===== */
+.sobre2{display:grid;grid-template-columns:1.05fr 1fr;min-height:100svh;background:radial-gradient(ellipse 70% 80% at 28% 55%,#17393d,#0f2629 60%,#0a1a1c);border-top:1px solid var(--linha);overflow:hidden}
+.sobre2 .palco{position:relative;min-height:100svh}
+.sobre2 .nome-fundo{position:absolute;left:-2%;right:-2%;top:16%;text-align:center;font:300 clamp(120px,15vw,280px)/.8 "Fraunces";letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.5px rgba(226,196,143,.55);white-space:nowrap;pointer-events:none}
+.sobre2 .brilho2{position:absolute;left:12%;top:20%;width:70%;aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,rgba(232,176,104,.38),rgba(232,176,104,.08) 60%,transparent);pointer-events:none}
+.sobre2 .foto{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:86%;width:auto;max-width:none;filter:drop-shadow(0 30px 60px rgba(0,0,0,.5))}
+.sobre2 .palco::after{content:"";position:absolute;left:0;right:0;bottom:0;height:18%;background:linear-gradient(180deg,transparent,#0f2629);pointer-events:none}
+.pol{position:absolute;z-index:3;margin:0;background:#f4efe6;padding:10px 10px 38px;box-shadow:0 24px 60px rgba(0,0,0,.5);transition:transform .7s var(--ease)}
+.pol img{display:block;width:100%;height:100%;object-fit:cover}
+.pol figcaption{position:absolute;left:0;right:0;bottom:8px;text-align:center;font:400 26px/1 "Assinatura",cursive;color:#3a3a3a}
+.pol.p1{width:clamp(150px,13vw,220px);height:clamp(190px,17vw,290px);left:6%;top:12%;transform:rotate(-7deg)}
+.pol.p2{width:clamp(150px,13vw,220px);height:clamp(170px,15vw,250px);right:5%;bottom:14%;transform:rotate(6deg)}
+.pol:hover{transform:rotate(0) scale(1.06)}
+.sobre2 .q{position:relative;z-index:2;padding:clamp(70px,8vw,130px) var(--g) clamp(70px,8vw,130px) clamp(20px,3vw,40px);display:flex;flex-direction:column;justify-content:center}
+.sobre2 h2{font-size:clamp(44px,5vw,84px);margin:20px 0 24px}
+.sobre2 p{color:var(--creme2);max-width:48ch;margin:0 0 16px}
+.sobre2 blockquote{margin:26px 0 0;padding-left:22px;border-left:2px solid var(--latao);font:300 clamp(22px,1.9vw,30px)/1.3 "Fraunces";color:var(--creme)}
+.sobre2 .assina{font:400 clamp(54px,5vw,84px)/1 "Assinatura",cursive;color:var(--latao2);margin:22px 0 4px;transform:rotate(-4deg);transform-origin:left}
+.sobre2 .fonte{color:var(--cinza);font-size:14px}
+.sobre2 .fonte a{color:var(--creme2);text-decoration-color:var(--latao)}
+@media (max-width:900px){.sobre2{grid-template-columns:1fr}.sobre2 .palco{min-height:92svh}.sobre2 .nome-fundo{top:14%;font-size:30vw}.sobre2 .foto{height:74%}.pol.p1{left:4%;top:6%;width:30vw;height:40vw}.pol.p2{right:4%;bottom:10%;width:30vw;height:34vw}.sobre2 .q{padding:30px var(--g) 80px}}
+
+
+/* ===== NA IMPRENSA: recorte de jornal ===== */
+.imprensa{background:var(--noite);border-top:1px solid var(--linha)}
+.imp-in{max-width:1560px;margin:0 auto;padding:clamp(100px,12vw,180px) var(--g);display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(40px,6vw,110px);align-items:center}
+.imprensa h2{font-size:clamp(40px,4.8vw,82px);margin:20px 0 22px}
+.imprensa p{color:var(--creme2);max-width:46ch;margin:0 0 30px}
+.recorte{position:relative;background:#f3eee4;color:#1b1b1b;padding:clamp(28px,3.4vw,54px);transform:rotate(-2deg);box-shadow:0 40px 100px rgba(0,0,0,.55);background-image:radial-gradient(rgba(0,0,0,.035) 1px,transparent 1px);background-size:4px 4px;clip-path:polygon(0 1.5%,4% 0,9% 1.2%,15% .2%,22% 1.4%,30% .3%,38% 1.1%,47% 0,55% 1.3%,63% .2%,72% 1.2%,80% .1%,88% 1.3%,95% .2%,100% 1%,100% 98.6%,95% 100%,88% 98.8%,80% 99.8%,72% 98.7%,63% 99.9%,55% 98.6%,47% 100%,38% 98.9%,30% 99.8%,22% 98.6%,15% 99.9%,9% 98.8%,4% 100%,0 98.7%)}
+.recorte .jornal{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;border-bottom:3px solid #b3261e;padding-bottom:12px;margin-bottom:22px}
+.recorte .jornal span{font:600 clamp(22px,2vw,30px) "Fraunces";letter-spacing:-.01em;color:#b3261e}
+.recorte .jornal small{font:600 14px "Manrope";letter-spacing:.12em;text-transform:uppercase;color:#6b6b6b}
+.recorte h3{font:600 clamp(28px,2.6vw,44px)/1.08 "Fraunces";letter-spacing:-.02em;color:#141414}
+.recorte .por{margin:16px 0 22px;font-size:16px;color:#444}
+.recorte .por b{color:#b3261e}
+.recorte .trecho{font:300 clamp(19px,1.5vw,23px)/1.4 "Fraunces";color:#222;margin:0 0 14px;max-width:none}
+.recorte .traduz{font-size:15px;color:#5a5a5a;margin:0;max-width:none;border-top:1px solid rgba(0,0,0,.12);padding-top:14px}
+@media (max-width:900px){.imp-in{grid-template-columns:1fr}.recorte{transform:rotate(-1deg)}}
 
 /* ===== MAVEN ===== */
 .maven .cab{text-align:center;max-width:900px;margin:0 auto clamp(50px,7vw,90px)}
@@ -292,6 +357,24 @@ footer a{color:var(--creme)}
     </div>
     <p class="lead" data-entra>Não é uma crítica: é assim que o mercado funciona. Mas quem compra, sobretudo a partir do estrangeiro, precisa de alguém que defenda os seus interesses: no preço, nos riscos e nas decisões.</p>
   </div>
+  <div class="mesa" id="mesa" data-comparar="Arraste para ver o anúncio e a análise" style="--corte:50%">
+    <div class="lado vendedor"><img src="img/mesa.webp" alt="Terraço de uma casa em Lisboa com piscina, oliveiras e sala aberta, como aparece num anúncio" width="1920" height="1072" loading="lazy">
+      <span class="selo" style="left:13%;top:18%">Oportunidade única!</span>
+      <span class="selo" style="left:50%;top:40%">Pronto a habitar!</span>
+      <span class="selo" style="left:84%;top:26%">Vista deslumbrante sobre o Tejo!</span>
+      <span class="selo" style="left:45%;top:80%">Piscina privativa!</span>
+      <span class="etq-lado e1">O anúncio · do lado do vendedor</span></div>
+    <div class="lado comprador" aria-hidden="true"><img src="img/mesa.webp" alt="" width="1920" height="1072" loading="lazy">
+      <span class="nota" style="left:13%;top:18%"><i></i>Preço: comparar com vendas reais da zona</span>
+      <span class="nota" style="left:50%;top:40%"><i></i>Obras feitas: há licença?</span>
+      <span class="nota" style="left:84%;top:26%"><i></i>Vista: o PDM permite construir à frente?</span>
+      <span class="nota" style="left:45%;top:80%"><i></i>Piscina: está legalizada?</span>
+      <span class="nota" style="left:82%;top:70%"><i></i>Condomínio: quanto custa por mês?</span>
+      <span class="nota" style="left:16%;top:62%"><i></i>Terraço: impermeabilização</span>
+      <span class="etq-lado e2">O meu olhar · do seu lado</span></div>
+    <span class="puxador" aria-hidden="true">‹ ›</span>
+  </div>
+  <p class="dica mesa-dica">Arraste a linha: de um lado, o que o anúncio diz; do outro, o que eu verifico.</p>
   <div class="versus" data-entra="filhos">
     <div class="eles"><div class="cap" style="color:var(--cinza)">Agente do vendedor</div><h3>Defende quem vende.</h3>
       <ul><li>É contratado pelo vendedor</li><li>O objetivo é vender ao melhor preço para o vendedor</li><li>Mostra sobretudo os imóveis da própria carteira</li><li>Destaca o que o imóvel tem de bom</li></ul></div>
@@ -373,14 +456,21 @@ footer a{color:var(--creme)}
   </div>
 </section>
 
-<section class="sobre" id="sobre" aria-label="Sobre Raphael Afonso">
-  <figure><img src="img/raph-retrato.webp" alt="Retrato de Raphael Afonso de camisa branca num parque" width="1080" height="1440" loading="lazy" data-paralaxe></figure>
+<section class="sobre2" id="sobre" aria-label="Sobre Raphael Afonso">
+  <div class="palco">
+    <div class="nome-fundo" aria-hidden="true">Raphael</div>
+    <div class="brilho2" aria-hidden="true"></div>
+    <img class="foto" src="img/sobre-sorriso.webp" alt="Raphael Afonso a sorrir, de camisola de gola alta" width="1080" height="1080" loading="lazy">
+    <figure class="pol p1" data-cur="VER"><img src="img/polaroid-cascais.webp" alt="Raphael Afonso de fato junto ao mar em Cascais" width="700" height="933" loading="lazy"><figcaption>Cascais</figcaption></figure>
+    <figure class="pol p2" data-cur="VER"><img src="img/polaroid-porto.webp" alt="Vista sobre o rio Douro, no Porto" width="700" height="700" loading="lazy"><figcaption>Porto</figcaption></figure>
+  </div>
   <div class="q">
     <div class="cap num" data-entra>Sobre mim</div>
-    <h2 data-texto>Raphael Afonso.</h2>
+    <h2 data-texto>Olá, sou o Raphael.</h2>
     <p data-entra>Sou Chief Broker na Maven Investment Management e, há mais de quatro anos, acompanho compradores internacionais em Portugal. Uns querem estar em todas as visitas; outros preferem delegar tudo. Trabalho bem das duas formas.</p>
     <p data-entra>Cada imóvel que analiso é avaliado como se fosse eu a comprar: o bairro, o preço, a procura de arrendamento, a valorização e o risco.</p>
     <blockquote data-entra>“Se a resposta não me convencer, digo-lho antes de se apaixonar pelo anúncio.”</blockquote>
+    <div class="assina" data-entra aria-hidden="true">Raphael Afonso</div>
     <div class="fonte" data-entra>Do artigo <a href="https://maveninvest.pt/portugal-buyers-agent/" target="_blank" rel="noopener">“In Portugal's Property Market, Who Is Looking Out for You?”</a>, The Portugal News</div>
     <div class="fatos" data-entra="filhos">
       <div><b><span data-conta="4">4</span>+ anos</b><small>com compradores internacionais</small></div>
@@ -390,6 +480,23 @@ footer a{color:var(--creme)}
   </div>
 </section>
 
+<section class="imprensa" id="imprensa" aria-label="Na imprensa">
+  <div class="imp-in">
+    <div class="imp-txt">
+      <div class="cap num" data-entra>Na imprensa</div>
+      <h2 data-texto>Quem está do lado do comprador?</h2>
+      <p data-entra>Em abril, o Raphael assinou um artigo no The Portugal News, um jornal português em língua inglesa, lido por quem vive e investe em Portugal. O tema é o que ele defende todos os dias: quem compra precisa de alguém que trabalhe só para si.</p>
+      <a class="bt linha" href="https://maveninvest.pt/portugal-buyers-agent/" target="_blank" rel="noopener" data-ima=".2">Ler o artigo completo ↗</a>
+    </div>
+    <article class="recorte" data-inclina>
+      <div class="jornal"><span>The Portugal News</span><small>Invest · abril de 2026</small></div>
+      <h3>In Portugal's Property Market, Who Is Looking Out for You?</h3>
+      <div class="por">Por <b>Raphael Afonso</b>, Chief Broker na Maven Investment Management</div>
+      <p class="trecho">“The first thing most buyers do not realise is that the agent showing them properties is not working for them. They are working for the seller.”</p>
+      <p class="traduz">“O que a maioria dos compradores não sabe é que o agente que lhes mostra os imóveis não trabalha para eles. Trabalha para o vendedor.”</p>
+    </article>
+  </div>
+</section>
 <section class="sec maven" id="maven" aria-label="Com a Maven">
   <div class="cab">
     <div class="cap num" data-entra>Atendimento pessoal, estrutura de empresa</div>
@@ -502,6 +609,12 @@ const menu = $(".menu"); addEventListener("scroll", () => menu.classList.toggle(
 /* zonas: o painel abre ao passar ou tocar */
 (() => { const ps = $$("#paineis .painel"); const abre = (p) => ps.forEach((x) => x.classList.toggle("on", x === p)); ps.forEach((p) => { p.addEventListener("pointerenter", () => { if (!TOQ) abre(p); }); p.addEventListener("click", () => abre(p)); }); })();
 
+
+/* mesa: a linha varre uma vez quando aparece, para convidar a arrastar */
+(() => { const m = $("#mesa"); if (!m) return; const alca = () => m.querySelector(".k-alca"); const poe = (v) => { m.style.setProperty("--corte", v + "%"); const a = alca(); if (a) a.value = v; };
+  if (!R) ScrollTrigger.create({ trigger: m, start: "top 70%", once: true, onEnter: () => { const o = { v: 50 }; gsap.timeline().to(o, { v: 78, duration: 1.2, ease: "power2.inOut", onUpdate: () => poe(o.v) }).to(o, { v: 24, duration: 1.6, ease: "power2.inOut", onUpdate: () => poe(o.v) }).to(o, { v: 50, duration: 1.1, ease: "power2.inOut", onUpdate: () => poe(o.v) }); } }); })();
+/* sobre: polaroides e nome com paralaxe */
+if (!R) { gsap.to(".pol.p1", { yPercent: -30, ease: "none", scrollTrigger: { trigger: ".sobre2", start: "top bottom", end: "bottom top", scrub: true } }); gsap.to(".pol.p2", { yPercent: 25, ease: "none", scrollTrigger: { trigger: ".sobre2", start: "top bottom", end: "bottom top", scrub: true } }); gsap.fromTo(".sobre2 .nome-fundo", { xPercent: 6 }, { xPercent: -6, ease: "none", scrollTrigger: { trigger: ".sobre2", start: "top bottom", end: "bottom top", scrub: true } }); }
 /* retrato com paralaxe */
 if (!R) $$("[data-paralaxe]").forEach((im) => gsap.fromTo(im, { yPercent: -8 }, { yPercent: 0, ease: "none", scrollTrigger: { trigger: im.parentElement, start: "top bottom", end: "bottom top", scrub: true } }));
 
