@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en" data-fundo="casas">
+<html lang="pt-PT">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Raphael Afonso · Buyer's Broker in Portugal</title>
-<meta name="description" content="Raphael Afonso, Chief Broker at Maven Investment Management. Independent buyer representation for people buying property in Portugal: Lisbon, Cascais, Sintra, Porto and the Algarve.">
+<title>Raphael Afonso · Consultor imobiliário do comprador em Portugal</title>
+<meta name="description" content="Raphael Afonso, Chief Broker na Maven Investment Management. Representação exclusiva de quem compra casa em Portugal: Lisboa, Cascais, Sintra, Porto e Algarve.">
 <meta name="robots" content="noindex,nofollow">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="kit/kit.css">
@@ -13,21 +13,24 @@
 @font-face{font-family:"Fraunces";font-weight:600;src:url(Fraunces-600.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Manrope";font-weight:400;src:url(Manrope-400.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Manrope";font-weight:600;src:url(Manrope-600.woff2) format("woff2");font-display:swap}
-:root{--noite:#0a1a1c;--noite2:#0f2629;--petroleo:#173c40;--creme:#efe6d6;--creme2:#cfc4b1;--latao:#c9a46a;--latao2:#e2c48f;--cinza:#93a29f;--linha:rgba(239,230,214,.14);--g:clamp(16px,4.5vw,72px);--ease:cubic-bezier(.23,1,.32,1)}
+:root{--noite:#0a1a1c;--noite2:#0f2629;--petroleo:#173c40;--creme:#efe6d6;--creme2:#cfc4b1;--latao:#c9a46a;--latao2:#e2c48f;--cinza:#93a29f;--linha:rgba(239,230,214,.14);--g:clamp(18px,5vw,84px);--ease:cubic-bezier(.23,1,.32,1)}
 *{box-sizing:border-box}html,body{margin:0}
-body{background:var(--noite);color:var(--creme);font:400 17px/1.65 "Manrope",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-h1,h2,h3{font-family:"Fraunces",Georgia,serif;font-weight:300;letter-spacing:-.02em;line-height:1.04;margin:0}
+body{background:var(--noite);color:var(--creme);font:400 17px/1.7 "Manrope",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{font-family:"Fraunces",Georgia,serif;font-weight:300;letter-spacing:-.02em;line-height:1.05;margin:0}
 a{color:inherit}
 ::selection{background:var(--latao);color:var(--noite)}
-.cap{font:600 14px/1.2 "Manrope";letter-spacing:.24em;text-transform:uppercase;color:var(--latao)}
+.cap{font:600 14px/1.3 "Manrope";letter-spacing:.24em;text-transform:uppercase;color:var(--latao)}
 .cap.num{display:flex;align-items:center;gap:14px}.cap.num::after{content:"";width:56px;height:1px;background:var(--latao);opacity:.6}
 .bt{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:52px;padding:0 28px;border-radius:99px;background:var(--latao);color:var(--noite);font:600 15px "Manrope";letter-spacing:.02em;text-decoration:none;border:0;cursor:pointer;transition:transform .16s var(--ease),background .25s,color .25s}
 .bt:hover{background:var(--latao2)}.bt:active{transform:scale(.97)}
-.bt.linha{background:transparent;color:var(--creme);box-shadow:inset 0 0 0 1px rgba(239,230,214,.45)}.bt.linha:hover{box-shadow:inset 0 0 0 1px var(--latao);color:var(--latao2)}
+.bt.linha{background:rgba(10,26,28,.25);color:var(--creme);box-shadow:inset 0 0 0 1px rgba(239,230,214,.5);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}.bt.linha:hover{box-shadow:inset 0 0 0 1px var(--latao);color:var(--latao2)}
 :focus-visible{outline:2px solid var(--latao);outline-offset:3px}
-.grao{position:fixed;inset:0;z-index:90;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.grao{position:fixed;inset:0;z-index:90;pointer-events:none;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.sec{padding:clamp(100px,13vw,200px) var(--g);max-width:1560px;margin:0 auto}
+.sec h2{font-size:clamp(40px,5.2vw,90px)}
+.sec .lead{color:var(--creme2);max-width:46ch;margin:26px 0 0;font-size:clamp(17px,1.3vw,19px)}
 
-/* abertura (cortina com monograma) */
+/* abertura */
 .abre{position:fixed;inset:0;z-index:100;background:var(--noite);display:grid;place-items:center;pointer-events:none}
 .abre .mono{font:300 clamp(56px,9vw,120px)/1 "Fraunces";letter-spacing:.04em;color:var(--creme);display:flex;gap:.1em}
 .abre .mono b{font-weight:300;color:var(--latao)}
@@ -37,118 +40,72 @@ html.sem-abre .abre{display:none}
 
 /* aviso + menu */
 .aviso{position:relative;z-index:30;background:#061214;color:#9fb0ab;text-align:center;font-size:14px;padding:8px var(--g)}
-.menu{position:fixed;z-index:40;top:52px;left:var(--g);right:var(--g);display:flex;align-items:center;justify-content:space-between;transition:top .5s var(--ease),transform .5s var(--ease)}
+.menu{position:fixed;z-index:40;top:52px;left:var(--g);right:var(--g);display:flex;align-items:center;justify-content:space-between;transition:top .5s var(--ease)}
 .menu.sobe{top:16px}
 .menu .marca{display:flex;align-items:center;gap:12px;text-decoration:none}
-.menu .marca .ra{width:44px;height:44px;border-radius:50%;border:1px solid rgba(201,164,106,.7);display:grid;place-items:center;font:300 17px "Fraunces";letter-spacing:.04em;color:var(--latao2);background:rgba(10,26,28,.35);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-.menu .marca span{font:600 15px "Manrope";letter-spacing:.04em}
-.menu .marca small{display:block;font:400 14px "Manrope";color:var(--cinza);letter-spacing:.02em}
+.menu .ra{width:44px;height:44px;border-radius:50%;border:1px solid rgba(201,164,106,.7);display:grid;place-items:center;font:300 17px "Fraunces";letter-spacing:.04em;color:var(--latao2);background:rgba(10,26,28,.35);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.menu .marca span{font:600 15px "Manrope";letter-spacing:.04em;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+.menu .marca small{display:block;font:400 14px "Manrope";color:var(--creme2)}
 .menu nav{display:flex;align-items:center;gap:4px;padding:6px;border-radius:99px;background:rgba(10,26,28,.55);border:1px solid var(--linha);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
 .menu nav a{white-space:nowrap;min-height:40px;display:inline-flex;align-items:center;padding:0 16px;border-radius:99px;text-decoration:none;font:600 14px "Manrope";color:var(--creme2);transition:color .2s,background .2s}
 .menu nav a:hover{color:var(--creme);background:rgba(239,230,214,.07)}
 .menu nav a.fala{background:var(--latao);color:var(--noite)}.menu nav a.fala:hover{background:var(--latao2)}
 
-/* ===== HERO: Lisboa ao anoitecer, AFONSO gigante, ele recortado na frente ===== */
-.hero{position:relative;height:100svh;min-height:680px;overflow:hidden;background:#071315}
-.hero .fundo{position:absolute;inset:-4%;z-index:1}
-.hero .fundo img{width:100%;height:100%;object-fit:cover;object-position:50% 70%;filter:blur(1.5px) brightness(.62) saturate(.9)}
-.hero .fundo::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 68% 55%,transparent,rgba(7,19,21,.55) 70%),linear-gradient(180deg,rgba(7,19,21,.55),transparent 30%,transparent 55%,rgba(7,19,21,.92) 92%)}
-.hero .nomao{position:absolute;z-index:2;left:0;right:0;top:20svh;text-align:center;white-space:nowrap;font:300 min(23vw,40svh)/.8 "Fraunces";letter-spacing:-.04em;color:var(--creme);opacity:.96;pointer-events:none}
-.hero .nomao span{display:inline-block}
-.hero .brilho{position:absolute;z-index:3;left:44%;top:18%;width:52vw;height:80svh;background:radial-gradient(closest-side,rgba(226,170,100,.28),transparent);pointer-events:none;mix-blend-mode:screen}
-.hero .ele{position:absolute;z-index:4;bottom:0;left:58%;transform:translateX(-50%);height:88svh;pointer-events:none}
-.hero .ele img{height:100%;width:auto;max-width:none;display:block;filter:drop-shadow(0 30px 60px rgba(0,0,0,.45))}
-.hero .ele::after{content:"";position:absolute;left:-20%;right:-20%;bottom:0;height:22%;background:linear-gradient(180deg,transparent,#071315 88%)}
-.hero .texto{position:absolute;z-index:5;left:var(--g);bottom:max(56px,9svh);width:min(32vw,500px)}
-.hero h1{font-size:clamp(30px,2.9vw,48px);line-height:1.12;margin:16px 0 26px}
-.hero h1 em{font-style:normal;color:var(--latao2)}
-.hero .acoes{display:flex;gap:12px;flex-wrap:wrap}
-.hero .lado{position:absolute;z-index:5;right:var(--g);bottom:max(56px,9svh);text-align:right;font-size:14px;color:var(--creme2);line-height:1.7}
-.hero .lado b{display:block;font:300 22px "Fraunces";color:var(--creme);letter-spacing:-.01em}
-.hero .lado .hora{display:block;margin-top:14px;color:var(--cinza)}
-.hero .desce{position:absolute;z-index:5;left:50%;bottom:22px;width:1px;height:46px;background:rgba(239,230,214,.18);overflow:hidden}
-.hero .desce::after{content:"";position:absolute;left:0;top:-50%;width:1px;height:50%;background:var(--latao);animation:desce 2.2s var(--ease) infinite}
-@keyframes desce{to{top:100%}}
-
-
-/* fundos gráficos do topo */
-.hero .fundo canvas,.hero .fundo .planta,.hero .fundo .estudio{display:none}
-html:not([data-fundo=lisboa]) .hero .fundo img{display:none}
-html:not([data-fundo=lisboa]) .hero{background:radial-gradient(ellipse 80% 70% at 62% 45%,#17393d,#0a1a1c 60%,#061214)}
-html:not([data-fundo=lisboa]) .hero .fundo::after{background:radial-gradient(ellipse 75% 70% at 62% 50%,transparent 40%,rgba(6,18,20,.75)),linear-gradient(180deg,rgba(6,18,20,.4),transparent 25%,transparent 60%,rgba(6,18,20,.9) 94%)}
-html[data-fundo=topo] .hero .fundo #topo-cv,html[data-fundo=casas] .hero .fundo #casas-cv{display:block;position:absolute;inset:0;width:100%;height:100%}
-html[data-fundo=casas] .hero{background:linear-gradient(180deg,#081c1f 0%,#0f3236 38%,#2c3f38 58%,#6b4a30 76%,#3a2a20 100%)}
-html[data-fundo=casas] .hero .fundo::after{background:radial-gradient(ellipse 45% 40% at 0% 88%,rgba(6,18,20,.92),rgba(6,18,20,.6) 55%,transparent),radial-gradient(ellipse 30% 30% at 100% 92%,rgba(6,18,20,.85),transparent),radial-gradient(ellipse 80% 75% at 58% 45%,transparent 45%,rgba(6,18,20,.5)),linear-gradient(180deg,rgba(6,18,20,.55),transparent 22%,transparent 72%,rgba(6,18,20,.8) 97%)}
-html[data-fundo=casas] .hero .texto,html[data-fundo=casas] .hero .lado{text-shadow:0 2px 18px rgba(6,18,20,.9),0 0 2px rgba(6,18,20,.8)}
-html[data-fundo=casas] .hero .brilho{display:none}
-html[data-fundo=planta] .hero .fundo .planta{display:block;position:absolute;inset:0;perspective:1400px;overflow:hidden}
-.planta svg{position:absolute;left:56%;top:50%;width:min(92vw,1350px);transform:translate(-50%,-50%) rotateX(52deg) rotateZ(-24deg);transform-origin:50% 50%}
-.planta path{stroke:rgba(226,196,143,.75);stroke-width:1.6;stroke-dasharray:1;stroke-dashoffset:0}
-.planta .parede{stroke:#e2c48f;stroke-width:6;filter:drop-shadow(0 0 6px rgba(226,196,143,.45))}
-.planta .janela{stroke:rgba(180,220,222,.55);stroke-width:1.4}
-.planta .cota{stroke:rgba(226,196,143,.3);stroke-width:1}
-.planta .movel{stroke:rgba(226,196,143,.45);stroke-width:1.2}
-.planta text{fill:rgba(226,196,143,.85);font:600 14px "Manrope";letter-spacing:.24em}
-html[data-fundo=estudio] .hero .fundo .estudio{display:block;position:absolute;inset:0}
-.estudio .luz{position:absolute;left:58%;top:52%;width:70vw;height:70vw;margin:-35vw 0 0 -35vw;border-radius:50%;background:radial-gradient(closest-side,rgba(232,176,104,.55),rgba(226,170,100,.14) 55%,transparent);animation:respira 9s ease-in-out infinite}
-.estudio .aro{position:absolute;left:58%;top:38%;width:min(58vh,560px);height:min(58vh,560px);transform:translate(-50%,-50%);border-radius:50%;border:1.5px solid rgba(226,196,143,.75)}
-.estudio .aro.dois{width:min(82vh,800px);height:min(82vh,800px);border-color:rgba(226,196,143,.3)}
-@keyframes respira{50%{transform:scale(1.12);opacity:.8}}
-html:not([data-fundo=lisboa]) .hero .brilho{opacity:.6}
-@media (max-width:900px){.estudio .luz{left:50%;width:140vw;height:140vw;margin:-70vw 0 0 -70vw;top:40%}.estudio .aro{left:50%;top:34%;width:78vw;height:78vw}.estudio .aro.dois{width:110vw;height:110vw}.planta svg{width:190vw;top:44%}}
-@media (prefers-reduced-motion:reduce){.estudio .luz{animation:none}}
-
-
-/* ===== TOPO = VOO DE CÂMERA PELA ROLAGEM (H3 na nuvem) ===== */
+/* ===== TOPO: voo de câmera pela rolagem ===== */
 .voo-hero{background:#0a1a1c}
-.voo-hero .veu{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(6,18,20,.55),transparent 24%,transparent 62%,rgba(6,18,20,.82)),radial-gradient(ellipse 55% 60% at 0% 85%,rgba(6,18,20,.75),transparent 70%)}
+.voo-hero .veu{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(6,18,20,.5),transparent 22%,transparent 60%,rgba(6,18,20,.85)),radial-gradient(ellipse 50% 60% at 0% 88%,rgba(6,18,20,.8),transparent 70%)}
 .voo-hero .c1,.voo-hero .c2,.voo-hero .c3{position:absolute;inset:0;z-index:3;pointer-events:none}
 .voo-hero a,.voo-hero .acoes{pointer-events:auto}
-.voo-hero .nomao{position:absolute;left:0;right:0;top:16svh;text-align:center;white-space:nowrap;font:300 min(23vw,40svh)/.8 "Fraunces";letter-spacing:-.04em;color:var(--creme);text-shadow:0 10px 60px rgba(0,0,0,.35)}
+.voo-hero .nomao{position:absolute;left:0;right:0;top:15svh;text-align:center;white-space:nowrap;font:300 min(23vw,40svh)/.8 "Fraunces";letter-spacing:-.04em;color:var(--creme);text-shadow:0 10px 60px rgba(0,0,0,.35)}
 .voo-hero .nomao span{display:inline-block}
-.voo-hero .ele{position:absolute;bottom:0;left:60%;transform:translateX(-50%);height:94svh}
-.voo-hero .ele img{height:100%;width:auto;max-width:none;display:block;filter:drop-shadow(-18px 24px 50px rgba(0,0,0,.55)) drop-shadow(0 0 1px rgba(0,0,0,.4))}
-.voo-hero .ele::after{content:"";position:absolute;left:-20%;right:-20%;bottom:0;height:24%;background:linear-gradient(180deg,transparent,rgba(6,18,20,.92) 90%)}
-.voo-hero .texto{position:absolute;left:var(--g);bottom:max(56px,9svh);width:min(32vw,500px);text-shadow:0 2px 18px rgba(6,18,20,.85)}
-.voo-hero h1{font-size:clamp(30px,2.9vw,48px);line-height:1.12;margin:16px 0 26px}
+.voo-hero .ele{position:absolute;bottom:0;left:61%;transform:translateX(-50%);height:94svh}
+.voo-hero .ele img{height:100%;width:auto;max-width:none;display:block;filter:drop-shadow(-18px 24px 50px rgba(0,0,0,.55))}
+.voo-hero .ele::after{content:"";position:absolute;left:-20%;right:-20%;bottom:0;height:22%;background:linear-gradient(180deg,transparent,rgba(6,18,20,.92) 90%)}
+.voo-hero .texto{position:absolute;left:var(--g);bottom:max(56px,9svh);width:min(34vw,520px);text-shadow:0 2px 18px rgba(6,18,20,.85)}
+.voo-hero h1{font-size:clamp(32px,3.2vw,54px);line-height:1.08;margin:16px 0 14px}
+.voo-hero .sub{margin:0 0 26px;color:var(--creme);font-size:17px;max-width:36ch}
 .voo-hero .acoes{display:flex;gap:12px;flex-wrap:wrap}
-.voo-hero .lado{position:absolute;right:calc(var(--g) + 60px);bottom:max(56px,9svh);text-align:right;font-size:14px;color:var(--creme2);line-height:1.7;text-shadow:0 2px 14px rgba(6,18,20,.9)}
+.voo-hero .lado{position:absolute;right:calc(var(--g) + 70px);bottom:max(56px,9svh);text-align:right;font-size:14px;color:var(--creme2);line-height:1.7;text-shadow:0 2px 14px rgba(6,18,20,.9)}
 .voo-hero .lado b{display:block;font:300 22px "Fraunces";color:var(--creme)}
-.voo-hero .lado .hora{display:block;margin-top:14px;color:var(--cinza)}
 .voo-hero .c2{display:grid;place-content:center;text-align:center;padding:0 var(--g)}
-.voo-hero .c2 h2,.voo-hero .c3 h2{font-size:clamp(36px,4.8vw,82px);line-height:1.06;margin-top:22px;text-shadow:0 4px 40px rgba(6,18,20,.75)}
+.voo-hero .c2 h2,.voo-hero .c3 h2{font-size:clamp(36px,4.6vw,80px);line-height:1.06;margin-top:22px;text-shadow:0 4px 40px rgba(6,18,20,.8)}
+.voo-hero .c2 h2{max-width:20ch;margin-left:auto;margin-right:auto}
 .voo-hero .c3{display:flex;flex-direction:column;justify-content:flex-end;padding:0 var(--g) max(70px,11svh)}
-.voo-hero .c3 h2{margin:18px 0 30px;max-width:14ch}
+.voo-hero .c3 h2{margin:18px 0 30px;max-width:15ch}
 .voo-hero .c3 h2 em{font-style:normal;color:var(--latao2)}
 .voo-hero .c3 .bt{align-self:flex-start}
-.rumo{opacity:0;transition:opacity .5s;position:absolute;z-index:4;right:var(--g);top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:22px;font:600 14px "Manrope";letter-spacing:.18em;text-transform:uppercase;color:rgba(239,230,214,.55);text-align:right;padding-right:22px}
+.rumo{display:none;opacity:0;transition:opacity .5s;position:absolute;z-index:4;right:var(--g);top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:22px;font:600 14px "Manrope";letter-spacing:.18em;text-transform:uppercase;color:rgba(239,230,214,.55);text-align:right;padding-right:22px}
 .rumo i{position:absolute;right:0;top:4px;bottom:4px;width:1px;background:rgba(239,230,214,.25)}
 .rumo i b{position:absolute;left:-1px;top:0;width:3px;height:calc(var(--p,0)*100%);background:var(--latao2);border-radius:2px}
 .rumo span.on{color:var(--latao2)}
-.voo-hero .role{position:absolute;z-index:4;left:50%;bottom:20px;transform:translateX(-50%);font:600 14px "Manrope";letter-spacing:.2em;text-transform:uppercase;color:rgba(239,230,214,.6)}
-@media (max-width:900px){
-  .voo-hero .nomao{top:20svh;font-size:21.5vw}
-  .voo-hero .ele{left:54%;height:66svh;bottom:20svh}
-  .voo-hero .ele::after{height:30%}
-  .voo-hero .texto{left:var(--g);right:var(--g);width:auto;bottom:6svh}
-  .voo-hero h1{font-size:clamp(24px,6.6vw,32px);margin:12px 0 18px}
-  .voo-hero .lado,.rumo,.voo-hero .role{display:none}
-  .voo-hero .veu{background:linear-gradient(180deg,rgba(6,18,20,.72),rgba(6,18,20,.4) 34%,transparent 50%,rgba(6,18,20,.92) 80%)}
-  .voo-hero .nomao{text-shadow:0 6px 30px rgba(0,0,0,.55)}
-}
+.voo-hero .role{position:absolute;z-index:4;left:50%;bottom:20px;transform:translateX(-50%);font:600 14px "Manrope";letter-spacing:.2em;text-transform:uppercase;color:rgba(239,230,214,.65)}
 
-/* ===== MANIFESTO ===== */
-.manifesto{position:relative;padding:clamp(110px,15vw,220px) var(--g) clamp(90px,11vw,160px);max-width:1500px;margin:0 auto}
-.manifesto h2{font-size:clamp(36px,5vw,84px);line-height:1.08}
-.manifesto h2 .x{color:var(--latao2)}
-.manifesto .assina{margin-top:42px;display:flex;align-items:center;gap:16px;color:var(--cinza);font-size:15px}
-.manifesto .assina img{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:1px solid rgba(201,164,106,.6)}
-.manifesto .assina b{display:block;color:var(--creme);font-weight:600}
+
+/* topo com vídeo normal (Buzzy, H3 2K, loop sem emenda) */
+.voo-hero{position:relative;height:100svh;min-height:640px;overflow:hidden}
+.voo-hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;background:#0a1a1c}
+.voo-hero .som{position:absolute;z-index:5;right:var(--g);bottom:22px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(239,230,214,.45);background:rgba(10,26,28,.35);color:var(--creme);font:600 12px "Manrope";letter-spacing:-.1em;cursor:pointer;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.voo-hero .som:hover{border-color:var(--latao);color:var(--latao2)}
+
+/* ===== PORQUÊ: comparação ===== */
+.porque .cab{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,110px);align-items:end;margin-bottom:clamp(50px,7vw,100px)}
+.porque h2 em{font-style:normal;color:var(--latao2)}
+.versus{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--linha);border-radius:4px;overflow:hidden}
+.versus>div{padding:clamp(26px,3.6vw,56px)}
+.versus .eles{background:rgba(239,230,214,.02)}
+.versus .nos{background:linear-gradient(160deg,rgba(201,164,106,.16),rgba(23,60,64,.35));border-left:1px solid rgba(201,164,106,.35)}
+.versus h3{font-size:clamp(26px,2.4vw,38px);margin:14px 0 26px}
+.versus .eles h3{color:var(--creme2)}
+.versus ul{list-style:none;margin:0;padding:0}
+.versus li{display:flex;gap:16px;padding:16px 0;border-top:1px solid var(--linha);font-size:17px}
+.versus .eles li{color:var(--cinza)}
+.versus li::before{content:"";flex:none;width:8px;height:8px;margin-top:10px;border-radius:50%;background:var(--cinza)}
+.versus .nos li::before{background:var(--latao2)}
 
 /* ===== A LENTE ===== */
-.lente-sec{position:relative;background:var(--noite2);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha);padding:clamp(90px,10vw,150px) var(--g);display:grid;grid-template-columns:minmax(300px,.8fr) 1.4fr;gap:clamp(30px,5vw,90px);align-items:center}
-.lente-sec h2{font-size:clamp(40px,4.6vw,78px);margin:20px 0 20px}
-.lente-sec h2 em{font-style:normal;color:var(--latao2)}
+.lente-sec{background:var(--noite2);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+.lente-in{padding:clamp(90px,10vw,150px) var(--g);max-width:1560px;margin:0 auto;display:grid;grid-template-columns:minmax(300px,.85fr) 1.35fr;gap:clamp(30px,5vw,90px);align-items:center}
+.lente-sec h2{font-size:clamp(40px,4.4vw,76px);margin:20px 0 20px}
 .lente-sec p.sub{color:var(--creme2);margin:0 0 28px;max-width:40ch}
 .checks{list-style:none;margin:0;padding:0;border-top:1px solid var(--linha)}
 .checks li{display:grid;grid-template-columns:48px 1fr;gap:4px 10px;padding:15px 0;border-bottom:1px solid var(--linha);opacity:.55;cursor:pointer;transition:opacity .35s var(--ease)}
@@ -157,7 +114,7 @@ html:not([data-fundo=lisboa]) .hero .brilho{opacity:.6}
 .checks li b{font:300 22px/1.3 "Fraunces";letter-spacing:-.01em}
 .checks li small{grid-column:2;color:var(--creme2);font-size:15px;line-height:1.5;max-height:0;overflow:hidden;transition:max-height .5s var(--ease)}
 .checks li.on small{max-height:90px}
-.anuncio{position:relative;border-radius:6px;overflow:hidden;background:#000;box-shadow:0 50px 120px rgba(0,0,0,.55),0 0 0 1px rgba(201,164,106,.25);touch-action:pan-y;cursor:none;user-select:none;-webkit-user-select:none}
+.anuncio{position:relative;border-radius:4px;overflow:hidden;background:#000;box-shadow:0 50px 120px rgba(0,0,0,.55),0 0 0 1px rgba(201,164,106,.25);touch-action:pan-y;cursor:none;user-select:none;-webkit-user-select:none}
 .anuncio .barra{position:absolute;z-index:5;left:16px;right:16px;top:16px;display:flex;justify-content:space-between;align-items:center;pointer-events:none}
 .anuncio .barra span{background:rgba(10,26,28,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:var(--creme);font:600 14px "Manrope";letter-spacing:.06em;padding:8px 14px;border-radius:99px;border:1px solid var(--linha)}
 .anuncio .barra span.na{background:var(--latao);color:var(--noite);border-color:transparent}
@@ -174,91 +131,72 @@ html:not([data-fundo=lisboa]) .hero .brilho{opacity:.6}
 .anel::after{content:attr(data-rot);position:absolute;left:50%;bottom:-34px;transform:translateX(-50%);font:600 14px "Manrope";letter-spacing:.16em;text-transform:uppercase;color:var(--latao2);white-space:nowrap;text-shadow:0 2px 10px rgba(0,0,0,.6)}
 .dica{margin-top:18px;font-size:14px;color:var(--cinza)}
 
-/* ===== MÉTODO (linhas que abrem) ===== */
-.metodo{padding:clamp(100px,13vw,190px) var(--g);max-width:1500px;margin:0 auto;display:grid;grid-template-columns:.8fr 1.4fr;gap:clamp(30px,6vw,110px)}
-.metodo .fixo{position:sticky;top:120px;align-self:start}
-.metodo h2{font-size:clamp(40px,5vw,86px);margin:20px 0 22px}
-.metodo .fixo p{color:var(--creme2);max-width:36ch;margin:0}
-.linhas{list-style:none;margin:0;padding:0;border-top:1px solid var(--linha)}
-.linhas li{border-bottom:1px solid var(--linha)}
-.linhas h3{font-size:inherit;margin:0}
-.linhas button{width:100%;display:grid;grid-template-columns:70px 1fr 40px;align-items:center;gap:10px;padding:28px 0;min-height:44px;background:none;border:0;color:var(--creme);text-align:left;cursor:pointer}
-.linhas button span{font:300 22px "Fraunces";color:var(--latao)}
-.linhas button em{font:300 clamp(26px,2.6vw,40px)/1.1 "Fraunces";font-style:normal;letter-spacing:-.02em;transition:color .25s,transform .4s var(--ease)}
-.linhas button:hover em{color:var(--latao2);transform:translateX(8px)}
-.linhas button i{width:40px;height:40px;border-radius:50%;border:1px solid var(--linha);position:relative}
-.linhas button i::before,.linhas button i::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:1px;background:var(--creme);transform:translate(-50%,-50%);transition:transform .35s var(--ease)}
-.linhas button i::after{transform:translate(-50%,-50%) rotate(90deg)}
-.linhas li.on button i::after{transform:translate(-50%,-50%) rotate(0)}
-.linhas li p{margin:0 0 0 80px;color:var(--creme2);max-width:52ch;max-height:0;overflow:hidden;transition:max-height .5s var(--ease),margin .5s var(--ease)}
-.linhas li.on p{max-height:140px;margin:-8px 0 30px 80px}
+/* ===== PROCESSO: imagem presa que troca ===== */
+.processo .grade{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,110px);margin-top:clamp(50px,7vw,90px)}
+.processo .fotos{position:sticky;top:12svh;height:76svh;border-radius:4px;overflow:hidden;box-shadow:0 0 0 1px var(--linha)}
+.processo .fotos .f{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transform:scale(1.06);transition:opacity .9s var(--ease),transform 1.6s var(--ease)}
+.processo .fotos .f.on{opacity:1;transform:scale(1)}
+.processo .fotos .etq{position:absolute;left:20px;bottom:20px;z-index:2;font:600 14px "Manrope";letter-spacing:.18em;text-transform:uppercase;color:var(--creme);background:rgba(10,26,28,.6);padding:9px 14px;border-radius:99px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.passos{list-style:none;margin:0;padding:0}
+.passos li{min-height:62svh;display:flex;flex-direction:column;justify-content:center;border-top:1px solid var(--linha);opacity:.35;transition:opacity .5s var(--ease)}
+.passos li.on{opacity:1}
+.passos li span{font:300 clamp(48px,5vw,80px)/1 "Fraunces";color:var(--latao)}
+.passos li h3{font-size:clamp(30px,2.8vw,46px);margin:18px 0 14px}
+.passos li p{margin:0;color:var(--creme2);max-width:42ch}
+.passos li .mob{display:none}
 
-/* ===== RETRATO + CITAÇÃO ===== */
-.citacao{display:grid;grid-template-columns:1fr 1.15fr;min-height:100svh;background:var(--noite2);border-top:1px solid var(--linha)}
-.citacao figure{margin:0;position:relative;overflow:hidden}
-.citacao figure img{position:absolute;inset:0;width:100%;height:115%;object-fit:cover;object-position:50% 25%;filter:saturate(.92)}
-.citacao figure::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 60%,var(--noite2))}
-.citacao .q{padding:clamp(70px,8vw,130px) var(--g);display:flex;flex-direction:column;justify-content:center}
-.citacao blockquote{margin:26px 0 0;font:300 clamp(30px,3.3vw,54px)/1.16 "Fraunces";letter-spacing:-.02em}
-.citacao blockquote::before{content:"“";display:block;font-size:1.9em;line-height:.6;color:var(--latao)}
-.citacao .fonte{margin-top:28px;color:var(--cinza);font-size:15px}
-.citacao .fonte a{color:var(--creme);text-decoration-color:var(--latao)}
-.fatos{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:56px;border-top:1px solid var(--linha);padding-top:30px}
-.fatos b{display:block;font:300 clamp(36px,3.6vw,58px)/1 "Fraunces";color:var(--latao2);letter-spacing:-.03em}
+/* ===== ZONAS: painéis que abrem ===== */
+.zonas{padding:0 var(--g) clamp(100px,13vw,200px);max-width:1560px;margin:0 auto}
+.zonas .cab{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:clamp(40px,5vw,70px)}
+.zonas h2{font-size:clamp(40px,5.2vw,90px)}
+.paineis{display:flex;gap:12px;height:min(78svh,760px)}
+.painel{position:relative;flex:1;min-width:0;border-radius:4px;overflow:hidden;cursor:pointer;transition:flex 1s var(--ease);box-shadow:0 0 0 1px var(--linha)}
+.painel.on{flex:3.6}
+.painel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 1.4s var(--ease)}
+.painel.on img{transform:scale(1)}
+.painel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(6,18,20,.9))}
+.painel .t{position:absolute;z-index:2;left:22px;right:22px;bottom:22px}
+.painel .t b{display:block;font:300 clamp(26px,2.4vw,40px)/1 "Fraunces";white-space:nowrap}
+.painel .t small{display:block;margin-top:10px;color:var(--creme2);font-size:15px;max-width:34ch;opacity:0;transform:translateY(10px);transition:opacity .6s var(--ease) .2s,transform .6s var(--ease) .2s}
+.painel.on .t small{opacity:1;transform:none}
+@media (min-width:901px){.painel:not(.on) .t b{writing-mode:vertical-rl;transform:rotate(180deg);font-size:clamp(24px,2vw,34px)}}
+.painel .n{position:absolute;z-index:2;left:22px;top:20px;font:600 14px "Manrope";letter-spacing:.18em;color:var(--latao2)}
+
+/* ===== SOBRE ===== */
+.sobre{display:grid;grid-template-columns:1fr 1.1fr;min-height:100svh;background:var(--noite2);border-top:1px solid var(--linha)}
+.sobre figure{margin:0;position:relative;overflow:hidden}
+.sobre figure img{position:absolute;inset:0;width:100%;height:115%;object-fit:cover;object-position:50% 25%}
+.sobre figure::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 60%,var(--noite2))}
+.sobre .q{padding:clamp(70px,8vw,130px) var(--g);display:flex;flex-direction:column;justify-content:center}
+.sobre h2{font-size:clamp(40px,4.6vw,76px);margin:20px 0 24px}
+.sobre p{color:var(--creme2);max-width:48ch;margin:0 0 16px}
+.sobre blockquote{margin:30px 0 0;padding-left:22px;border-left:2px solid var(--latao);font:300 clamp(22px,1.9vw,30px)/1.3 "Fraunces";color:var(--creme)}
+.sobre .fonte{margin-top:14px;color:var(--cinza);font-size:14px}
+.sobre .fonte a{color:var(--creme2);text-decoration-color:var(--latao)}
+.fatos{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px;border-top:1px solid var(--linha);padding-top:28px}
+.fatos b{display:block;font:300 clamp(34px,3.4vw,54px)/1 "Fraunces";color:var(--latao2);letter-spacing:-.03em}
 .fatos small{display:block;margin-top:10px;color:var(--creme2);font-size:14px;line-height:1.45}
 
-/* ===== DOIS JEITOS ===== */
-.jeitos{padding:clamp(100px,13vw,190px) var(--g)}
-.jeitos .topo{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:clamp(40px,6vw,80px)}
-.jeitos h2{font-size:clamp(40px,5.2vw,88px);max-width:12ch}
-.jeitos .topo p{max-width:36ch;color:var(--creme2);margin:0}
-.par{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2vw,28px)}
-.jeito{position:relative;border-radius:6px;overflow:hidden;min-height:min(80svh,760px);color:#fff;display:flex;align-items:flex-end;isolation:isolate}
-.jeito img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.4s var(--ease)}
-.jeito:hover img{transform:scale(1.05)}
-.jeito::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,26,28,.1) 30%,rgba(10,26,28,.92))}
-.jeito .in{padding:clamp(26px,3vw,48px)}
-.jeito h3{font-size:clamp(32px,3.2vw,54px);margin:14px 0 12px}
-.jeito p{margin:0;max-width:42ch;color:var(--creme2)}
-
-/* ===== IMÓVEIS ===== */
-.imoveis{background:var(--noite2);border-top:1px solid var(--linha);overflow:clip}
-.imoveis [data-trilho]{min-height:100svh;display:flex;align-items:center}
-.fila{display:flex;gap:clamp(14px,1.6vw,26px);padding:0 var(--g);width:max-content;align-items:center}
-.fila .tit{width:min(84vw,440px);flex:none;padding-right:30px}
-.fila .tit h2{font-size:clamp(40px,4.6vw,78px);margin:20px 0}
-.fila .tit p{color:var(--creme2);margin:0 0 26px}
-.card{position:relative;flex:none;width:min(74vw,380px);height:min(74svh,640px);border-radius:6px;overflow:hidden;text-decoration:none;color:#fff;display:block;background:#12292c;box-shadow:0 0 0 1px var(--linha)}
-.card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1s var(--ease)}
-.card:hover img{transform:scale(1.06)}
-.card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),transparent 25%,transparent 52%,rgba(6,18,20,.9))}
-.card .lugar{position:absolute;z-index:1;left:20px;top:18px;font:600 14px "Manrope";letter-spacing:.18em;text-transform:uppercase;color:var(--latao2)}
-.card .d{position:absolute;z-index:1;left:20px;right:20px;bottom:20px}
-.card .d b{display:block;font:300 29px/1.08 "Fraunces";letter-spacing:-.02em}
-.card .d small{display:block;margin-top:8px;font-size:14px;color:var(--creme2)}
-.card .ver{position:absolute;z-index:1;right:18px;top:12px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.4);display:grid;place-items:center;font-size:18px;transition:background .25s,color .25s}
-.card:hover .ver{background:var(--latao);color:var(--noite);border-color:transparent}
-
 /* ===== MAVEN ===== */
-.maven{padding:clamp(100px,13vw,180px) var(--g);max-width:1500px;margin:0 auto}
-.maven .cab{text-align:center;max-width:860px;margin:0 auto clamp(50px,7vw,90px)}
-.maven h2{font-size:clamp(38px,4.6vw,76px);margin:20px 0 18px}
-.maven .cab p{color:var(--creme2);margin:0 auto;max-width:56ch}
-.dupla{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--linha);border-radius:6px;overflow:hidden}
+.maven .cab{text-align:center;max-width:900px;margin:0 auto clamp(50px,7vw,90px)}
+.maven .cab .cap{justify-content:center}
+.maven h2{margin:20px 0 18px}
+.maven .cab p{color:var(--creme2);margin:0 auto;max-width:58ch}
+.dupla{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--linha);border-radius:4px;overflow:hidden}
 .dupla>div{padding:clamp(28px,4vw,56px)}
 .dupla>div+div{border-left:1px solid var(--linha);background:rgba(23,60,64,.35)}
 .dupla h3{font-size:clamp(28px,2.6vw,40px);margin:16px 0 20px}
 .dupla ul{list-style:none;margin:0;padding:0}
 .dupla li{padding:13px 0;border-top:1px solid var(--linha);display:flex;gap:14px;color:var(--creme2)}
-.dupla li::before{content:"";flex:none;width:6px;height:6px;margin-top:10px;border-radius:50%;background:var(--latao)}
-.dupla .lnk{display:inline-block;margin-top:26px;color:var(--latao2);font-weight:600;text-decoration:none;min-height:44px;line-height:44px}
+.dupla li::before{content:"";flex:none;width:6px;height:6px;margin-top:11px;border-radius:50%;background:var(--latao)}
+.dupla .lnk{display:inline-flex;align-items:center;margin-top:26px;color:var(--latao2);font-weight:600;text-decoration:none;min-height:44px}
 .dupla .lnk:hover{text-decoration:underline}
 
-/* ===== PEDIDO ===== */
+/* ===== CONTACTO ===== */
 .pedido{padding:clamp(100px,13vw,180px) var(--g);background:var(--creme);color:var(--noite);display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(30px,5vw,90px);align-items:start}
 .pedido .cap{color:#8a6a35}
-.pedido h2{font-size:clamp(44px,5.6vw,96px);margin:20px 0 22px}
-.pedido .lado p{color:#4f5d5a;max-width:38ch}
+.pedido h2{font-size:clamp(44px,5.4vw,92px);margin:20px 0 22px}
+.pedido .lado p{color:#4f5d5a;max-width:40ch}
 .pedido .direto{margin-top:34px;padding-top:26px;border-top:1px solid rgba(10,26,28,.15);display:flex;flex-direction:column;gap:6px;font-size:15px;color:#4f5d5a}
 .pedido .direto a{color:var(--noite);font-weight:600;text-decoration:none;min-height:40px;display:inline-flex;align-items:center}
 .pedido .direto a:hover{color:#8a6a35}
@@ -270,7 +208,7 @@ fieldset{border:0;margin:0;padding:0}
 .opc button:hover{border-color:var(--noite)}
 .opc button:active{transform:scale(.97)}
 .opc button[aria-pressed=true]{background:var(--noite);border-color:var(--noite);color:var(--creme)}
-.resumo{margin-top:12px;background:var(--noite);color:var(--creme);border-radius:6px;padding:30px}
+.resumo{margin-top:12px;background:var(--noite);color:var(--creme);border-radius:4px;padding:30px}
 .resumo p{font:300 clamp(22px,2vw,30px)/1.3 "Fraunces";margin:14px 0 24px}
 .resumo p b{font-weight:600;color:var(--latao2)}
 
@@ -280,7 +218,7 @@ footer .gig{font:300 clamp(80px,21vw,420px)/.8 "Fraunces";letter-spacing:-.05em;
 footer .linha{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:14px;color:var(--cinza);border-top:1px solid var(--linha);padding-top:22px}
 footer a{color:var(--creme)}
 
-/* cursor próprio (computador) */
+/* cursor próprio */
 .cur{position:fixed;z-index:95;left:0;top:0;width:36px;height:36px;margin:-18px 0 0 -18px;border-radius:50%;border:1px solid rgba(226,196,143,.7);pointer-events:none;transition:width .3s var(--ease),height .3s var(--ease),margin .3s var(--ease),background .3s,opacity .3s;display:grid;place-items:center;font:600 14px "Manrope";letter-spacing:.12em;color:var(--noite)}
 .cur.grande{width:84px;height:84px;margin:-42px 0 0 -42px;background:var(--latao2);border-color:transparent}
 .cur.some{opacity:0}
@@ -290,205 +228,206 @@ footer a{color:var(--creme)}
 /* ===== CELULAR ===== */
 @media (max-width:900px){
   .menu{top:46px}.menu nav a:not(.fala){display:none}.menu .marca small{display:none}
-  .hero{height:auto;min-height:0;padding-bottom:0}
-  .hero .visual{position:relative;height:92svh;overflow:hidden}
-  .hero .fundo img{object-position:30% 70%}
-  .hero .nomao{top:21svh;font-size:21.5vw}
-  .hero .brilho{left:0;width:100%;top:20svh}
-  .hero .ele{left:52%;height:72svh}
-  .hero .ele::after{height:38%}
-  .hero .texto{position:relative;left:auto;bottom:auto;width:auto;padding:0 var(--g) 20px;margin-top:-9svh}
-  .hero .lado{position:relative;right:auto;bottom:auto;text-align:left;padding:10px var(--g) 60px}
-  .hero .desce{display:none}
-  .lente-sec,.metodo,.pedido,.citacao{grid-template-columns:1fr}
-  .metodo .fixo{position:relative;top:auto}
-  .citacao figure{min-height:78svh}.citacao figure::after{background:linear-gradient(180deg,transparent 60%,var(--noite2))}
-  .linhas button{grid-template-columns:50px 1fr 40px}.linhas li p,.linhas li.on p{margin-left:60px}
-  .par,.dupla{grid-template-columns:1fr}.dupla>div+div{border-left:0;border-top:1px solid var(--linha)}
-  .jeito{min-height:70svh}
+  .voo-hero .nomao{top:19svh;font-size:21.5vw}
+  .voo-hero .ele{left:54%;height:60svh;bottom:28svh}
+  .voo-hero .ele::after{height:30%}
+  .voo-hero .texto{left:var(--g);right:var(--g);width:auto;bottom:5svh}
+  .voo-hero h1{font-size:clamp(26px,7.4vw,34px);margin:12px 0 10px}
+  .voo-hero .sub{font-size:15px;margin-bottom:16px}
+  .voo-hero .lado,.rumo,.voo-hero .role{display:none}
+  .voo-hero .veu{background:linear-gradient(180deg,rgba(6,18,20,.7),rgba(6,18,20,.35) 32%,transparent 48%,rgba(6,18,20,.94) 78%)}
+  .porque .cab,.versus,.lente-in,.processo .grade,.sobre,.dupla,.pedido{grid-template-columns:1fr}
+  .versus .nos{border-left:0;border-top:1px solid rgba(201,164,106,.35)}
+  .processo .fotos{display:none}
+  .passos li{min-height:0;padding:34px 0;opacity:1}
+  .passos li .mob{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;margin-bottom:22px}
+  .paineis{height:auto;flex-direction:column}
+  .painel,.painel.on{flex:none;height:56svh}
+  .painel .t small{opacity:1;transform:none}
+  .sobre figure{min-height:80svh}.sobre figure::after{background:linear-gradient(180deg,transparent 60%,var(--noite2))}
+  .dupla>div+div{border-left:0;border-top:1px solid var(--linha)}
   .fatos{grid-template-columns:1fr;gap:20px}
   .anuncio{cursor:auto}
 }
-@media (min-width:901px){.hero .visual{position:absolute;inset:0}}
-@media (prefers-reduced-motion:reduce){.linhas li p{max-height:none;margin:-8px 0 30px 80px}.hero .desce::after{animation:none}.checks li{opacity:1}.checks li small{max-height:none}}
+@media (prefers-reduced-motion:reduce){.checks li{opacity:1}.checks li small{max-height:none}.passos li{opacity:1}}
 </style>
 </head>
 <body>
 <div class="abre" aria-hidden="true"><div class="mono"><span>R</span><b>A</b></div><div class="fio"><i></i></div></div>
 <div class="grao" aria-hidden="true"></div>
 <div class="cur" aria-hidden="true"></div><div class="ponto" aria-hidden="true"></div>
-<div class="aviso">Preview by Kinora for Raphael Afonso</div>
+<div class="aviso">Pré-visualização Kinora para Raphael Afonso</div>
 
 <div class="menu">
-  <a class="marca" href="#topo"><span class="ra">RA</span><span>Raphael Afonso<small>Buyer's broker · Maven</small></span></a>
-  <nav aria-label="Main">
-    <a href="#lente">How I look</a><a href="#metodo">Method</a><a href="#imoveis">Listings</a><a href="#maven">Maven</a>
-    <a class="fala" href="#pedido" data-ima=".2">Talk to me</a>
+  <a class="marca" href="#topo"><span class="ra">RA</span><span>Raphael Afonso<small>Consultor do comprador · Maven</small></span></a>
+  <nav aria-label="Principal">
+    <a href="#porque">Porquê</a><a href="#processo">Como trabalho</a><a href="#zonas">Zonas</a><a href="#sobre">Sobre</a>
+    <a class="fala" href="#contacto" data-ima=".2">Falar comigo</a>
   </nav>
 </div>
 
-<section class="voo-hero" id="topo" data-voo data-tela="6">
-  <canvas data-seq="voo/q###.webp" data-n="72" data-seq-cel="voo-cel/q###.webp" data-n-cel="56" data-foco=".55" role="img" aria-label="Camera flight over Lisbon at golden hour, from the Alfama rooftops down to a townhouse terrace with a plunge pool and into its living room"></canvas>
+<section class="voo-hero" id="topo" data-camadas data-forca="26">
+  <video id="topo-video" autoplay muted loop playsinline preload="auto" poster="video/topo-poster.webp" aria-label="Voo de câmara sobre Lisboa ao fim da tarde, dos telhados de Alfama até ao terraço de uma moradia com piscina e para dentro da sala"></video>
   <div class="veu" aria-hidden="true"></div>
-  <div class="c1" data-em="0,.34" data-efeito="fixo">
-    <div class="nomao" aria-hidden="true">AFONSO</div>
-    <div class="ele"><img src="img/raph-tratado.webp" alt="Raphael Afonso in a dark suit and white shirt" width="1300" height="1810"></div>
+  <div class="c1">
+    <div class="nomao" data-prof=".35" aria-hidden="true">AFONSO</div>
+    <div class="ele" data-prof=".8"><img src="img/raph-tratado.webp" alt="Raphael Afonso, de fato escuro e camisa branca" width="1300" height="1810"></div>
     <div class="texto">
-      <div class="cap num">Buyer's broker · Portugal</div>
-      <h1>In Portugal, the agent showing the house works for the seller. I work for you.</h1>
-      <div class="acoes"><a class="bt" href="#pedido" data-ima=".2">Start your search</a><a class="bt linha" href="#lente">How I check a home</a></div>
+      <div class="cap num">Consultor imobiliário do comprador</div>
+      <h1>Compre casa em Portugal com alguém do seu lado.</h1>
+      <p class="sub">Represento apenas quem compra. Nunca o vendedor.</p>
+      <div class="acoes"><a class="bt" href="#contacto" data-ima=".2">Marcar uma conversa</a><a class="bt linha" href="#processo">Como trabalho</a></div>
     </div>
-    <div class="lado"><b>Raphael Afonso</b>Chief Broker<br>Maven Investment Management<span class="hora">Lisbon <span id="hora">--:--</span></span></div>
+    <div class="lado"><b>Raphael Afonso</b>Chief Broker<br>Maven Investment Management</div>
   </div>
-  <div class="c2" data-em=".4,.64" data-efeito="zoom"><div class="cap num" style="justify-content:center">Before the first visit</div><h2>Every home I show you,<br>I have analysed as if it were mine.</h2></div>
-  <div class="c3" data-em=".7,1"><div class="cap num">Lisbon · Cascais · Sintra · Porto · Algarve</div><h2>The right home.<br><em>With someone on your side.</em></h2><a class="bt" href="#pedido" data-ima=".2">Start your search</a></div>
-  <div class="rumo" aria-hidden="true"><span>Lisbon</span><span>Rooftops</span><span>Terrace</span><span>Home</span><i><b></b></i></div>
-  <div class="role" aria-hidden="true">Scroll · fly in</div>
+  <button class="som" id="pausa" aria-label="Pausar o vídeo">❚❚</button>
+  <div class="role" aria-hidden="true">Deslize</div>
 </section>
 
-<section class="manifesto" aria-label="Why it matters">
-  <div class="cap num" data-entra>Why it matters</div>
-  <h2 data-texto style="margin-top:28px">Legal differences, language, distance. A good opportunity can quickly become a costly mistake. <span class="x">Most buyers are never told who the agent really works for.</span></h2>
-  <div class="assina" data-entra><img src="img/raph-sorriso.webp" alt="Raphael Afonso smiling" width="1080" height="1080" loading="lazy"><span><b>Raphael Afonso</b>Independent buyer representation since 2022</span></div>
+<section class="sec porque" id="porque" aria-label="Porquê um consultor do comprador">
+  <div class="cab">
+    <div>
+      <div class="cap num" data-entra>Porquê um consultor do comprador</div>
+      <h2 data-texto style="margin-top:22px">Em Portugal, quem lhe mostra a casa costuma trabalhar <em>para quem a vende.</em></h2>
+    </div>
+    <p class="lead" data-entra>Não é uma crítica: é assim que o mercado funciona. Mas quem compra, sobretudo a partir do estrangeiro, precisa de alguém que defenda os seus interesses: no preço, nos riscos e nas decisões.</p>
+  </div>
+  <div class="versus" data-entra="filhos">
+    <div class="eles"><div class="cap" style="color:var(--cinza)">Agente do vendedor</div><h3>Defende quem vende.</h3>
+      <ul><li>É contratado pelo vendedor</li><li>O objetivo é vender ao melhor preço para o vendedor</li><li>Mostra sobretudo os imóveis da própria carteira</li><li>Destaca o que o imóvel tem de bom</li></ul></div>
+    <div class="nos"><div class="cap">Raphael, consultor do comprador</div><h3>Defende quem compra.</h3>
+      <ul><li>Trabalha só para si</li><li>Negoceia o melhor preço e as melhores condições para si</li><li>Procura no mercado o que encaixa no seu objetivo</li><li>Analisa também os riscos, antes de se apaixonar pelo anúncio</li></ul></div>
+  </div>
 </section>
 
-<section class="lente-sec" id="lente" aria-label="What the listing doesn't tell you">
-  <div>
-    <div class="cap num">The lens</div>
-    <h2 data-texto>What the listing <em>doesn't</em> tell you.</h2>
-    <p class="sub" data-entra>Move the lens over the property. A listing shows the light, the pool, the lawn. Before you ever visit, I look at what it leaves out.</p>
-    <ol class="checks" id="checks">
-      <li data-p="0"><span>01</span><b>Structure</b><small>Roof, walls, licensing. Buyers without representation often miss structural issues.</small></li>
-      <li data-p="1"><span>02</span><b>The neighbourhood</b><small>Looks great online. Does it perform in practice, and where is it going?</small></li>
-      <li data-p="2"><span>03</span><b>Price trend</b><small>Are you paying the market, or the listing? Overpaying is the most common mistake.</small></li>
-      <li data-p="3"><span>04</span><b>Rental demand</b><small>Will it rent, and how much of the year? Can the rent cover the mortgage?</small></li>
-      <li data-p="4"><span>05</span><b>Liquidity</b><small>If you sell in ten years, who buys it from you?</small></li>
-      <li data-p="5"><span>06</span><b>Running costs</b><small>Pool, garden, upkeep. Who pays to keep all of this green?</small></li>
+<section class="lente-sec" id="lente" aria-label="O que o anúncio não lhe diz">
+  <div class="lente-in">
+    <div>
+      <div class="cap num">A análise</div>
+      <h2 data-texto>O que o anúncio não lhe diz.</h2>
+      <p class="sub" data-entra>Um anúncio mostra a luz, a piscina e o jardim. Passe a lente sobre a moradia e veja o que eu verifico antes de qualquer visita.</p>
+      <ol class="checks" id="checks">
+        <li><span>01</span><b>Estrutura e licenças</b><small>Telhado, paredes, licença de utilização. Problemas estruturais são o que mais escapa a quem compra sozinho.</small></li>
+        <li><span>02</span><b>O bairro</b><small>Parece ótimo nas fotografias. Mas como se vive lá todos os dias, e para onde está a evoluir?</small></li>
+        <li><span>03</span><b>Preço face ao mercado</b><small>Está a pagar o valor de mercado ou o valor do anúncio? Pagar a mais é o erro mais comum.</small></li>
+        <li><span>04</span><b>Procura de arrendamento</b><small>Vai arrendar bem, e durante quanto tempo do ano? A renda cobre a prestação?</small></li>
+        <li><span>05</span><b>Liquidez</b><small>Se vender daqui a dez anos, quem é que compra?</small></li>
+        <li><span>06</span><b>Custos de manutenção</b><small>Piscina, jardim, condomínio. Quanto custa manter tudo isto?</small></li>
+      </ol>
+    </div>
+    <div>
+      <div class="anuncio" id="anuncio">
+        <div class="barra"><span>Fotografia do anúncio</span><span class="na">Olhar do comprador</span></div>
+        <div class="quadro">
+          <img src="img/villa.webp" alt="Fotografia aérea de uma moradia térrea com piscina, relvados e acesso ladeado por sebes, rodeada de árvores" width="1131" height="1125" loading="lazy">
+          <div class="raio" id="raio">
+            <img src="img/villa.webp" alt="" width="1131" height="1125" loading="lazy">
+            <div class="pino" style="left:53%;top:51%"><i></i><b>Estrutura</b></div>
+            <div class="pino" style="left:86%;top:24%"><i></i><b>Bairro</b></div>
+            <div class="pino" style="left:66%;top:61%"><i></i><b>Preço</b></div>
+            <div class="pino" style="left:18%;top:33%"><i></i><b>Arrendamento</b></div>
+            <div class="pino" style="left:47%;top:93%"><i></i><b>Revenda</b></div>
+            <div class="pino" style="left:40%;top:68%"><i></i><b>Manutenção</b></div>
+          </div>
+          <div class="anel" id="anel" data-rot="Olhar do comprador"></div>
+        </div>
+      </div>
+      <div class="dica">Mova o rato sobre a fotografia. No telemóvel, arraste o dedo.</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec processo" id="processo" aria-label="Como trabalho">
+  <div class="cap num" data-entra>Como trabalho</div>
+  <h2 data-texto style="margin-top:22px;max-width:16ch">Cinco passos. Um só interlocutor.</h2>
+  <div class="grade">
+    <div class="fotos" aria-hidden="true">
+      <div class="f on" style="background-image:url(img/p-conversa.webp)"></div>
+      <div class="f" style="background-image:url(img/p-pesquisa.webp)"></div>
+      <div class="f" style="background-image:url(img/p-visita.webp)"></div>
+      <div class="f" style="background-image:url(img/p-negociacao.webp)"></div>
+      <div class="f" style="background-image:url(img/p-chaves.webp)"></div>
+      <span class="etq" id="etq">01 · Conversa</span>
+    </div>
+    <ol class="passos" id="passos">
+      <li data-etq="01 · Conversa"><img class="mob" src="img/p-conversa.webp" alt="Secretária junto à janela com caderno, planta e mapa de Lisboa" width="1200" height="1500" loading="lazy"><span>01</span><h3>Conversa inicial</h3><p>Percebemos o que procura: para viver ou para investir, zona, tipologia, orçamento e prazos. Sem compromisso.</p></li>
+      <li data-etq="02 · Pesquisa"><img class="mob" src="img/p-pesquisa.webp" alt="Mapa de Lisboa com zonas assinaladas" width="1200" height="1500" loading="lazy"><span>02</span><h3>Pesquisa e análise</h3><p>Procuro no mercado e filtro. Só lhe apresento os imóveis que passam na minha análise: bairro, preço, estado e potencial.</p></li>
+      <li data-etq="03 · Visitas"><img class="mob" src="img/p-visita.webp" alt="Apartamento renovado e vazio com janelas altas ao fim da tarde" width="1200" height="1500" loading="lazy"><span>03</span><h3>Visitas</h3><p>Consigo presente, ou à distância: vou eu por si e mostro-lhe tudo, incluindo o que não aparece no anúncio.</p></li>
+      <li data-etq="04 · Negociação"><img class="mob" src="img/p-negociacao.webp" alt="Mãos a rever documentos de um imóvel com uma caneta" width="1200" height="1500" loading="lazy"><span>04</span><h3>Negociação e verificação</h3><p>Negoceio o preço e as condições, e confirmo a documentação com o apoio jurídico da Maven.</p></li>
+      <li data-etq="05 · Chaves"><img class="mob" src="img/p-chaves.webp" alt="Entrega de chaves à porta de uma casa com azulejos" width="1200" height="1500" loading="lazy"><span>05</span><h3>Escritura e chaves</h3><p>Acompanho até ao fim: contrato-promessa, escritura e entrega das chaves. E, se quiser, a Maven trata da gestão depois.</p></li>
     </ol>
   </div>
-  <div>
-    <div class="anuncio" id="anuncio">
-      <div class="barra"><span>Listing photo</span><span class="na">Buyer's view</span></div>
-      <div class="quadro">
-        <img src="img/villa.webp" alt="Aerial photo of a single-storey villa with a pool, lawns and a hedge-lined drive, surrounded by woods and a hillside village" width="1131" height="1125" loading="lazy">
-        <div class="raio" id="raio">
-          <img src="img/villa.webp" alt="" width="1131" height="1125" loading="lazy">
-          <div class="pino" style="left:53%;top:51%"><i></i><b>Structure</b></div>
-          <div class="pino" style="left:86%;top:24%"><i></i><b>Area growth</b></div>
-          <div class="pino" style="left:66%;top:61%"><i></i><b>Price vs. market</b></div>
-          <div class="pino" style="left:18%;top:33%"><i></i><b>Rental demand</b></div>
-          <div class="pino" style="left:47%;top:93%"><i></i><b>Access · resale</b></div>
-          <div class="pino" style="left:40%;top:68%"><i></i><b>Upkeep</b></div>
-        </div>
-        <div class="anel" id="anel" data-rot="Buyer's view"></div>
-      </div>
-    </div>
-    <div class="dica">Move the cursor over the photo. On a phone, drag your finger.</div>
-  </div>
 </section>
 
-<section class="metodo" id="metodo" aria-label="Method">
-  <div class="fixo">
-    <div class="cap num" data-entra>The method</div>
-    <h2 data-texto>Long before the first visit.</h2>
-    <p data-entra>Every property I analyse is evaluated as if I were buying it myself. If the answer doesn't convince me, you'll know before you fall in love with the photos.</p>
-  </div>
-  <ol class="linhas" data-entra="filhos">
-    <li class="on"><h3><button aria-expanded="true"><span>01</span><em>Neighbourhoods</em><i></i></button></h3><p>How the area lives day to day, not only how it looks on a sunny afternoon. Schools, transport, noise, what is planned next door.</p></li>
-    <li><h3><button aria-expanded="false"><span>02</span><em>Price trends</em><i></i></button></h3><p>What similar homes really sell for, so the offer starts from facts and the negotiation has a reason behind every number.</p></li>
-    <li><h3><button aria-expanded="false"><span>03</span><em>Future appreciation</em><i></i></button></h3><p>Will it remain attractive in the future? Is the location strong and growing?</p></li>
-    <li><h3><button aria-expanded="false"><span>04</span><em>Rental demand</em><i></i></button></h3><p>Who rents here, for how long, and whether the income can cover the mortgage and still leave a profit.</p></li>
-    <li><h3><button aria-expanded="false"><span>05</span><em>Liquidity</em><i></i></button></h3><p>A good buy is also one that is easy to sell the day you decide to.</p></li>
-    <li><h3><button aria-expanded="false"><span>06</span><em>Long-term stability</em><i></i></button></h3><p>Your capital protected first. Emotional decisions left out of it.</p></li>
-  </ol>
-</section>
-
-<section class="citacao" aria-label="In Raphael's words">
-  <figure><img src="img/raph-retrato.webp" alt="Portrait of Raphael Afonso in a white shirt in a park" width="1080" height="1440" loading="lazy" data-paralaxe></figure>
-  <div class="q">
-    <div class="cap num" data-entra>In his words</div>
-    <blockquote data-entra>If the answer does not satisfy me, I will tell you before you fall in love with the listing.</blockquote>
-    <div class="fonte" data-entra>Raphael Afonso, in <a href="https://maveninvest.pt/portugal-buyers-agent/" target="_blank" rel="noopener">“In Portugal's Property Market, Who Is Looking Out for You?”</a>, The Portugal News</div>
-    <div class="fatos" data-entra="filhos">
-      <div><b>4+ years</b><small>working with international buyers</small></div>
-      <div><b>≈ 100%</b><small>occupancy on the homes acquired with his clients, as Raphael reports</small></div>
-      <div><b>12+ years</b><small>of Maven managing real estate projects in Portugal</small></div>
-    </div>
-  </div>
-</section>
-
-<section class="jeitos" aria-label="Two ways to buy">
-  <div class="topo">
-    <h2 data-texto>Two ways to buy. Same care.</h2>
-    <p data-entra>Some clients want to be in every visit. Others never board a plane. Both get the same responsibility, precision and commitment.</p>
-  </div>
-  <div class="par">
-    <article class="jeito" data-inclina>
-      <img src="img/lisboa3.webp" alt="Red rooftops of Lisbon with the Tagus river behind" width="1179" height="985" loading="lazy">
-      <div class="in"><div class="cap">Be here</div><h3>Fly in, decide together.</h3><p>Attend the visits, review the data with me and make the decisions side by side, in real time.</p></div>
-    </article>
-    <article class="jeito" data-inclina>
-      <img src="img/porto2.webp" alt="View over the Douro river in Porto from a garden" width="1400" height="1400" loading="lazy" style="object-position:50% 75%">
-      <div class="in"><div class="cap">Stay home</div><h3>Delegate it, fully.</h3><p>You stay where you are. I visit, analyse, negotiate and report, as if you were in the room.</p></div>
-    </article>
-  </div>
-</section>
-
-<section class="imoveis" id="imoveis" aria-label="Recent listings">
-  <div data-trilho><div class="fila">
-    <div class="tit"><div class="cap num">On Instagram</div><h2 data-texto>From Alfama to the Sintra hills.</h2><p>A few of the homes Raphael has presented recently. Open a card to watch the tour.</p><a class="bt linha" href="https://www.instagram.com/raphaelrealestateportugal/" target="_blank" rel="noopener">@raphaelrealestateportugal</a></div>
-    <a class="card" data-cur="VER" href="https://www.instagram.com/raphaelrealestateportugal/reel/DagT9TFMZ2W/" target="_blank" rel="noopener"><img src="img/graca.webp" alt="Bright renovated kitchen and living area" width="720" height="1280" loading="lazy"><span class="lugar">Graça · Lisbon</span><span class="ver" aria-hidden="true">↗</span><span class="d"><b>T1 renovated from scratch, with a terrace</b><small>“The coolest neighbourhood in Lisbon”</small></span></a>
-    <a class="card" data-cur="VER" href="https://www.instagram.com/raphaelrealestateportugal/reel/DUvQ-0RgiWQ/" target="_blank" rel="noopener"><img src="img/alfama3.webp" alt="Entrance of a renovated studio in Alfama" width="1215" height="1188" loading="lazy"><span class="lugar">Alfama · Lisbon</span><span class="ver" aria-hidden="true">↗</span><span class="d"><b>A renovated studio, ready to rent</b><small>Modern and equipped, in the old town</small></span></a>
-    <a class="card" data-cur="VER" href="https://www.instagram.com/raphaelrealestateportugal/reel/DXMMKpbDBW8/" target="_blank" rel="noopener"><img src="img/sintra.webp" alt="Blossoming tree with the hills of Sintra behind" width="640" height="1136" loading="lazy"><span class="lugar">Sintra</span><span class="ver" aria-hidden="true">↗</span><span class="d"><b>A home on 11,000 m² of land</b><small>Views over the Sintra hills</small></span></a>
-    <a class="card" data-cur="VER" href="https://www.instagram.com/raphaelrealestateportugal/reel/DOVepcejNq9/" target="_blank" rel="noopener"><img src="img/almada.webp" alt="Renovated apartment interior in Almada" width="640" height="1136" loading="lazy"><span class="lugar">Almada</span><span class="ver" aria-hidden="true">↗</span><span class="d"><b>T1 renovated, terrace and garage</b><small>Across the river from Lisbon</small></span></a>
-    <a class="card" data-cur="VER" href="https://www.instagram.com/raphaelrealestateportugal/reel/DPlnRaFjI7w/" target="_blank" rel="noopener"><img src="img/predio3.webp" alt="Yellow building on a narrow Lisbon street" width="640" height="818" loading="lazy"><span class="lugar">Central Lisbon</span><span class="ver" aria-hidden="true">↗</span><span class="d"><b>A whole building for sale</b><small>In one of the city's most sought-after streets</small></span></a>
-  </div></div>
-</section>
-
-<section class="maven" id="maven" aria-label="With Maven">
+<section class="zonas" id="zonas" aria-label="Zonas">
   <div class="cab">
-    <div class="cap num" style="justify-content:center" data-entra>Personal service, institutional backing</div>
-    <h2 data-texto>One broker on your side. A whole firm behind him.</h2>
-    <p data-entra>Raphael is Chief Broker at Maven Investment Management. You deal with one person who represents only you, with Maven's teams there for everything that comes after the purchase.</p>
+    <div><div class="cap num" data-entra>Onde trabalho</div><h2 data-texto style="margin-top:22px">Do Tejo ao Douro.</h2></div>
+    <p class="lead" data-entra style="margin:0">De um T1 para arrendar em Alfama a uma quinta em Sintra. Passe por cada zona.</p>
+  </div>
+  <div class="paineis" id="paineis">
+    <div class="painel on" data-cur="VER"><img src="img/z-lisboa.webp" alt="Lisboa ao fim da tarde, telhados de Alfama e o Tejo" width="1200" height="1600" loading="lazy"><span class="n">01</span><div class="t"><b>Lisboa</b><small>Alfama, Graça, Lapa, Avenidas Novas. Para viver ou arrendar.</small></div></div>
+    <div class="painel" data-cur="VER"><img src="img/z-cascais.webp" alt="Cascais, moradias e marina junto ao mar" width="1200" height="1600" loading="lazy"><span class="n">02</span><div class="t"><b>Cascais</b><small>A linha de Cascais e Carcavelos, entre o mar e a cidade.</small></div></div>
+    <div class="painel" data-cur="VER"><img src="img/z-sintra.webp" alt="Sintra, quinta entre a serra e o Palácio da Pena" width="1200" height="1600" loading="lazy"><span class="n">03</span><div class="t"><b>Sintra</b><small>Quintas e moradias com terreno, na serra.</small></div></div>
+    <div class="painel" data-cur="VER"><img src="img/z-porto.webp" alt="Porto, Ribeira e ponte Luís I sobre o Douro" width="1200" height="1600" loading="lazy"><span class="n">04</span><div class="t"><b>Porto e Gaia</b><small>Frente de rio e centro histórico, dos dois lados do Douro.</small></div></div>
+    <div class="painel" data-cur="VER"><img src="img/z-algarve.webp" alt="Algarve, moradia com piscina sobre as falésias" width="1200" height="1600" loading="lazy"><span class="n">05</span><div class="t"><b>Algarve</b><small>Com o apoio do escritório da Maven no Algarve.</small></div></div>
+  </div>
+</section>
+
+<section class="sobre" id="sobre" aria-label="Sobre Raphael Afonso">
+  <figure><img src="img/raph-retrato.webp" alt="Retrato de Raphael Afonso de camisa branca num parque" width="1080" height="1440" loading="lazy" data-paralaxe></figure>
+  <div class="q">
+    <div class="cap num" data-entra>Sobre mim</div>
+    <h2 data-texto>Raphael Afonso.</h2>
+    <p data-entra>Sou Chief Broker na Maven Investment Management e, há mais de quatro anos, acompanho compradores internacionais em Portugal. Uns querem estar em todas as visitas; outros preferem delegar tudo. Trabalho bem das duas formas.</p>
+    <p data-entra>Cada imóvel que analiso é avaliado como se fosse eu a comprar: o bairro, o preço, a procura de arrendamento, a valorização e o risco.</p>
+    <blockquote data-entra>“Se a resposta não me convencer, digo-lho antes de se apaixonar pelo anúncio.”</blockquote>
+    <div class="fonte" data-entra>Do artigo <a href="https://maveninvest.pt/portugal-buyers-agent/" target="_blank" rel="noopener">“In Portugal's Property Market, Who Is Looking Out for You?”</a>, The Portugal News</div>
+    <div class="fatos" data-entra="filhos">
+      <div><b><span data-conta="4">4</span>+ anos</b><small>com compradores internacionais</small></div>
+      <div><b>≈ <span data-conta="100">100</span>%</b><small>de ocupação nos imóveis comprados com os seus clientes, segundo o Raphael</small></div>
+      <div><b><span data-conta="12">12</span>+ anos</b><small>da Maven a gerir projetos imobiliários em Portugal</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec maven" id="maven" aria-label="Com a Maven">
+  <div class="cab">
+    <div class="cap num" data-entra>Atendimento pessoal, estrutura de empresa</div>
+    <h2 data-texto>Um consultor do seu lado. Uma empresa inteira por trás.</h2>
+    <p data-entra>Fala sempre comigo, que represento apenas os seus interesses. E conta com as equipas da Maven para tudo o que vem depois da compra.</p>
   </div>
   <div class="dupla" data-entra="filhos">
-    <div>
-      <div class="cap">Raphael</div>
-      <h3>Buyer representation</h3>
-      <ul><li>Search and shortlist, only in your interest</li><li>Area, price and rental analysis before any visit</li><li>Visits with you, or on your behalf</li><li>Negotiation and offer</li><li>Follow-up until the keys are in your hand</li></ul>
-    </div>
-    <div>
-      <div class="cap">Maven Investment Management</div>
-      <h3>From purchase to performance</h3>
-      <ul><li>Acquisitions and brokerage</li><li>Development and project management</li><li>Property and asset management</li><li>Legal support for acquisitions and contracts</li><li>Offices in Lisbon and the Algarve</li></ul>
-      <a class="lnk" href="https://maveninvest.pt" target="_blank" rel="noopener">maveninvest.pt ↗</a>
-    </div>
+    <div><div class="cap">Raphael</div><h3>Representação do comprador</h3>
+      <ul><li>Pesquisa e seleção, só no seu interesse</li><li>Análise do bairro, do preço e do arrendamento antes de cada visita</li><li>Visitas consigo ou em seu nome</li><li>Negociação e proposta</li><li>Acompanhamento até à entrega das chaves</li></ul></div>
+    <div><div class="cap">Maven Investment Management</div><h3>Da compra à rentabilidade</h3>
+      <ul><li>Aquisições e mediação</li><li>Promoção e gestão de obra</li><li>Gestão de imóveis e de ativos</li><li>Apoio jurídico em aquisições e contratos</li><li>Escritórios em Lisboa e no Algarve</li></ul>
+      <a class="lnk" href="https://maveninvest.pt" target="_blank" rel="noopener">maveninvest.pt ↗</a></div>
   </div>
 </section>
 
-<section class="pedido" id="pedido" aria-label="Start your search">
+<section class="pedido" id="contacto" aria-label="Contacto">
   <div class="lado">
-    <div class="cap num" data-entra>Start here</div>
-    <h2 data-texto>Tell me what you're looking for.</h2>
-    <p data-entra>Four taps and your brief is ready. It goes straight to my WhatsApp, and I answer personally.</p>
-    <div class="direto" data-entra><span>Prefer to write first?</span><a href="https://www.instagram.com/raphaelrealestateportugal/" target="_blank" rel="noopener">Instagram · @raphaelrealestateportugal</a><a href="https://maveninvest.pt" target="_blank" rel="noopener">Maven Investment Management</a></div>
+    <div class="cap num" data-entra>Contacto</div>
+    <h2 data-texto>Diga-me o que procura.</h2>
+    <p data-entra>Quatro respostas e a sua mensagem fica pronta. Chega diretamente ao meu WhatsApp e respondo pessoalmente.</p>
+    <div class="direto" data-entra><span>Prefere escrever primeiro?</span><a href="https://www.instagram.com/raphaelrealestateportugal/" target="_blank" rel="noopener">Instagram · @raphaelrealestateportugal</a><a href="https://maveninvest.pt" target="_blank" rel="noopener">Maven Investment Management</a></div>
   </div>
   <div>
-    <fieldset class="perg"><legend>1 · What for?</legend><div class="opc" data-q="para"><button aria-pressed="true">To live in</button><button aria-pressed="false">To invest</button><button aria-pressed="false">Both</button></div></fieldset>
-    <fieldset class="perg"><legend>2 · Where?</legend><div class="opc" data-q="onde"><button aria-pressed="true">Lisbon centre</button><button aria-pressed="false">Cascais line</button><button aria-pressed="false">Sintra</button><button aria-pressed="false">Across the river</button><button aria-pressed="false">Porto &amp; Gaia</button><button aria-pressed="false">Algarve</button><button aria-pressed="false">Not sure yet</button></div></fieldset>
-    <fieldset class="perg"><legend>3 · Size?</legend><div class="opc" data-q="tipo"><button aria-pressed="false">Studio / T1</button><button aria-pressed="true">T2</button><button aria-pressed="false">T3</button><button aria-pressed="false">T4+ or a house</button></div></fieldset>
-    <fieldset class="perg"><legend>4 · How will you buy?</legend><div class="opc" data-q="como"><button aria-pressed="true">I'll fly in for visits</button><button aria-pressed="false">Fully remote</button></div></fieldset>
+    <fieldset class="perg"><legend>1 · Para quê?</legend><div class="opc" data-q="para"><button aria-pressed="true">Para viver</button><button aria-pressed="false">Para investir</button><button aria-pressed="false">As duas coisas</button></div></fieldset>
+    <fieldset class="perg"><legend>2 · Onde?</legend><div class="opc" data-q="onde"><button aria-pressed="true">Lisboa</button><button aria-pressed="false">Linha de Cascais</button><button aria-pressed="false">Sintra</button><button aria-pressed="false">Margem Sul</button><button aria-pressed="false">Porto e Gaia</button><button aria-pressed="false">Algarve</button><button aria-pressed="false">Ainda não sei</button></div></fieldset>
+    <fieldset class="perg"><legend>3 · Tipologia?</legend><div class="opc" data-q="tipo"><button aria-pressed="false">T0 ou T1</button><button aria-pressed="true">T2</button><button aria-pressed="false">T3</button><button aria-pressed="false">T4+ ou moradia</button></div></fieldset>
+    <fieldset class="perg"><legend>4 · Como prefere comprar?</legend><div class="opc" data-q="como"><button aria-pressed="true">Venho às visitas</button><button aria-pressed="false">Tudo à distância</button></div></fieldset>
     <div class="resumo" aria-live="polite">
-      <div class="cap">Your brief</div>
+      <div class="cap">A sua mensagem</div>
       <p id="frase"></p>
-      <a class="bt" id="enviar" href="#" target="_blank" rel="noopener" data-ima=".15">Send to Raphael on WhatsApp →</a>
+      <a class="bt" id="enviar" href="#" target="_blank" rel="noopener" data-ima=".15">Enviar ao Raphael pelo WhatsApp →</a>
     </div>
   </div>
 </section>
 
 <footer id="rodape">
-  <div class="gig k-gigante" aria-hidden="true">Afonso</div>
-  <div class="linha"><span>Raphael Afonso · Buyer's broker · Chief Broker at Maven Investment Management</span><span>Preview by <a href="https://pablosmithh.github.io/kinora/" target="_blank" rel="noopener">Kinora</a></span></div>
+  <div class="gig" aria-hidden="true">Afonso</div>
+  <div class="linha"><span>Raphael Afonso · Consultor imobiliário do comprador · Chief Broker na Maven Investment Management</span><span>Site por <a href="https://pablosmithh.github.io/kinora/" target="_blank" rel="noopener">Kinora</a></span></div>
 </footer>
 
 <script src="kit/gsap-3.14.2.min.js"></script><script src="kit/ScrollTrigger-3.14.2.min.js"></script><script src="kit/lenis-1.3.15.min.js"></script><script src="kit/kit.js"></script>
@@ -498,7 +437,7 @@ const $ = (s) => document.querySelector(s), $$ = (s) => [...document.querySelect
 if (R || sessionStorage.getItem("ra-abriu")) document.documentElement.classList.add("sem-abre");
 KIT.iniciar();
 
-/* ABERTURA: monograma, fio de latão, cortina sobe; depois AFONSO e o Raphael entram */
+/* abertura */
 (() => {
   const ab = $(".abre"), nome = $(".voo-hero .nomao"), ele = $(".voo-hero .ele img");
   nome.innerHTML = ["AF", "ON", "SO"].map((l) => `<span>${l}</span>`).join("");
@@ -510,32 +449,36 @@ KIT.iniciar();
       .to(".abre .fio i", { scaleX: 1, duration: .9, ease: "power2.inOut" }, "-=.4")
       .to(ab, { yPercent: -100, duration: 1.1, ease: "expo.inOut" }, "+=.15")
       .set(ab, { display: "none" });
-    setTimeout(() => { if (getComputedStyle(ab).display !== "none") { tl.progress(1); ab.style.display = "none"; } }, 4500); /* segurança: a cortina nunca prende a página */
+    setTimeout(() => { if (getComputedStyle(ab).display !== "none") { tl.progress(1); ab.style.display = "none"; } }, 4500);
   }
   tl.from(nome.children, { yPercent: 100, opacity: 0, duration: 1.4, ease: "expo.out", stagger: .06 }, "-=.6")
     .from(ele, { y: 80, opacity: 0, scale: 1.04, duration: 1.6, ease: "expo.out" }, "-=1.2");
-  if (!TOQ) { const px = gsap.quickTo(nome, "x", { duration: 1, ease: "power3" }), ex = gsap.quickTo(ele, "x", { duration: 1.2, ease: "power3" }); addEventListener("pointermove", (e) => { if (scrollY > innerHeight) return; const nx = e.clientX / innerWidth - .5; px(-nx * 40); ex(nx * 18); }); }
 })();
-/* barra do voo: Lisbon → Rooftops → Terrace → Home */
-(() => { const sec = $(".voo-hero"), r = $(".rumo"), ps = $$(".rumo span"); if (!sec || !r) return; new MutationObserver(() => { const p = +(sec.dataset.progresso || 0); r.style.setProperty("--p", p); r.style.opacity = p > .28 ? 1 : 0; ps.forEach((s, i) => s.classList.toggle("on", p >= i / ps.length - .01)); }).observe(sec, { attributes: true, attributeFilter: ["data-progresso"] }); })();
+/* vídeo do topo: vertical no celular, 1920 px no computador; pausa se o senhor pedir menos movimento */
+(() => { const v = $("#topo-video"), b = $("#pausa"), cel = innerWidth < 700;
+  v.poster = cel ? "video/topo-poster-cel.webp" : "video/topo-poster.webp";
+  v.src = cel ? "video/topo-cel.mp4" : "video/topo-1920.mp4";
+  if (R) { v.removeAttribute("autoplay"); v.pause(); b.textContent = "▶"; b.setAttribute("aria-label", "Reproduzir o vídeo"); } else { v.play().catch(() => {}); }
+  b.addEventListener("click", () => { if (v.paused) { v.play(); b.textContent = "❚❚"; b.setAttribute("aria-label", "Pausar o vídeo"); } else { v.pause(); b.textContent = "▶"; b.setAttribute("aria-label", "Reproduzir o vídeo"); } });
+  new IntersectionObserver((e) => { if (!R && !v.dataset.parado) { e[0].isIntersecting ? v.play().catch(() => {}) : v.pause(); } }).observe(v);
+  b.addEventListener("click", () => { v.dataset.parado = v.paused ? "1" : ""; });
+})();
 
-/* relógio de Lisboa */
-const hora = $("#hora"), fh = () => { hora.textContent = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Lisbon", hour: "2-digit", minute: "2-digit" }).format(new Date()); }; fh(); setInterval(fh, 15000);
 const menu = $(".menu"); addEventListener("scroll", () => menu.classList.toggle("sobe", scrollY > 40), { passive: true });
 
 /* cursor próprio */
 (() => { if (TOQ || R) return; const c = $(".cur"), p = $(".ponto"); const cx = gsap.quickTo(c, "x", { duration: .45, ease: "power3" }), cy = gsap.quickTo(c, "y", { duration: .45, ease: "power3" });
+  addEventListener("scroll", () => { c.classList.remove("grande"); c.textContent = ""; }, { passive: true });
   addEventListener("pointermove", (e) => { cx(e.clientX); cy(e.clientY); p.style.transform = `translate(${e.clientX}px,${e.clientY}px)`; const t = e.target.closest?.("[data-cur]"), an = e.target.closest?.("#anuncio"); c.classList.toggle("grande", !!t); c.textContent = t ? t.dataset.cur : ""; c.classList.toggle("some", !!an); p.style.opacity = an ? 0 : 1; }); })();
 
-/* A LENTE */
+/* a lente */
 (() => {
   const an = $("#anuncio"), q = an.querySelector(".quadro"), raio = $("#raio"), anel = $("#anel"), lis = $$("#checks li"), pins = $$("#raio .pino");
   const pos = pins.map((p) => [parseFloat(p.style.left) / 100, parseFloat(p.style.top) / 100]);
   let w = 1, h = 1, r = 150; const med = () => { const b = q.getBoundingClientRect(); w = b.width; h = b.height; r = Math.round(Math.max(96, Math.min(170, w * .2))); an.style.setProperty("--r", r + "px"); }; med(); addEventListener("resize", med);
   const alvo = { x: .5, y: .5 }, cur = { x: .5, y: .5 }; let ultimo = -9e9, ativo = -1, tour = 0, tp = 0;
   const mover = (cx, cy) => { const b = q.getBoundingClientRect(); alvo.x = (cx - b.left) / b.width; alvo.y = (cy - b.top) / b.height; ultimo = performance.now(); };
-  an.addEventListener("pointermove", (e) => mover(e.clientX, e.clientY));
-  an.addEventListener("pointerdown", (e) => mover(e.clientX, e.clientY));
+  an.addEventListener("pointermove", (e) => mover(e.clientX, e.clientY)); an.addEventListener("pointerdown", (e) => mover(e.clientX, e.clientY));
   lis.forEach((li, i) => li.addEventListener("click", () => { alvo.x = pos[i][0]; alvo.y = pos[i][1]; ultimo = performance.now(); }));
   let visivel = false; new IntersectionObserver((e) => { visivel = e[0].isIntersecting; }, { rootMargin: "100px" }).observe(an);
   const marcar = (i) => { if (i === ativo) return; ativo = i; lis.forEach((li, k) => li.classList.toggle("on", k === i)); };
@@ -552,27 +495,32 @@ const menu = $(".menu"); addEventListener("scroll", () => menu.classList.toggle(
   marcar(0); requestAnimationFrame(passo);
 })();
 
-/* método: um aberto por vez */
-$$(".linhas li").forEach((li) => li.querySelector("button").addEventListener("click", () => { const ab = !li.classList.contains("on"); $$(".linhas li").forEach((o) => { o.classList.toggle("on", o === li && ab); o.querySelector("button").setAttribute("aria-expanded", o === li && ab); }); setTimeout(() => ScrollTrigger.refresh(), 550); }));
+/* processo: a imagem presa troca com o passo */
+(() => { const lis = $$("#passos li"), imgs = $$(".processo .fotos .f"), etq = $("#etq"); const liga = (i) => { lis.forEach((l, k) => l.classList.toggle("on", k === i)); imgs.forEach((m, k) => m.classList.toggle("on", k === i)); etq.textContent = lis[i].dataset.etq; };
+  lis.forEach((li, i) => ScrollTrigger.create({ trigger: li, start: "top 60%", end: "bottom 60%", onToggle: (s) => s.isActive && liga(i) })); liga(0); })();
+
+/* zonas: o painel abre ao passar ou tocar */
+(() => { const ps = $$("#paineis .painel"); const abre = (p) => ps.forEach((x) => x.classList.toggle("on", x === p)); ps.forEach((p) => { p.addEventListener("pointerenter", () => { if (!TOQ) abre(p); }); p.addEventListener("click", () => abre(p)); }); })();
 
 /* retrato com paralaxe */
 if (!R) $$("[data-paralaxe]").forEach((im) => gsap.fromTo(im, { yPercent: -8 }, { yPercent: 0, ease: "none", scrollTrigger: { trigger: im.parentElement, start: "top bottom", end: "bottom top", scrub: true } }));
 
-/* PEDIDO → WhatsApp */
+/* contacto → WhatsApp */
 (() => {
   const NUM = "351934380628", frase = $("#frase"), env = $("#enviar");
   const val = (k) => $(`[data-q="${k}"] [aria-pressed=true]`)?.textContent || "";
   const monta = () => {
-    const para = val("para").toLowerCase(), onde = val("onde"), tipo = val("tipo"), como = val("como");
-    const lugar = onde === "Not sure yet" ? "somewhere in Portugal (I'd like your advice on where)" : (onde === "Across the river" ? "across the river from Lisbon" : "in " + onde.replace("Lisbon centre", "central Lisbon").replace("Cascais line", "the Cascais line"));
-    const t = `I'm looking for a <b>${tipo}</b> ${lugar}, <b>${para.replace("both", "to live in and invest")}</b>. ${como === "Fully remote" ? "I'd like to <b>buy fully remotely</b>." : "I'll <b>fly in for the visits</b>."}`;
-    frase.innerHTML = t; env.href = "https://wa.me/" + NUM + "?text=" + encodeURIComponent("Hi Raphael! " + t.replace(/<\/?b>/g, "") + " Can we talk?");
+    const para = { "Para viver": "para viver", "Para investir": "para investir", "As duas coisas": "para viver e investir" }[val("para")];
+    const onde = val("onde"), lugar = onde === "Ainda não sei" ? "em Portugal (gostava da sua opinião sobre a zona)" : onde === "Linha de Cascais" ? "na Linha de Cascais" : onde === "Margem Sul" ? "na Margem Sul" : onde === "Porto e Gaia" ? "no Porto ou em Gaia" : onde === "Algarve" ? "no Algarve" : "em " + onde;
+    const tipo = val("tipo"), dist = val("como") === "Tudo à distância";
+    const t = `Procuro um <b>${tipo}</b> ${lugar}, <b>${para}</b>. ${dist ? "Gostava de <b>comprar tudo à distância</b>." : "Posso <b>vir às visitas</b>."}`;
+    frase.innerHTML = t; env.href = "https://wa.me/" + NUM + "?text=" + encodeURIComponent("Olá Raphael! " + t.replace(/<\/?b>/g, "") + " Podemos falar?");
   };
   $$(".opc").forEach((g) => g.addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; g.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x === b)); monta(); }));
   monta();
 })();
 
-/* rodapé: o nome acende onde o mouse passa */
+/* rodapé */
 (() => { const f = $("#rodape"), g = f.querySelector(".gig"); if (TOQ || R) return; f.addEventListener("pointermove", (e) => { const b = g.getBoundingClientRect(); g.style.setProperty("--fx", e.clientX - b.left + "px"); g.style.setProperty("--fy", e.clientY - b.top + "px"); }); })();
 </script>
 </body>
