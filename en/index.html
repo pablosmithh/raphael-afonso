@@ -11,7 +11,7 @@
 <link rel="alternate" hreflang="pt-PT" href="https://pablosmithh.github.io/raphael-afonso/">
 <link rel="alternate" hreflang="en" href="https://pablosmithh.github.io/raphael-afonso/en/">
 <link rel="alternate" hreflang="x-default" href="https://pablosmithh.github.io/raphael-afonso/en/">
-<meta name="theme-color" content="#0d1f22">
+<meta name="theme-color" content="#0f2629">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_GB"><meta property="og:locale:alternate" content="pt_PT">
 <meta property="og:title" content="Raphael Afonso · Buyer's agent in Portugal">
@@ -22,7 +22,7 @@
 <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../Marcellus-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../Manrope-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../video/abertura-poster.webp" as="image" fetchpriority="high">
+<link rel="preload" href="../video/abertura-poster-hq.webp" as="image" fetchpriority="high">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"RealEstateAgent","@id":"https://pablosmithh.github.io/raphael-afonso/#agente","name":"Raphael Afonso","description":"Buyer's broker in Portugal. Represents buyers exclusively.","url":"https://pablosmithh.github.io/raphael-afonso/","image":"https://pablosmithh.github.io/raphael-afonso/img/og.jpg","telephone":"+351934380628","areaServed":{"@type":"Country","name":"Portugal"},"parentOrganization":{"@id":"https://maveninvest.pt/#org"},"sameAs":["https://www.instagram.com/raphaelrealestateportugal/"]},
@@ -42,7 +42,7 @@
 @font-face{font-family:"Manrope";font-weight:400;src:url(../Manrope-400.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Manrope";font-weight:600;src:url(../Manrope-600.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Assinatura";font-weight:400;src:url(../MrsSaintDelafield-400.woff2) format("woff2");font-display:swap}
-:root{--papel:#f4f1ea;--papel2:#ebe5d9;--nevoa:#eef2f1;--tinta:#1c1b18;--tinta2:#4b4840;--bronze:#9c7a4f;--bronze2:#c9a46a;--petroleo:#122f33;--noite:#0d1f22;--linha:rgba(28,27,24,.12);--bronze-t:#7a5c34;--g:clamp(18px,5vw,84px);--ease:cubic-bezier(.23,1,.32,1)}
+:root{--papel:#f4f1ea;--papel2:#ebe5d9;--nevoa:#eef2f1;--tinta:#1c1b18;--tinta2:#4b4840;--bronze:#9c7a4f;--bronze2:#c9a46a;--petroleo:#173c40;--noite:#0f2629;--verde:#173c40;--verde2:#0f2629;--latao:#c9a46a;--ouro-claro:#ecd5a4;--linha:rgba(28,27,24,.12);--bronze-t:#7a5c34;--g:clamp(18px,5vw,84px);--ease:cubic-bezier(.23,1,.32,1)}
 *{box-sizing:border-box}html,body{margin:0}
 body{background:var(--papel);color:var(--tinta);font:400 17px/1.7 "Manrope",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 h1,h2,h3,.disp{font-family:"Marcellus",Georgia,serif;font-weight:400;letter-spacing:.01em;line-height:1;margin:0}
@@ -129,7 +129,7 @@ html.sem-abre .abre{display:none}
 
 
 /* ===== TOPO v11: filme fotorrealista de 15 s ===== */
-.topo.filme .tela{position:absolute;inset:-2%;z-index:0}
+.topo.filme .tela{position:absolute;inset:-1%;z-index:0}
 .topo.filme video,.topo.filme .fim{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .topo.filme .fim{opacity:0;transition:opacity 1.2s var(--ease)}
 .topo.filme.acabou .fim{opacity:1}
@@ -405,6 +405,100 @@ footer a{color:#fff}
 .wa:active{transform:scale(.97)}
 footer .priv{display:block;margin-top:12px;font-size:14px;color:rgba(255,255,255,.5)}
 
+
+/* ===== v12 ===== */
+/* marca */
+.selo{display:block;flex:none}
+.menu .marca{gap:14px}
+.menu .marca .selo{width:54px;height:54px;transition:transform .6s var(--ease)}
+.menu .marca:hover .selo{transform:rotate(-8deg)}
+.menu .wm b{display:block;font:400 21px/1 "Marcellus";letter-spacing:.16em;text-transform:uppercase}
+.menu .wm small{display:block;margin-top:7px;font:600 11px/1 "Manrope";letter-spacing:.3em;text-transform:uppercase;color:var(--latao)}
+.menu.claro .wm small{color:var(--bronze-t)}
+.abre .mono{flex-direction:column;align-items:center;gap:22px}
+.abre .mono span{display:block}.abre .mono .selo{width:clamp(120px,15vw,180px);height:auto;color:var(--tinta)}
+.abre .mono b{font:400 clamp(18px,2vw,26px)/1 "Marcellus";letter-spacing:.34em;text-transform:uppercase;color:var(--tinta)}
+.abre .fio{top:calc(50% + clamp(120px,13vw,160px))}
+/* menu com fundo fora do topo */
+.menu{border-radius:99px;transition:color .4s,top .4s var(--ease),background .4s,box-shadow .4s,padding .4s var(--ease)}
+.menu.solido{top:12px;padding:7px 10px 7px 10px;background:rgba(15,38,41,.8);box-shadow:0 14px 40px rgba(0,0,0,.22),inset 0 0 0 1px rgba(201,164,106,.28);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2)}
+.menu.solido.claro{background:rgba(244,241,234,.86);box-shadow:0 14px 40px rgba(15,38,41,.12),inset 0 0 0 1px rgba(28,27,24,.08)}
+.menu.solido .marca .selo{width:44px;height:44px}
+/* topo: o nome em destaque, com hierarquia de cor */
+.topo .nome b{font-size:min(12vw,21svh);line-height:.88}
+.topo .nome #nm2 span{color:transparent;background:linear-gradient(180deg,#f6e6c2 0%,#e2c48f 38%,#c9a46a 64%,#a7814b 100%);-webkit-background-clip:text;background-clip:text}
+.topo .nome #nm2{text-shadow:none;filter:drop-shadow(0 6px 24px rgba(0,0,0,.45))}
+.topo .nome .pre{color:var(--ouro-claro);display:flex;align-items:center;gap:14px}
+.topo .nome .pre::before{content:"";width:44px;height:1px;background:var(--latao);flex:none}
+.topo .nome .lema{color:rgba(244,241,234,.92);padding-left:16px;border-left:1px solid var(--latao)}
+/* sobre: capa só com a foto e a assinatura */
+.sobre .capa::before{content:"";position:absolute;inset:14px;border:1px solid rgba(156,122,79,.35);pointer-events:none;z-index:2}
+.sobre .capa .assina{z-index:3}
+/* números alinhados */
+.fatos>div{display:flex;flex-direction:column;align-items:center;min-width:0}
+.fatos b.txt{font-size:clamp(40px,4vw,72px);margin-top:20px}
+.fatos small{min-height:2.9em;display:flex;align-items:flex-end;justify-content:center;text-align:center}
+/* zonas mais baixas */
+.zonas{height:min(100svh,900px)}
+.zonas .centro .dica-z{display:block;margin-top:14px;font:600 14px "Manrope";letter-spacing:.18em;text-transform:uppercase;color:var(--latao)}
+/* mesa interativa */
+.mesa-grade{display:grid;grid-template-columns:1.6fr 1fr;gap:clamp(18px,2.4vw,34px);align-items:center}
+.mesa .etq-lado{z-index:6;top:16px;font:600 14px "Manrope";letter-spacing:.18em;text-transform:uppercase;padding:9px 16px;border-radius:99px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.mesa .e1{left:16px;background:rgba(255,255,255,.82);color:var(--tinta)}
+.mesa .e2{right:16px;background:rgba(15,38,41,.82);color:var(--ouro-claro);box-shadow:inset 0 0 0 1px rgba(201,164,106,.4)}
+.mesa .comprador img{filter:saturate(.3) contrast(1.08) brightness(1.06)}.mesa .comprador::before{background:#2c5c5a;opacity:.55}
+.ponto{position:absolute;z-index:7;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;border:1px solid rgba(226,196,143,.9);background:rgba(15,38,41,.72);color:#fff;font:400 17px/1 "Marcellus";cursor:pointer;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:transform .3s var(--ease),background .3s,color .3s}
+.ponto::after{content:"";position:absolute;inset:-7px;border-radius:50%;border:1px solid rgba(226,196,143,.55);opacity:0}
+.ponto:hover{transform:scale(1.1)}
+.ponto.on{background:var(--latao);color:var(--tinta);border-color:#fff}
+.ponto.on::after{animation:pulso 1.8s ease-out infinite}
+@keyframes pulso{0%{opacity:.9;transform:scale(.8)}100%{opacity:0;transform:scale(1.5)}}
+.ficha{background:#fff;border-radius:4px;padding:clamp(24px,2.6vw,38px);box-shadow:0 30px 80px rgba(15,38,41,.1);display:flex;flex-direction:column;gap:18px}
+.ficha .fn{display:flex;align-items:center;gap:12px;font:600 14px "Manrope";letter-spacing:.2em;color:var(--bronze-t)}
+.ficha .fn i{width:36px;height:1px;background:var(--latao)}
+.ficha h3{font-size:clamp(32px,2.8vw,46px)}
+.ficha small{display:block;font:600 14px "Manrope";letter-spacing:.16em;text-transform:uppercase;margin-bottom:8px}
+.ficha .f-a{padding:16px 18px;border-radius:4px;background:var(--papel)}
+.ficha .f-a small{color:var(--tinta2)}.ficha .f-a p{margin:0;font:400 20px/1.35 "Marcellus";color:var(--tinta2)}
+.ficha .f-b{padding:18px 20px;border-radius:4px;background:var(--verde);color:#fff}
+.ficha .f-b small{color:var(--ouro-claro)}.ficha .f-b p{margin:0;font-size:16px;line-height:1.6;color:rgba(255,255,255,.92)}
+.ficha .f-nav{display:flex;gap:10px}
+/* na imprensa: editorial */
+.imprensa{max-width:1560px;margin:0 auto;padding:clamp(80px,9vw,150px) var(--g)}
+.imp-in{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(30px,5vw,90px);align-items:center}
+.imp-a .jornal{margin-top:26px;font:400 clamp(34px,3.4vw,54px)/1 "Marcellus";letter-spacing:.02em}
+.imp-a .meta{margin-top:12px;padding-bottom:22px;border-bottom:1px solid var(--linha);font:600 14px "Manrope";letter-spacing:.16em;text-transform:uppercase;color:var(--tinta2)}
+.imp-a .titulo-art{margin:24px 0 26px;font-size:clamp(24px,2vw,32px);line-height:1.2;font-style:italic;color:var(--tinta)}
+.imp-a .autor{display:flex;align-items:center;gap:14px;margin-bottom:28px}
+.imp-a .autor img{width:54px;height:54px;border-radius:50%;object-fit:cover;object-position:50% 20%;box-shadow:0 0 0 1px rgba(156,122,79,.5),0 0 0 6px rgba(156,122,79,.12)}
+.imp-a .autor b{display:block;font:600 15px "Manrope"}.imp-a .autor small{font-size:14px;color:var(--tinta2)}
+.imp-b{position:relative;margin:0;background:var(--verde);color:#fff;border-radius:4px;padding:clamp(34px,4.4vw,70px);box-shadow:0 40px 100px rgba(15,38,41,.22);overflow:hidden}
+.imp-b::after{content:"";position:absolute;inset:14px;border:1px solid rgba(201,164,106,.3);border-radius:2px;pointer-events:none}
+.imp-b .aspas{display:block;font:400 clamp(120px,12vw,200px)/.6 "Marcellus";color:var(--latao);height:.45em}
+.imp-b blockquote{margin:0 0 26px;font:400 clamp(26px,2.6vw,42px)/1.25 "Marcellus"}
+.imp-b figcaption{font-size:15px;line-height:1.6;color:rgba(255,255,255,.7);border-top:1px solid rgba(255,255,255,.16);padding-top:18px}
+/* rodapé */
+footer{background:var(--verde2)}
+footer .f-topo{display:flex;align-items:center;gap:24px;flex-wrap:wrap;padding:clamp(36px,4vw,64px) 0 clamp(30px,4vw,60px);border-bottom:1px solid rgba(255,255,255,.1);margin-bottom:clamp(30px,4vw,60px)}
+footer .f-topo .selo{width:74px;height:74px;color:#fff}
+footer .f-topo p{flex:1;min-width:240px;margin:0;font:400 clamp(26px,2.6vw,42px)/1.2 "Marcellus";color:#fff}
+footer .gig span{display:inline-block;color:transparent;-webkit-text-stroke:1px rgba(201,164,106,.55);background:linear-gradient(180deg,transparent 0%,transparent 42%,rgba(236,213,164,.85) 50%,transparent 58%,transparent 100%);background-size:100% 320%;background-position:0 100%;-webkit-background-clip:text;background-clip:text;animation:onda 6s ease-in-out infinite;animation-delay:calc(var(--i) * .14s);transition:color .4s}
+footer .gig span:hover{color:var(--latao)}
+@keyframes onda{0%{background-position:0 100%}55%,100%{background-position:0 0}}
+@media (max-width:900px){
+  .fatos{gap:28px 14px}.fatos b{font-size:clamp(36px,11vw,52px)}.fatos b.txt{font-size:clamp(28px,8vw,40px)}.fatos small{min-height:4.4em;font-size:14px}
+  .topo .nome .pre::before{display:none}
+  .manifesto .l{font-size:clamp(44px,13vw,64px)}.manifesto .final{font-size:clamp(22px,6.4vw,30px);max-width:16ch;margin-left:auto;margin-right:auto;text-shadow:0 1px 18px rgba(244,241,234,.9)}.manifesto .fixo::after{background:radial-gradient(ellipse at center,rgba(244,241,234,.55),rgba(244,241,234,.85) 75%)}
+  .t-grade{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 calc(var(--g) * -1);padding:0 var(--g) 12px;scrollbar-width:none}.t-grade::-webkit-scrollbar{display:none}.t{flex:0 0 82%;scroll-snap-align:center;min-height:260px}
+  .menu .wm{display:none}.menu .marca .selo{width:46px;height:46px}.menu.solido{padding:6px 8px}
+  .mesa-grade,.imp-in{grid-template-columns:1fr}
+  .ponto{width:42px;height:42px;margin:-21px 0 0 -21px;font-size:16px}
+  .mesa .etq-lado{font-size:14px;letter-spacing:.08em;padding:7px 12px}
+  .zonas{height:min(115svh,900px)}.zonas .centro .dica-z{display:none}
+  footer .f-topo{gap:18px}footer .f-topo .selo{width:60px;height:60px}
+}
+@media (prefers-reduced-motion:reduce){footer .gig span{animation:none}.ponto.on::after{animation:none}}
+
 /* cursor */
 .cur{position:fixed;z-index:95;left:0;top:0;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;border:1px solid rgba(156,122,79,.8);pointer-events:none;mix-blend-mode:difference;opacity:0;transition:opacity .3s,width .3s var(--ease),height .3s var(--ease),margin .3s var(--ease),background .3s}
 .cur.grande{width:80px;height:80px;margin:-40px 0 0 -40px;background:rgba(201,164,106,.9);mix-blend-mode:normal}
@@ -437,13 +531,22 @@ footer .priv{display:block;margin-top:12px;font-size:14px;color:rgba(255,255,255
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="selo" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" r="48.2" fill="none" stroke="currentColor" stroke-width=".9" opacity=".45"/>
+  <circle cx="50" cy="50" r="42.5" fill="none" stroke="#c9a46a" stroke-width="1.3"/>
+  <path d="M50 3.6l2.4 2.4-2.4 2.4-2.4-2.4zM50 91.6l2.4 2.4-2.4 2.4-2.4-2.4zM3.6 50l2.4-2.4 2.4 2.4-2.4 2.4zM91.6 50l2.4-2.4 2.4 2.4-2.4 2.4z" fill="#c9a46a"/>
+  <text x="40.5" y="61" text-anchor="middle" font-family="Marcellus, Georgia, serif" font-size="38" fill="currentColor">R</text>
+  <text x="59.5" y="61" text-anchor="middle" font-family="Marcellus, Georgia, serif" font-size="38" fill="#c9a46a">A</text>
+  <path d="M33 68.5h34" stroke="#c9a46a" stroke-width=".9"/>
+  <text x="50" y="77.5" text-anchor="middle" font-family="Manrope, Arial, sans-serif" font-weight="600" font-size="5.6" letter-spacing="2.1" fill="currentColor" opacity=".85">PORTUGAL</text>
+</symbol></svg>
 <a class="salta" href="#conteudo">Skip to content</a>
-<div class="abre" aria-hidden="true"><div class="mono"><span>R</span><b>A</b></div><div class="fio"><i></i></div></div>
+<div class="abre" aria-hidden="true"><div class="mono"><span><svg class="selo" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use href="#selo"/></svg></span><b>Raphael Afonso</b></div><div class="fio"><i></i></div></div>
 <div class="grao" aria-hidden="true"></div>
 <div class="cur" aria-hidden="true"></div>
 
 <div class="menu" id="menu">
-  <a class="marca" href="#topo"><i>RA</i>Raphael Afonso</a>
+  <a class="marca" href="#topo" aria-label="Raphael Afonso, home"><svg class="selo" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use href="#selo"/></svg><span class="wm"><b>Raphael Afonso</b><small>Buyer's agent · Portugal</small></span></a>
   <nav aria-label="Main"><a href="#sobre">About</a><a href="#oportunidades">Opportunities</a><a href="#servicos">Services</a><a href="#maven">Maven</a><a href="#perguntas">Questions</a><a class="lang" href="../" hreflang="pt-PT" lang="pt-PT" aria-label="Versão em português">PT</a><a class="fala" href="#agendar">Book a consultation</a><button class="mmenu" id="mmenu" aria-expanded="false" aria-controls="painel">Menu</button></nav>
 </div>
 <div class="painel" id="painel" hidden><button class="fecha" id="fecha">Close</button><nav aria-label="Menu"><a href="#sobre">About</a><a href="#oportunidades">Opportunities</a><a href="#servicos">Services</a><a href="#testemunhos">Testimonials</a><a href="#maven">Maven</a><a href="#perguntas">Questions</a><a href="#agendar">Book a consultation</a></nav><div class="pl"><a href="../" hreflang="pt-PT" lang="pt-PT">Português</a><a href="#contacto">Contact</a></div>
@@ -451,11 +554,10 @@ footer .priv{display:block;margin-top:12px;font-size:14px;color:rgba(255,255,255
 
 <main id="conteudo">
 <section class="topo filme" id="topo" data-camadas data-forca="14">
-  <div class="tela" data-prof="-.15"><video id="filme" muted playsinline preload="metadata" poster="../video/abertura-poster.webp" aria-label="Camera flight over Lisbon in the late afternoon, descending to a luxury home and revealing Raphael Afonso on the terrace"></video>
-    <img class="fim" id="filme-fim" src="../video/abertura-fim.webp" alt="" aria-hidden="true" width="1920" height="1080"></div>
+  <div class="tela" data-prof="-.15"><video id="filme" muted playsinline preload="metadata" poster="../video/abertura-poster-hq.webp" aria-label="Camera flight over Lisbon in the late afternoon, descending to a luxury home and revealing Raphael Afonso on the terrace"></video>
+    <img class="fim" id="filme-fim" src="../video/abertura-fim-hq.webp" alt="" aria-hidden="true" width="1920" height="1080"></div>
   <div class="veu" aria-hidden="true"></div>
   <div class="barras" aria-hidden="true"><i></i><i></i></div>
-  <div class="lugar" id="lugar" aria-live="polite">Lisbon · From above</div>
   <h1 class="nome" data-prof=".35"><span class="pre">Your buyer's agent in Portugal</span><b id="nm1">Raphael</b><b id="nm2">Afonso</b><span class="lema">I represent buyers only. Never the seller.</span></h1>
   <div class="base">
     <div class="acoes"><a class="bt" href="#agendar" data-ima=".2">Book a consultation</a><a class="bt contorno" href="#oportunidades">View opportunities</a></div>
@@ -470,17 +572,14 @@ footer .priv{display:block;margin-top:12px;font-size:14px;color:rgba(255,255,255
 
 <section class="sobre" id="sobre" aria-label="About me">
   <div class="cap" data-entra>Raphael Afonso · Chief Broker at Maven</div>
-  <h2 class="tit" data-entra>About <img class="oval" src="../img/raph-retrato.webp" alt="Raphael Afonso" width="1080" height="1440"> me</h2>
+  <h2 class="tit" data-texto>About me</h2>
   <div class="grade">
     <div>
       <p class="frase" data-texto>I represent buyers only. I find, analyse and negotiate the right home to live in or invest in, in Portugal.</p>
       <p class="frase2" data-entra>For more than four years I have worked with international buyers. Some want to attend every viewing; others prefer to delegate everything. I assess every property as if I were buying it myself, and I tell you the truth, even when it is not what you want to hear.</p>
     </div>
     <div class="capa" data-entra>
-      <div class="nfundo" aria-hidden="true">Raphael</div>
-      <img class="eu" src="../img/sobre-sorriso.webp" alt="Raphael Afonso smiling, in a turtleneck" width="1080" height="1080" loading="lazy">
-      <figure class="pol p1"><img src="../img/polaroid-cascais.webp" alt="Raphael Afonso in a suit by the sea in Cascais" width="700" height="934" loading="lazy"><figcaption>Cascais</figcaption></figure>
-      <figure class="pol p2"><img src="../img/polaroid-porto.webp" alt="View over the Douro river in Porto" width="700" height="700" loading="lazy"><figcaption>Porto</figcaption></figure>
+      <img class="eu" src="../img/sobre-sorriso-natural.webp" alt="Raphael Afonso smiling, in a turtleneck" width="1080" height="1080" loading="lazy">
       <div class="assina" aria-hidden="true">Raphael Afonso</div>
     </div>
     <ul class="links" data-entra><li><a href="#servicos">Services <span>↘</span></a></li><li><a href="#zonas">Areas <span>↘</span></a></li><li><a href="#perguntas">Questions <span>↘</span></a></li><li><a href="#contacto">Contact <span>↘</span></a></li></ul>
@@ -494,7 +593,7 @@ footer .priv{display:block;margin-top:12px;font-size:14px;color:rgba(255,255,255
     <div><small>With international buyers</small><b><span class="rola" data-rola="4"></span>+</b><span class="nota">years</span></div>
     <div><small>Maven Investment Management in Portugal</small><b><span class="rola" data-rola="12"></span>+</b><span class="nota">years</span></div>
     <div><small>Occupancy of acquired properties</small><b>≈<span class="rola" data-rola="100"></span>%</b><span class="nota">close to 100%, as stated in the article</span></div>
-    <div><small>Satisfied clients</small><b>Hundreds</b><span class="nota">with the properties we bought together</span></div>
+    <div><small>Satisfied clients</small><b class="txt">Hundreds</b><span class="nota">with the properties we bought together</span></div>
   </div>
 </section>
 
@@ -509,7 +608,7 @@ footer .priv{display:block;margin-top:12px;font-size:14px;color:rgba(255,255,255
 </section>
 
 <section class="zonas" id="zonas" aria-label="Areas where I work">
-  <div class="centro"><div class="cap">Where I work</div><h2 style="margin-top:18px">Areas</h2><p>From a one-bedroom flat to let in Alfama to an estate in Sintra. Move your mouse over the photographs.</p></div>
+  <div class="centro"><div class="cap">Where I search</div><h2 style="margin-top:18px">Areas</h2><p>Lisbon, the Cascais coast, Sintra, Porto and the Algarve. I search for the right home to live in or invest in, in each of these areas.</p><small class="dica-z">Move your mouse over the photographs</small></div>
   <div id="flutua"></div>
 </section>
 
@@ -532,26 +631,30 @@ footer .priv{display:block;margin-top:12px;font-size:14px;color:rgba(255,255,255
 <section class="porque" id="porque" aria-label="Why a buyer's agent">
   <div class="cab">
     <div><div class="cap" data-entra>Why a buyer's agent</div><h2 data-texto>Two sides of the table.</h2></div>
-    <p data-entra>In Portugal, the person showing you a home usually works for the seller. Drag the line: on one side, what the listing says; on the other, what I check before recommending a purchase.</p>
+    <p data-entra>In Portugal, the person showing you a home usually works for the seller. Tap each point on the house: on one side, what the listing promises; on the other, what I check before recommending the purchase.</p>
   </div>
-  <div class="mesa" id="mesa" data-comparar="Drag to compare the listing and the analysis" style="--corte:50%">
-    <div class="lado vendedor"><img src="../img/mesa.webp" alt="Terrace of a Lisbon house with pool and olive trees, as shown in a listing" width="1920" height="1072" loading="lazy">
-      <span class="selo" style="left:13%;top:18%">Unique opportunity!</span>
-      <span class="selo" style="left:50%;top:40%">Move-in ready!</span>
-      <span class="selo" style="left:84%;top:26%">Stunning Tagus views!</span>
-      <span class="selo" style="left:45%;top:80%">Private pool!</span>
-      <span class="etq-lado e1">The listing · seller's side</span></div>
-    <div class="lado comprador" aria-hidden="true"><img src="../img/mesa.webp" alt="" width="1920" height="1072" loading="lazy">
-      <span class="nota" style="left:13%;top:18%"><i></i>Price: compare with real sales nearby</span>
-      <span class="nota" style="left:50%;top:40%"><i></i>Renovations: are they licensed?</span>
-      <span class="nota" style="left:84%;top:26%"><i></i>View: does the zoning plan allow building in front?</span>
-      <span class="nota" style="left:45%;top:80%"><i></i>Pool: is it licensed?</span>
-      <span class="nota" style="left:82%;top:70%"><i></i>Service charges: how much per month?</span>
-      <span class="nota" style="left:16%;top:62%"><i></i>Terrace: waterproofing</span>
-      <span class="etq-lado e2">My view · on your side</span></div>
+  <div class="mesa-grade">
+  <div class="mesa" id="mesa" data-comparar="Drag to compare the listing with my analysis" style="--corte:50%">
+    <div class="lado vendedor"><img src="../img/mesa.webp" alt="Terrace of a Lisbon house with pool and olive trees, as shown in a listing" width="1920" height="1072" loading="lazy"></div>
+    <div class="lado comprador" aria-hidden="true"><img src="../img/mesa.webp" alt="" width="1920" height="1072" loading="lazy"></div>
     <span class="puxador" aria-hidden="true">‹ ›</span>
+    <span class="etq-lado e1">The listing</span><span class="etq-lado e2">My analysis</span>
+    <button class="ponto" style="left:13%;top:20%" aria-pressed="false" data-tit="The price" data-anuncio="A unique opportunity, below market value." data-verifico="I compare it with real sales registered in the area, not with other listings." aria-label="Point 1: The price">1</button>
+    <button class="ponto" style="left:84%;top:30%" aria-pressed="false" data-tit="The view" data-anuncio="Stunning views over the Tagus." data-verifico="The zoning plan and the projects approved nearby: an unprotected view can disappear behind a new building." aria-label="Point 2: The view">2</button>
+    <button class="ponto" style="left:50%;top:44%" aria-pressed="false" data-tit="The renovation" data-anuncio="Fully renovated, ready to move in." data-verifico="Whether the works are licensed and whether the land registry records and the occupancy licence match what is actually there." aria-label="Point 3: The renovation">3</button>
+    <button class="ponto" style="left:45%;top:80%" aria-pressed="false" data-tit="The pool" data-anuncio="Private pool on the terrace." data-verifico="Whether the pool is licensed and the structure was built for the weight. Unlicensed works can delay the mortgage and the deed." aria-label="Point 4: The pool">4</button>
+    <button class="ponto" style="left:17%;top:64%" aria-pressed="false" data-tit="The terrace" data-anuncio="Terrace with pergola and olive trees." data-verifico="Waterproofing, drainage, and whether the terrace is for your exclusive use or a common part of the building." aria-label="Point 5: The terrace">5</button>
+    <button class="ponto" style="left:82%;top:72%" aria-pressed="false" data-tit="The costs" data-anuncio="Low running costs." data-verifico="Condominium fees, IMI property tax and works already approved in the minutes, which may fall to you." aria-label="Point 6: The costs">6</button>
   </div>
-  <p class="dica">Drag the line across the photograph. On a phone, use your finger.</p>
+  <div class="ficha" id="ficha" aria-live="polite">
+    <div class="fn"><span id="f-num">01</span><i></i><span>06</span></div>
+    <h3 id="f-tit">The price</h3>
+    <div class="f-a"><small>The listing promises</small><p id="f-anuncio"></p></div>
+    <div class="f-b"><small>What I check</small><p id="f-verifico"></p></div>
+    <div class="f-nav"><button class="seta" id="f-ant" aria-label="Previous point">←</button><button class="seta" id="f-seg" aria-label="Next point">→</button></div>
+  </div>
+</div>
+<p class="dica">Tap the numbered points on the house or drag the line.</p>
 </section>
 
 <section class="servicos" id="servicos" aria-label="Services">
@@ -596,14 +699,20 @@ footer .priv{display:block;margin-top:12px;font-size:14px;color:rgba(255,255,255
 </section>
 
 <section class="imprensa" id="imprensa" aria-label="In the press">
-  <div class="arco" data-entra>
-    <img src="../img/k1.webp" alt="Lisbon from above in the late afternoon, with the Tagus" width="1600" height="893" loading="lazy" data-paralaxe>
-    <div class="q">
-      <div class="cap">In the press · The Portugal News</div>
-      <blockquote>“The agent showing them properties is not working for them. They are working for the seller.”</blockquote>
-      <div class="quem"><img src="../img/raph-sorriso.webp" alt="" width="1080" height="1080" loading="lazy"><span><b>Raphael Afonso</b><small>Article by Raphael in The Portugal News, April 2026</small></span></div><br>
-      <a class="bt" href="https://maveninvest.pt/portugal-buyers-agent/" target="_blank" rel="noopener">Read the article ↗</a>
+  <div class="imp-in">
+    <div class="imp-a" data-entra>
+      <div class="cap">In the press</div>
+      <div class="jornal">The Portugal News</div>
+      <div class="meta">Signed article · April 2026</div>
+      <h3 class="titulo-art">In Portugal’s Property Market, Who Is Looking Out for You?</h3>
+      <div class="autor"><img src="../img/raph-sorriso.webp" alt="" width="1080" height="1080" loading="lazy"><span><b>Raphael Afonso</b><small>Chief Broker at Maven Investment Management</small></span></div>
+      <a class="bt escuro" href="https://maveninvest.pt/portugal-buyers-agent/" target="_blank" rel="noopener">Read the full article ↗</a>
     </div>
+    <figure class="imp-b" data-entra>
+      <span class="aspas" aria-hidden="true">“</span>
+      <blockquote>The first thing most buyers do not realise is that the agent showing them properties is not working for them. They are working for the seller.</blockquote>
+      <figcaption>From Raphael’s article in The Portugal News, April 2026.</figcaption>
+    </figure>
   </div>
 </section>
 
@@ -678,6 +787,7 @@ footer .priv{display:block;margin-top:12px;font-size:14px;color:rgba(255,255,255
 </section>
 </main>
 <footer>
+  <div class="f-topo"><svg class="selo" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use href="#selo"/></svg><p>Buying a home in Portugal, with someone on your side.</p><a class="bt" href="#agendar">Book a consultation</a></div>
   <div class="gig k-gigante" data-ajusta=".94" aria-hidden="true">Raphael Afonso</div>
   <div class="linha"><span>Raphael Afonso · Buyer's agent · Chief Broker at Maven Investment Management</span><span>Instagram <a href="https://www.instagram.com/raphaelrealestateportugal/" target="_blank" rel="noopener">@raphaelrealestateportugal</a> · <a href="https://maveninvest.pt" target="_blank" rel="noopener">maveninvest.pt</a> · Website by <a href="https://pablosmithh.github.io/kinora/" target="_blank" rel="noopener">Kinora</a></span></div>
   <small class="priv">Privacy: this website uses no cookies and stores no data. Messages go straight to Raphael's WhatsApp.</small>
@@ -727,14 +837,12 @@ KIT.iniciar();
 })();
 
 /* topo: filme de 15 s com capítulos (Lisboa → imóvel → terraço) que acaba parado no Raphael */
-(() => { const v = $("#filme"), topo = $("#topo"), lugar = $("#lugar"), caps = $$(".cap-f"), T = caps.map((c) => +c.dataset.t);
-  const LUG = EN ? ["Lisbon · From above", "Lisbon · The property", "Lisbon · The terrace"] : ["Lisboa · Vista do alto", "Lisboa · O imóvel", "Lisboa · O terraço panorâmico"];
-  if (R) { topo.classList.add("acabou"); lugar.textContent = LUG[2]; caps[2].classList.add("on"); return; }
-  v.poster = CEL ? "../video/abertura-poster-cel.webp" : "../video/abertura-poster.webp"; v.src = CEL ? "../video/abertura-cel.mp4" : "../video/abertura-1080.mp4";
+(() => { const v = $("#filme"), topo = $("#topo"), caps = $$(".cap-f"), T = caps.map((c) => +c.dataset.t);
+  if (R) { topo.classList.add("acabou"); caps[2].classList.add("on"); return; }
+  const hevc = !!v.canPlayType('../video/mp4; codecs="hvc1"'); v.poster = CEL ? "../video/abertura-poster-cel-hq.webp" : "../video/abertura-poster-hq.webp"; v.src = "../video/abertura-" + (CEL ? "cel" : "1080") + (hevc ? "-hevc" : "-h264") + ".mp4";
   const comeca = () => { topo.classList.remove("acabou"); topo.classList.add("rodando"); v.play().catch(() => {}); };
   v.addEventListener("timeupdate", () => { const t = v.currentTime, d = v.duration || 15; let k = 0; T.forEach((x, i) => { if (t >= x) k = i; });
-    caps.forEach((c, i) => { c.classList.toggle("on", i === k); const fim = T[i + 1] ?? d; c.querySelector("b").style.transform = `scaleX(${Math.max(0, Math.min(1, (t - T[i]) / (fim - T[i])))})`; });
-    if (lugar.textContent !== LUG[k]) lugar.textContent = LUG[k]; });
+    caps.forEach((c, i) => { c.classList.toggle("on", i === k); const fim = T[i + 1] ?? d; c.querySelector("b").style.transform = `scaleX(${Math.max(0, Math.min(1, (t - T[i]) / (fim - T[i])))})`; }); });
   v.addEventListener("ended", () => { topo.classList.add("acabou"); topo.classList.remove("rodando"); });
   caps.forEach((c) => c.addEventListener("click", () => { v.currentTime = +c.dataset.t; comeca(); }));
   $("#rever").addEventListener("click", () => { v.currentTime = 0; comeca(); });
@@ -742,11 +850,12 @@ KIT.iniciar();
   comeca(); })();
 
 /* menu muda de cor fora do topo */
-(() => { const m = $("#menu"); const esc = [...document.querySelectorAll(".zonas,.contacto,footer,.mvsec")], f = () => m.classList.toggle("claro", scrollY > innerHeight * .85 && !esc.some((e) => { const r = e.getBoundingClientRect(); return r.top <= 44 && r.bottom >= 44; })); addEventListener("scroll", f, { passive: true }); f(); })();
+(() => { const m = $("#menu"); const esc = [...document.querySelectorAll(".zonas,.contacto,footer,.mvsec")], f = () => { const fora = scrollY > innerHeight * .85; m.classList.toggle("solido", fora); m.classList.toggle("claro", fora && !esc.some((e) => { const r = e.getBoundingClientRect(); return r.top <= 50 && r.bottom >= 50; })); }; addEventListener("scroll", f, { passive: true }); f(); })();
 
 /* números que rolam */
 $$("[data-rola]").forEach((el) => { const n = el.dataset.rola; el.innerHTML = n.split("").map((d) => `<span class="rola" style="display:inline-block"><i data-d="${d}">${[..."0123456789"].map((x) => `<span>${x}</span>`).join("")}</i></span>`).join(""); el.classList.remove("rola"); });
-ScrollTrigger.create({ trigger: ".fatos", start: "top 85%", once: true, onEnter: () => $$(".fatos i[data-d]").forEach((i, k) => { i.style.transitionDelay = (k * .08) + "s"; i.style.transform = `translateY(-${i.dataset.d}em)`; }) });
+const rola = (on) => $$(".fatos i[data-d]").forEach((i, k) => { i.style.transitionDuration = on ? "" : "0s"; i.style.transitionDelay = on ? (k * .08) + "s" : "0s"; i.style.transform = on ? `translateY(-${i.dataset.d}em)` : "translateY(0)"; });
+if (!R) ScrollTrigger.create({ trigger: ".fatos", start: "top 85%", end: "bottom top", onEnter: () => rola(1), onEnterBack: () => rola(1), onLeave: () => rola(0), onLeaveBack: () => rola(0) });
 if (R) $$(".fatos i[data-d]").forEach((i) => { i.style.transition = "none"; i.style.transform = `translateY(-${i.dataset.d}em)`; });
 
 /* frase que se monta sobre as cortinas */
@@ -757,27 +866,38 @@ if (R) $$(".fatos i[data-d]").forEach((i) => { i.style.transition = "none"; i.st
 /* zonas: fotos que flutuam com profundidade */
 (() => { const box = $("#flutua"), sec = $(".zonas");
   const fotos = [["z-lisboa",TX.lis,3/4],["k1","",16/9],["z-cascais","Cascais",3/4],["k2","",16/9],["z-sintra","Sintra",3/4],["p-visita","",4/5],["z-porto","Porto",3/4],["k3","",16/9],["z-algarve","Algarve",3/4],["k4","",16/9],["p-chaves","",4/5],["villa","",1]];
-  const pos = CEL ? [[4,4],[60,2],[2,26],[64,24],[8,70],[66,72],[30,84],[38,10]] : [[6,6],[30,3],[74,6],[88,30],[4,34],[16,64],[80,62],[62,84],[36,82],[2,82],[90,86],[52,2]];
+  const pos = CEL ? [[4,3],[60,2],[2,17],[66,15],[8,72],[66,74],[30,86],[38,8]] : [[6,6],[30,3],[74,6],[88,30],[4,34],[16,64],[80,62],[62,84],[36,82],[2,82],[90,86],[52,2]];
   pos.forEach(([x, y], k) => { const [src, nome, ar] = fotos[k]; const z = [0, -200, 80, -120, 40, -260, 100, -80, 60, -180, 20, -140][k]; const w = CEL ? 120 : Math.round(170 + (z + 260) / 360 * 120);
     const d = document.createElement("div"); d.className = "flu"; d.dataset.cur = nome ? "VER" : ""; d.style.cssText = `left:${x}%;top:${y}%;--w:${w}px;--ar:${ar};--z:${z}px;--t:${7 + k % 5}s;--dx:${(k % 2 ? 1 : -1) * (8 + k % 4 * 4)}px;--dy:${(k % 3 ? -1 : 1) * (12 + k % 5 * 3)}px`;
     d.innerHTML = `<img src="../img/${src}.webp" alt="${nome ? nome : TX.foto}" loading="lazy">${nome ? `<span>${nome}</span>` : ""}`; d.dataset.z = z; box.append(d); });
   if (!TOQ && !R) { const els = $$(".flu"); let mx = 0, my = 0; sec.addEventListener("pointermove", (e) => { const r = sec.getBoundingClientRect(); mx = (e.clientX - r.left) / r.width - .5; my = (e.clientY - r.top) / r.height - .5; els.forEach((el) => { const f = (+el.dataset.z + 300) / 400; el.style.transform = `translate3d(${-mx * 60 * f}px,${-my * 40 * f}px,${el.dataset.z}px)`; }); }); }
   if (!R) gsap.fromTo(".flu", { yPercent: 30 }, { yPercent: -30, ease: "none", stagger: .02, scrollTrigger: { trigger: sec, start: "top bottom", end: "bottom top", scrub: true } }); })();
 
-/* mesa: a linha varre uma vez */
-(() => { const m = $("#mesa"); const poe = (v) => { m.style.setProperty("--corte", v + "%"); const a = m.querySelector(".k-alca"); if (a) a.value = v; };
-  if (!R) ScrollTrigger.create({ trigger: m, start: "top 70%", once: true, onEnter: () => { const o = { v: 50 }; gsap.timeline().to(o, { v: 78, duration: 1.2, ease: "power2.inOut", onUpdate: () => poe(o.v) }).to(o, { v: 24, duration: 1.6, ease: "power2.inOut", onUpdate: () => poe(o.v) }).to(o, { v: 50, duration: 1.1, ease: "power2.inOut", onUpdate: () => poe(o.v) }); } }); })();
+/* mesa: pontos da casa, ficha ao lado e linha que acompanha o ponto escolhido */
+(() => { const m = $("#mesa"), pts = $$("#mesa .ponto"), tit = $("#f-tit"), num = $("#f-num"), an = $("#f-anuncio"), ve = $("#f-verifico"); let i = 0, auto = null, mexeu = false;
+  const poe = (v) => { m.style.setProperty("--corte", v + "%"); const a = m.querySelector(".k-alca"); if (a) a.value = v; };
+  const corte = () => parseFloat(m.style.getPropertyValue("--corte")) || 50, alvo = (pt) => Math.max(8, Math.min(92, parseFloat(pt.style.left)));
+  const ativa = (k, anima = true) => { i = (k + pts.length) % pts.length; const pt = pts[i]; pts.forEach((x, j) => { x.classList.toggle("on", j === i); x.setAttribute("aria-pressed", j === i); });
+    num.textContent = String(i + 1).padStart(2, "0"); tit.textContent = pt.dataset.tit; an.textContent = "“" + pt.dataset.anuncio + "”"; ve.textContent = pt.dataset.verifico;
+    if (R || !anima) { poe(alvo(pt)); return; }
+    gsap.fromTo([tit, an, ve], { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: .55, stagger: .06, ease: "power3.out", overwrite: true });
+    const o = { v: corte() }; gsap.to(o, { v: alvo(pt), duration: .9, ease: "power3.inOut", onUpdate: () => poe(o.v) }); };
+  const para = () => { mexeu = true; clearInterval(auto); };
+  pts.forEach((pt, k) => pt.addEventListener("click", (e) => { e.stopPropagation(); para(); ativa(k); }));
+  $("#f-ant").addEventListener("click", () => { para(); ativa(i - 1); }); $("#f-seg").addEventListener("click", () => { para(); ativa(i + 1); });
+  m.addEventListener("pointerdown", (e) => { if (!e.target.closest(".ponto")) para(); });
+  ativa(0, false);
+  if (!R) ScrollTrigger.create({ trigger: m, start: "top 75%", end: "bottom 15%", onToggle: (st) => { clearInterval(auto); if (st.isActive && !mexeu) auto = setInterval(() => ativa(i + 1), 4200); } }); })();
 
 /* serviços: sanfona com a foto ao lado */
 (() => { const lis = $$("#acc > li"), fs = $$(".serv .fotob div"); lis.forEach((li, i) => li.querySelector("button").addEventListener("click", () => { lis.forEach((o, k) => { o.classList.toggle("on", k === i); o.querySelector("button").setAttribute("aria-expanded", k === i); }); fs.forEach((f, k) => f.classList.toggle("on", k === i)); setTimeout(() => ScrollTrigger.refresh(), 750); })); })();
 
 /* processo: barras enchem ao aparecer */
-$$(".cartao").forEach((c, k) => ScrollTrigger.create({ trigger: c, start: "top 85%", once: true, onEnter: () => setTimeout(() => c.classList.add("on"), k * 180) }));
+$$(".cartao").forEach((c, k) => ScrollTrigger.create({ trigger: c, start: "top 85%", end: "bottom top", onEnter: () => setTimeout(() => c.classList.add("on"), k * 180), onEnterBack: () => c.classList.add("on"), onLeave: () => c.classList.remove("on"), onLeaveBack: () => c.classList.remove("on") }));
 if (!R && !CEL) $$(".cartao").forEach((c, k) => gsap.fromTo(c, { y: 60 + k * 20 }, { y: -40 - k * 10, ease: "none", scrollTrigger: { trigger: ".processo", start: "top bottom", end: "bottom top", scrub: true } }));
 
 /* paralaxe */
 if (!R) $$("[data-paralaxe]").forEach((im) => gsap.fromTo(im, { yPercent: -10 }, { yPercent: 0, ease: "none", scrollTrigger: { trigger: im.parentElement, start: "top bottom", end: "bottom top", scrub: true } }));
-if (!R) { gsap.to(".sobre .p1", { yPercent: -30, ease: "none", scrollTrigger: { trigger: ".sobre", start: "top bottom", end: "bottom top", scrub: true } }); gsap.to(".sobre .p2", { yPercent: 25, ease: "none", scrollTrigger: { trigger: ".sobre", start: "top bottom", end: "bottom top", scrub: true } }); }
 
 /* cursor */
 (() => { if (TOQ || R) return; const c = $(".cur"); const cx = gsap.quickTo(c, "x", { duration: .4, ease: "power3" }), cy = gsap.quickTo(c, "y", { duration: .4, ease: "power3" });
@@ -817,6 +937,11 @@ const DEPOIMENTOS = [];
 (() => { const w = $("#wa"); w.href = wa(TX.site); const fim = [$("#contacto"), $("#agendar")];
   const f = () => { const dentro = fim.some((s) => { const r = s.getBoundingClientRect(); return r.top < innerHeight * .7 && r.bottom > innerHeight * .3; }); w.classList.toggle("on", scrollY > innerHeight * .7 && !dentro); };
   addEventListener("scroll", f, { passive: true }); f(); })();
+
+
+/* rodapé: o nome gigante entra letra a letra e um brilho de latão passa por ele */
+(() => { const g = $("footer .gig"); if (!g) return; g.innerHTML = [...g.textContent].map((c, k) => c === " " ? " " : `<span style="--i:${k}">${c}</span>`).join(""); if (KIT.gigante) KIT.gigante();
+  if (!R) gsap.from(g.querySelectorAll("span"), { yPercent: 105, opacity: 0, duration: 1.1, ease: "expo.out", stagger: .045, scrollTrigger: { trigger: g, start: "top 96%", toggleActions: "play none none reset" } }); })();
 
 /* menu do telemóvel */
 (() => { const b = $("#mmenu"), p = $("#painel"), fecha = () => { p.hidden = true; b.setAttribute("aria-expanded", "false"); document.documentElement.style.overflow = ""; b.focus(); };
